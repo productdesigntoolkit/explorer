@@ -25,7 +25,12 @@ EXPECTED_NO_DOWNLOAD = 5
 SPACE_DIRS = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 
 sys.path.insert(0, HERE)
+import pdtlib  # noqa: E402
 import pdtsources  # noqa: E402
+
+_sc = importlib.util.spec_from_file_location("sync_counts", os.path.join(HERE, "sync-counts.py"))
+spec_sync = importlib.util.module_from_spec(_sc)
+_sc.loader.exec_module(spec_sync)
 
 spec = importlib.util.spec_from_file_location("build", os.path.join(HERE, "build.py"))
 build = importlib.util.module_from_spec(spec)
@@ -137,6 +142,37 @@ def main():
           all(r["nur_beschreibung"] == (r["id"] in set(nein) or r["id"] in composite)
               for p in pbs for r in p["skills"]))
 
+    # ---- counts (B1.5) ----
+    c = data["counts"]
+    check("counts: 85 methods, 80 skills, 11 agents (5 + 6), 1 plugin, 4 playbooks",
+          (c["methoden"], c["skills"], c["agents"], c["bereichs_agents"], c["spezialisten"], c["plugins"],
+           c["playbooks"]) == (85, 80, 11, 5, 6, 1, 4), str({k: v for k, v in c.items() if k != "je_bereich"}))
+    check("counts per bereich: methods 18/17/14/15/21, skills 17/14/13/15/21",
+          [c["je_bereich"][b]["methoden"] for b in ("strategy", "problem", "solution", "product", "market")] ==
+          [18, 17, 14, 15, 21] and
+          [c["je_bereich"][b]["skills"] for b in ("strategy", "problem", "solution", "product", "market")] ==
+          [17, 14, 13, 15, 21])
+    check("counts agree with the lists and the legacy format",
+          c["methoden"] == len(skills) == sum(len(v) for v in data["methods"].values()) and
+          c["skills"] == len([s for s in skills if s["download"] == "ja"]) and
+          c["agents"] == len(agents) and c["playbooks"] == len(pbs))
+    cv = pdtlib.counts_vars(c)
+    check("placeholders COUNT_METHODEN, COUNT_SKILLS, COUNT_AGENTS, COUNT_STRATEGY_SKILLS exist",
+          cv["COUNT_METHODEN"] == "85" and cv["COUNT_SKILLS"] == "80" and cv["COUNT_AGENTS"] == "11"
+          and cv["COUNT_STRATEGY_SKILLS"] == "17" and cv["COUNT_SPEZIALISTEN"] == "6")
+    pages = {}
+    for rel in ("plugin.html", "hwz/plugin.html", "infografik.html", "index.html", "about.html", "license.html"):
+        with open(os.path.join(HERE, rel), encoding="utf-8") as f:
+            pages[rel] = f.read()
+    check("generated pages contain the numbers as text (no JavaScript needed), no placeholder left",
+          all("{{COUNT_" not in t for t in pages.values()) and
+          '<div class="fact-n">80</div><div class="fact-l">Methoden als Befehle' in pages["plugin.html"] and
+          '<div class="fact-n">11</div><div class="fact-l">Agents' in pages["hwz/plugin.html"] and
+          "85 Methoden" in pages["plugin.html"] and "Über 85 Methoden" in pages["infografik.html"] and
+          "85 Methoden des Product Design Toolkit" in pages["about.html"])
+    check("no hard-coded counts left in src/ and brand.json",
+          spec_sync.stray_numbers(HERE) == [], "; ".join(spec_sync.stray_numbers(HERE)[:2]))
+
     # ---- negative, on a temporary copy ----
     tmp = tempfile.mkdtemp(prefix="pdt-skill-model-")
     real_root = build.ROOT
@@ -213,6 +249,14 @@ def main():
         p, o = mutate("_sources/plugin/agents/specialist-legal.md", lambda s: s.replace("name: specialist-legal", "name: specialist-law", 1))
         check("agent name that differs from the file name is an error", any("does not match the file name" in e for e in errs()))
         restore(p, o)
+
+        os.makedirs(os.path.join(tmp, "src"))
+        os.makedirs(os.path.join(tmp, "brands", "x"))
+        with open(os.path.join(tmp, "src", "a.html"), "w", encoding="utf-8") as f:
+            f.write("<p>Es gibt 85 Methoden.</p>\n")
+        with open(os.path.join(tmp, "brands", "x", "brand.json"), "w", encoding="utf-8") as f:
+            f.write("{}")
+        check("a hard-coded number in a source page is detected", len(spec_sync.stray_numbers(tmp)) == 1)
 
         bad = os.path.join(tmp, "rights.json")
         broken = {k: dict(v) for k, v in raw.items() if not k.startswith("_")}

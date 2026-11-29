@@ -301,3 +301,15 @@ def parse_yaml(text):
 def load_yaml(path):
     with open(path, encoding="utf-8") as f:
         return parse_yaml(f.read())
+
+
+def counts_vars(counts):
+    """Placeholder values for pages: {"COUNT_METHODEN": "85", ...} from the `counts` block of data.js.
+
+    COUNT_<BEREICH>_METHODEN and COUNT_<BEREICH>_SKILLS exist for each bereich id.
+    """
+    out = {f"COUNT_{k.upper()}": str(v) for k, v in counts.items() if not isinstance(v, dict)}
+    for bid, c in counts.get("je_bereich", {}).items():
+        for k, v in c.items():
+            out[f"COUNT_{bid.upper()}_{k.upper()}"] = str(v)
+    return out

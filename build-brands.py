@@ -17,6 +17,9 @@ Eine Marke besteht aus vier Teilen:
     brands/<id>/parts.html   mehrzeilige HTML- und JS-Bausteine
     brands/<id>/assets/      Dateien, die neben die Seiten kopiert werden
 
+Zahlen stehen nie als Ziffern in Seiten und Markenwerten, sondern als
+{{COUNT_*}}; die Werte kommen aus dem Block counts in data.js.
+
 Platzhalter sind {{GROSSBUCHSTABEN}}, Ziffern erlaubt. Bleibt einer uebrig,
 bricht der Lauf ab; lieber ein Fehler als eine Seite, die ihn anzeigt.
 
@@ -24,6 +27,8 @@ Nur Standardbibliothek.
 """
 
 import os, re, sys, json, shutil, argparse
+
+import pdtlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
@@ -55,10 +60,22 @@ def load_parts(path):
     return parts
 
 
-def load_brand(brand_id):
+def load_counts():
+    """{{COUNT_*}} values from the `counts` block of data.js (written by build.py)."""
+    path = os.path.join(HERE, "data.js")
+    if not os.path.isfile(path):
+        sys.exit("FEHLER: data.js fehlt, zuerst build.py laufen lassen")
+    data = pdtlib.load_data_js(path)
+    if "counts" not in data:
+        sys.exit("FEHLER: data.js hat keinen Block counts, build.py laufen lassen")
+    return pdtlib.counts_vars(data["counts"])
+
+
+def load_brand(brand_id, counts):
     d = os.path.join(BRANDS, brand_id)
     cfg = json.loads(read(os.path.join(d, "brand.json")))
     vars_ = dict(cfg.get("vars", {}))
+    vars_.update(counts)
     vars_["TOKENS"] = strip_leading_comment(read(os.path.join(d, "tokens.css")))
     vars_["BRAND_CSS"] = strip_leading_comment(read(os.path.join(d, "brand.css")))
     vars_.update(load_parts(os.path.join(d, "parts.html")))
@@ -129,9 +146,10 @@ def main():
     brand_ids = args.brand or sorted(
         d for d in os.listdir(BRANDS) if os.path.isdir(os.path.join(BRANDS, d)))
 
+    counts = load_counts()
     drift, written = [], []
     for brand_id in brand_ids:
-        brand = load_brand(brand_id)
+        brand = load_brand(brand_id, counts)
         outdir = os.path.normpath(os.path.join(HERE, brand.get("out", ".")))
         if not args.check:
             os.makedirs(outdir, exist_ok=True)

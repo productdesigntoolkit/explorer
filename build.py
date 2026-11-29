@@ -5,7 +5,8 @@ data.js keeps the legacy keys `spaces` and `methods` unchanged (index.html,
 sync-counts.py and check-methods.py read them). New keys are only added:
 `bereiche` (the five areas), `skills` (one flat entry per method with
 id, bereich, licence and download rights), `agents`, `plugins` and `playbooks`
-(read from the mirrors in _sources/, see sync-sources.py).
+(read from the mirrors in _sources/, see sync-sources.py) and `counts` (the one
+place all numbers come from; pages use {{COUNT_*}} placeholders, see pdtlib.counts_vars).
 
 Rights come only from gitbook-methods/rights-exceptions.json, never from the
 presence of a file. Validation errors end the build with exit code 1.
@@ -255,7 +256,35 @@ def collect(rights_path):
 
     data = {"spaces": SPACES, "methods": methods, "bereiche": bereiche, "skills": skills,
             "agents": agents, "plugins": plugins, "playbooks": playbooks}
+    if not errors:
+        data["counts"] = compute_counts(data)
     return data, errors
+
+
+def compute_counts(data):
+    """The single source of all numbers shown on pages and in READMEs.
+
+    methoden: methods in the library (85). skills: methods that ship as plugin skills
+    (download ja, 80). Pages use {{COUNT_*}} placeholders filled from this block.
+    """
+    skills, agents = data["skills"], data["agents"]
+    shipped = set(data["plugins"][0]["skills"]) if data["plugins"] else set()
+    je = {}
+    for b in data["bereiche"]:
+        mine = [s for s in skills if s["bereich"] == b["id"]]
+        je[b["id"]] = {"methoden": len(mine), "skills": sum(1 for s in mine if s["id"] in shipped)}
+    return {
+        "methoden": len(skills),
+        "skills": len(shipped),
+        "agents": len(agents),
+        "bereichs_agents": sum(1 for a in agents if a["rolle"] == "bereichs-agent"),
+        "spezialisten": sum(1 for a in agents if a["rolle"] == "spezialist"),
+        "plugins": len(data["plugins"]),
+        "playbooks": len(data["playbooks"]),
+        "bereiche": len(data["bereiche"]),
+        "hilfs_skills": len(data["plugins"][0]["hilfs_skills"]) if data["plugins"] else 0,
+        "je_bereich": je,
+    }
 
 
 def render(data):

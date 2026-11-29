@@ -3957,5 +3957,38 @@ const PDT_DATA = {
       "download": "ja",
       "zugang": "explorer"
     }
-  ]
+  ],
+  "counts": {
+    "methoden": 85,
+    "skills": 80,
+    "agents": 11,
+    "bereichs_agents": 5,
+    "spezialisten": 6,
+    "plugins": 1,
+    "playbooks": 4,
+    "bereiche": 5,
+    "hilfs_skills": 2,
+    "je_bereich": {
+      "strategy": {
+        "methoden": 18,
+        "skills": 17
+      },
+      "problem": {
+        "methoden": 17,
+        "skills": 14
+      },
+      "solution": {
+        "methoden": 14,
+        "skills": 13
+      },
+      "product": {
+        "methoden": 15,
+        "skills": 15
+      },
+      "market": {
+        "methoden": 21,
+        "skills": 21
+      }
+    }
+  }
 };

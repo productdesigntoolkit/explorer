@@ -173,6 +173,31 @@ def main():
     check("no hard-coded counts left in src/ and brand.json",
           spec_sync.stray_numbers(HERE) == [], "; ".join(spec_sync.stray_numbers(HERE)[:2]))
 
+    # ---- search index (B1.6) ----
+    index = build.build_index(data)
+    on_disk = open(os.path.join(HERE, "search-index.js"), encoding="utf-8").read()
+    prefix = "const PDT_INDEX = "
+    parsed = json.loads(on_disk[on_disk.index(prefix) + len(prefix):].rstrip().rstrip(";"))
+    check("search-index.js is current and parses (85 skills + 11 agents + 1 plugin + 4 playbooks = 101)",
+          parsed == index and len(index) == 101 and
+          [sum(1 for e in index if e["typ"] == t) for t in ("skill", "agent", "plugin", "playbook")] == [85, 11, 1, 4],
+          str(len(index)))
+    check("index: titel, typ, einzeiler, pfad set on every entry; bereich known or null; tags are a list",
+          all(e["titel"] and e["typ"] and e["einzeiler"] and e["pfad"] and isinstance(e["tags"], list) and
+              (e["bereich"] is None or e["bereich"] in {b["id"] for b in data["bereiche"]}) for e in index))
+    check("index: ids and paths unique (no duplicate ids, also across types)",
+          len({e["id"] for e in index}) == len(index) == len({e["pfad"] for e in index}))
+    all_ids = set(ids) | set(aids) | {p["id"] for p in plugins} | {p["id"] for p in pbs}
+    check("index: every skill id referenced by agents, plugin and playbooks resolves to an index entry "
+          "(allowed exceptions: plugin command tech-radar, composite value-proposition-canvas)",
+          all(r in all_ids | set(plugins[0]["weitere_befehle"]) | pdtsources.COMPOSITE_ALIASES
+              for r in [r for a in agents for r in a.get("skills", [])] + plugins[0]["skills"] +
+              [r["id"] for p in pbs for r in p["skills"]]))
+    nein_ids = [e["id"] for e in index if e["typ"] == "skill" and
+                next(s for s in skills if s["id"] == e["id"])["download"] == "nein"]
+    check("acceptance: 85 methods, exactly 5 download nein, 11 agents",
+          len(skills) == 85 and len(nein_ids) == 5 and len(agents) == 11)
+
     # ---- negative, on a temporary copy ----
     tmp = tempfile.mkdtemp(prefix="pdt-skill-model-")
     real_root = build.ROOT

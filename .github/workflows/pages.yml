@@ -6,6 +6,7 @@ on:
     paths:
       - '*/**.md'
       - 'build.py'
+      - 'pdt-data.schema.json'
       - 'pdtlib.py'
       - 'pdtsources.py'
       - '_sources/**'
@@ -22,9 +23,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # pdt-data.json names the last source commit
 
-      - name: Generate data.js
+      - name: Generate data.js, search-index.js and pdt-data.json
         run: python3 build.py
+
+      - name: Test data contract
+        run: python3 tests/test-contract.py
 
       # Root ist die PDT-Ausgabe, hwz/ die HWZ-Ausgabe. Beide entstehen aus
       # src/ und brands/, deshalb laufen sie im selben Schritt.
@@ -35,5 +41,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.js search-index.js *.html hwz/
+          git add data.js search-index.js pdt-data.json *.html hwz/
           git diff --cached --quiet || git commit -m "chore: regenerate data.js and brand pages [skip ci]" && git push

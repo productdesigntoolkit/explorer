@@ -2712,5 +2712,399 @@ const PDT_DATA = {
       "zugang": "explorer",
       "hat_skill_datei": true
     }
+  ],
+  "agents": [
+    {
+      "id": "space-market",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "market",
+      "name": "Market-Space-Agent",
+      "skills": [
+        "aarrr-framework",
+        "ab-testing-marketing",
+        "brand-voice-guide",
+        "co-creation-canvas",
+        "communication-plan",
+        "content-calendar",
+        "crm-funnel-mapping",
+        "flywheel-model",
+        "freemium-funnel",
+        "go-to-market-strategy",
+        "hooked-model",
+        "influencer-map",
+        "loyalty-builder",
+        "marketing-attribution-model",
+        "marketing-kpi-dashboard",
+        "marketing-strategy-canvas",
+        "positioning-template",
+        "sales-playbook",
+        "segmentation-matrix",
+        "uac-tracker",
+        "ugc-tracker"
+      ],
+      "einzeiler": "Methodische Hoheit über Solution Validation und Solution Availability",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "space-problem",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "problem",
+      "name": "Problem-Space-Agent",
+      "skills": [
+        "affinity-mapping",
+        "competitive-analysis",
+        "contextual-inquiry-observation",
+        "customer-journey-mapping",
+        "empathy-map",
+        "ideal-customer-profile-icp",
+        "impact-mapping-discovery",
+        "jobs-to-be-done-framework",
+        "personas",
+        "problem-statement",
+        "stakeholder-mapping",
+        "surveys-questionnaires",
+        "user-interviews",
+        "user-journey-mapping"
+      ],
+      "einzeiler": "Methodische Hoheit über Problem Discovery und Problem Definition",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "space-product",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "product",
+      "name": "Product-Space-Agent",
+      "skills": [
+        "feature-maps",
+        "lean-canvas",
+        "mockup-method",
+        "moscow-method",
+        "non-functional-requirements",
+        "prd-document",
+        "product-vision-board",
+        "product-vision-board-extended",
+        "rice-scoring",
+        "roadmap",
+        "security-architecture-canvas",
+        "sprint-planning",
+        "system-architecture-diagram",
+        "tech-stack-selection-matrix",
+        "user-story-mapping"
+      ],
+      "einzeiler": "Methodische Hoheit über Solution Design und Solution Development",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "space-solution",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "solution",
+      "name": "Solution-Space-Agent",
+      "skills": [
+        "ab-testing",
+        "crazy-8s",
+        "how-might-we",
+        "kpi-success-metrics-definition",
+        "mockups-wireframes",
+        "mvp-minimal-viable-product",
+        "pilot-beta",
+        "product-market-fit",
+        "product-vision-statement",
+        "prototyp",
+        "service-blueprints",
+        "storyboards",
+        "usability-testing"
+      ],
+      "einzeiler": "Methodische Hoheit über Solution Prototyping und Solution Validation",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "space-strategy",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "strategy",
+      "name": "Strategy-Space-Agent",
+      "skills": [
+        "bcg-matrix",
+        "blue-ocean-4-actions-framework",
+        "ecosystem-canvas",
+        "impact-mapping-strategy",
+        "innovation-matrix",
+        "market-sizing-tam-sam-som",
+        "market-strategy",
+        "north-star-metrics",
+        "okr-framework",
+        "pestel-analyse",
+        "porters-five-forces",
+        "pricing-strategy-canvas",
+        "product-lifecycle",
+        "product-strategy",
+        "seven-powers",
+        "stp-model",
+        "swot-analyse",
+        "tech-radar"
+      ],
+      "einzeiler": "Methodische Hoheit über Vision Discovery und Strategy Definition",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-architect",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Architect",
+      "einzeiler": "Konsultiert bei technischen Lösungskonzepten, Tech-Stack-Entscheidungen und Systemarchitektur",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-branding",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Branding",
+      "einzeiler": "Default-Konsultation für Market Space, gelegentlich auch für Naming/Markenbildung in Strategy Space",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-challenger",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Challenger",
+      "einzeiler": "Mit der stärksten Eigenlogik unter den Spezialisten",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-legal",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Legal",
+      "einzeiler": "Konsultiert bei Trademark/IP-Fragen, DSGVO/Datenschutz und Werbeaussagen",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-researcher",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Researcher",
+      "einzeiler": "Konsultiert von jedem der 5 Space-Agents, wenn eine Behauptung, Zahl oder Marktaussage Evidenz braucht",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-security",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Security",
+      "einzeiler": "Konsultiert bei Risiken, Threats und Compliance-relevanten technischen Fragen",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "pdt",
+      "name": "Product Design Toolkit",
+      "version": "0.1.0",
+      "description": "Product Design Toolkit: 85 Methoden für die Produktentwicklung, geführt in Claude Code. Fünf Spaces von Strategie bis Markt, mit Space-Agents und Funktions-Spezialisten.",
+      "homepage": "https://productdesigntoolkit.github.io/explorer/",
+      "repository": "https://github.com/productdesigntoolkit/pdt-claude-plugin",
+      "skills": [
+        "aarrr-framework",
+        "ab-testing",
+        "ab-testing-marketing",
+        "affinity-mapping",
+        "bcg-matrix",
+        "blue-ocean-4-actions-framework",
+        "brand-voice-guide",
+        "co-creation-canvas",
+        "communication-plan",
+        "competitive-analysis",
+        "content-calendar",
+        "contextual-inquiry-observation",
+        "crazy-8s",
+        "crm-funnel-mapping",
+        "customer-journey-mapping",
+        "ecosystem-canvas",
+        "empathy-map",
+        "feature-maps",
+        "flywheel-model",
+        "freemium-funnel",
+        "go-to-market-strategy",
+        "hooked-model",
+        "how-might-we",
+        "ideal-customer-profile-icp",
+        "impact-mapping-discovery",
+        "impact-mapping-strategy",
+        "influencer-map",
+        "innovation-matrix",
+        "jobs-to-be-done-framework",
+        "kpi-success-metrics-definition",
+        "lean-canvas",
+        "loyalty-builder",
+        "market-sizing-tam-sam-som",
+        "market-strategy",
+        "marketing-attribution-model",
+        "marketing-kpi-dashboard",
+        "marketing-strategy-canvas",
+        "mockup-method",
+        "mockups-wireframes",
+        "moscow-method",
+        "mvp-minimal-viable-product",
+        "non-functional-requirements",
+        "north-star-metrics",
+        "okr-framework",
+        "personas",
+        "pestel-analyse",
+        "pilot-beta",
+        "porters-five-forces",
+        "positioning-template",
+        "prd-document",
+        "pricing-strategy-canvas",
+        "problem-statement",
+        "product-lifecycle",
+        "product-market-fit",
+        "product-strategy",
+        "product-vision-board",
+        "product-vision-board-extended",
+        "product-vision-statement",
+        "prototyp",
+        "rice-scoring",
+        "roadmap",
+        "sales-playbook",
+        "security-architecture-canvas",
+        "segmentation-matrix",
+        "service-blueprints",
+        "seven-powers",
+        "sprint-planning",
+        "stakeholder-mapping",
+        "storyboards",
+        "stp-model",
+        "surveys-questionnaires",
+        "swot-analyse",
+        "system-architecture-diagram",
+        "tech-stack-selection-matrix",
+        "uac-tracker",
+        "ugc-tracker",
+        "usability-testing",
+        "user-interviews",
+        "user-journey-mapping",
+        "user-story-mapping"
+      ],
+      "agents": [
+        "space-market",
+        "space-problem",
+        "space-product",
+        "space-solution",
+        "space-strategy",
+        "specialist-architect",
+        "specialist-branding",
+        "specialist-challenger",
+        "specialist-legal",
+        "specialist-researcher",
+        "specialist-security"
+      ],
+      "weitere_befehle": [
+        "tech-radar"
+      ],
+      "wegweiser": [
+        "start",
+        "strategy",
+        "problem",
+        "solution",
+        "product",
+        "market"
+      ],
+      "hilfs_skills": [
+        "method-finder",
+        "pdt-memory"
+      ],
+      "installation": {
+        "marketplace": "pdt",
+        "installieren": "claude plugin install pdt@pdt"
+      },
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "quelle_stand": {
+        "repo": "productdesigntoolkit/pdt-claude-plugin",
+        "ref": "main",
+        "commit": "b69e4616c4b1d961a3b6cd52410dccce8c3afa25"
+      }
+    }
   ]
 };

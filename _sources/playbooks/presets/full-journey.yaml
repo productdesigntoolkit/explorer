@@ -1,0 +1,94 @@
+# Full Journey Preset
+# 5-Tage Bootcamp durch alle 5 Spaces
+
+id: full-journey
+name: Full Journey
+description: Komplette Produktentwicklung von Strategy bis Market
+
+defaults:
+  days: 5
+  audience: [practitioners, advanced]
+  language: de
+  include_ai_prompts: true
+  include_teacher_doc: true
+
+scope:
+  spaces: [strategy, problem, solution, product, market]
+  priority_filter: [1]
+
+structure:
+  day_1:
+    title: Strategy & Vision
+    focus: Strategische Grundlagen und Geschäftsmodell
+    templates:
+      - id: business-model-canvas
+        duration: 120
+      - id: okr-framework
+        duration: 90
+      - id: swot-analyse
+        duration: 60
+      - id: market-strategy
+        duration: 90
+    total_minutes: 360
+
+  day_2:
+    title: Problem Discovery
+    focus: Nutzerforschung und Problemverständnis
+    templates:
+      - id: problem-statement
+        duration: 60
+      - id: jobs-to-be-done-framework
+        duration: 90
+      - id: personas
+        duration: 90
+      - id: user-journey-mapping
+        duration: 120
+    total_minutes: 360
+
+  day_3:
+    title: Solution Design
+    focus: Lösungsentwicklung und Prototyping
+    templates:
+      - id: value-proposition-canvas
+        duration: 90
+      - id: how-might-we
+        duration: 45
+      - id: product-vision-statement
+        duration: 60
+      - id: prototyp
+        duration: 165
+    total_minutes: 360
+
+  day_4:
+    title: Product Definition
+    focus: Produktplanung und Priorisierung
+    templates:
+      - id: product-vision-board
+        duration: 90
+      - id: user-story-mapping
+        duration: 120
+      - id: roadmap
+        duration: 90
+      - id: rice-scoring
+        duration: 60
+    total_minutes: 360
+
+  day_5:
+    title: Go-to-Market
+    focus: Markteinführung und Marketing
+    templates:
+      - id: positioning-template
+        duration: 90
+      - id: go-to-market-strategy
+        duration: 120
+      - id: marketing-kpi-dashboard
+        duration: 90
+      - id: aarrr-framework
+        duration: 60
+    total_minutes: 360
+
+tags:
+  - comprehensive
+  - bootcamp
+  - advanced
+  - end-to-end

@@ -92,11 +92,32 @@ def main():
           {k: len(v) for k, v in data["methods"].items()} ==
           {k: sum(1 for s in skills if s["bereich"] + "-space" == k) for k in data["methods"]})
 
+    # ---- agents and plugin (B1.3) ----
+    agents, plugins = data["agents"], data["plugins"]
+    aids = [a["id"] for a in agents]
+    check("11 agents, ids unique", len(agents) == 11 and len(set(aids)) == 11, str(len(agents)))
+    check("5 bereichs-agents (one per bereich) and 6 spezialisten",
+          sorted(a["bereich"] for a in agents if a["rolle"] == "bereichs-agent") ==
+          sorted(b["id"] for b in data["bereiche"]) and
+          sum(1 for a in agents if a["rolle"] == "spezialist" and a["bereich"] is None) == 6)
+    check("agent fields complete", all(a["id"] and a["name"] and a["einzeiler"] and a["plugin"] == "pdt"
+                                       and a["download"] == "ja" for a in agents))
+    check("agent skill references are known skills or plugin commands",
+          all(sid in set(ids) | set(plugins[0]["weitere_befehle"]) for a in agents for sid in a.get("skills", [])))
+    check("one plugin pdt, agents list equals the 11 ids", len(plugins) == 1 and plugins[0]["id"] == "pdt"
+          and plugins[0]["agents"] == aids)
+    check("plugin skills are directory skills with download ja, none of the five",
+          all(i in set(ids) and i not in nein for i in plugins[0]["skills"]) and len(plugins[0]["skills"]) == 80,
+          str(len(plugins[0]["skills"])))
+    check("plugin lists version, installation, 2 helper skills",
+          plugins[0]["version"] and plugins[0]["installation"]["installieren"] and
+          plugins[0]["hilfs_skills"] == ["method-finder", "pdt-memory"])
+
     # ---- negative, on a temporary copy ----
     tmp = tempfile.mkdtemp(prefix="pdt-skill-model-")
     real_root = build.ROOT
     try:
-        for d in SPACE_DIRS + ["skills"]:
+        for d in SPACE_DIRS + ["skills", "_sources"]:
             shutil.copytree(os.path.join(HERE, d), os.path.join(tmp, d))
         build.ROOT = tmp
 

@@ -1,0 +1,67 @@
+# Discovery Sprint, 3 Tage (Preset)
+# 3-Tage Workshop für Problem Discovery und Solution Validation
+
+id: discovery-sprint-3d
+name: Discovery Sprint, 3 Tage
+description: Schnelle Validierung von Problem und Lösungsansatz
+
+defaults:
+  days: 3
+  audience: [students, practitioners]
+  language: de
+  include_ai_prompts: true
+  include_teacher_doc: true
+
+scope:
+  spaces: [problem, solution]
+  priority_filter: [1, 2]
+
+structure:
+  day_1:
+    title: Problem Discovery
+    focus: Problemverständnis und Nutzerforschung
+    templates:
+      - id: problem-statement
+        duration: 60
+      - id: jobs-to-be-done-framework
+        duration: 90
+      - id: personas
+        duration: 90
+      - id: empathy-map
+        duration: 60
+    total_minutes: 300
+
+  day_2:
+    title: Solution Ideation
+    focus: Lösungsideen entwickeln und visualisieren
+    templates:
+      - id: value-proposition-canvas
+        duration: 90
+      - id: how-might-we
+        duration: 45
+      - id: crazy-8s
+        duration: 30
+      - id: storyboards
+        duration: 60
+      - id: prototyp
+        duration: 75
+    total_minutes: 300
+
+  day_3:
+    title: Solution Validation
+    focus: Prototyp testen und MVP definieren
+    templates:
+      - id: prototyp
+        duration: 105
+        note: Fortsetzung von Tag 2
+      - id: usability-testing
+        duration: 120
+      - id: mvp-minimal-viable-product
+        duration: 75
+    total_minutes: 300
+
+tags:
+  - discovery
+  - validation
+  - beginner-friendly
+  - hands-on

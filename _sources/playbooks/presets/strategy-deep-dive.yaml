@@ -1,0 +1,67 @@
+# Strategy Deep Dive Preset
+# 1-2 Tage Executive Workshop
+
+id: strategy-deep-dive
+name: Strategy Deep Dive
+description: Strategische Analyse und Ausrichtung für Führungskräfte
+
+defaults:
+  days: 2
+  audience: [executives, leadership]
+  language: de
+  include_ai_prompts: true
+  include_teacher_doc: true
+
+scope:
+  spaces: [strategy]
+  priority_filter: [1, 2]
+
+structure:
+  day_1:
+    title: Analysis & Assessment
+    focus: Ist-Analyse und Umfeldbetrachtung
+    templates:
+      - id: swot-analyse
+        duration: 60
+      - id: pestel-analyse
+        duration: 90
+      - id: porters-five-forces
+        duration: 90
+      - id: business-model-canvas
+        duration: 120
+    total_minutes: 360
+
+  day_2:
+    title: Strategy & Direction
+    focus: Strategieentwicklung und Zielsetzung
+    templates:
+      - id: okr-framework
+        duration: 90
+      - id: market-sizing-tam-sam-som
+        duration: 90
+      - id: market-strategy
+        duration: 90
+      - id: product-strategy
+        duration: 90
+    total_minutes: 360
+
+alternative_1_day:
+  title: Strategy Intensive
+  templates:
+    - id: swot-analyse
+      duration: 45
+    - id: business-model-canvas
+      duration: 90
+    - id: okr-framework
+      duration: 60
+    - id: market-strategy
+      duration: 75
+    - id: product-strategy
+      duration: 60
+  total_minutes: 330
+
+tags:
+  - strategy
+  - executive
+  - leadership
+  - analysis

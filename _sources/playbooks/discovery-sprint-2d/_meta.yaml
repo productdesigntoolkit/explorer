@@ -1,0 +1,136 @@
+# Discovery Sprint – 2 Tage Playbook
+# Generiert: 2026-02-08
+
+id: discovery-sprint-2d
+name: "Discovery Sprint – 2 Tage"
+version: "1.0.0"
+created: "2026-02-08"
+updated: "2026-02-08"
+
+scope:
+  spaces:
+    - problem
+    - solution
+
+duration:
+  days: 2
+  hours_total: 17.25
+  minutes_total: 1035
+
+audience: students
+language: de
+
+templates:
+  # Tag 1 - Problem Discovery
+  - id: problem-statement
+    name: Problem Statement
+    space: problem
+    priority: 1
+    day: 1
+    sequence: 1
+    duration_minutes: 60
+
+  - id: user-interviews
+    name: User Interviews
+    space: problem
+    priority: 1
+    day: 1
+    sequence: 2
+    duration_minutes: 120
+
+  - id: personas
+    name: Personas
+    space: problem
+    priority: 1
+    day: 1
+    sequence: 3
+    duration_minutes: 90
+
+  - id: empathy-map
+    name: Empathy Maps
+    space: problem
+    priority: 1
+    day: 1
+    sequence: 4
+    duration_minutes: 60
+
+  - id: jobs-to-be-done-framework
+    name: Jobs-to-be-Done Framework
+    space: problem
+    priority: 1
+    day: 1
+    sequence: 5
+    duration_minutes: 90
+
+  - id: value-proposition-jobs-to-be-done
+    name: Value Proposition (Jobs)
+    space: problem
+    priority: 1
+    day: 1
+    sequence: 6
+    duration_minutes: 60
+
+  - id: value-proposition-pains-and-gains
+    name: Value Proposition (Pains & Gains)
+    space: problem
+    priority: 1
+    day: 1
+    sequence: 7
+    duration_minutes: 60
+
+  # Tag 2 - Solution Development
+  - id: how-might-we
+    name: How Might We Questions
+    space: solution
+    priority: 1
+    day: 2
+    sequence: 1
+    duration_minutes: 45
+
+  - id: crazy-8s
+    name: Crazy 8s
+    space: solution
+    priority: 2
+    day: 2
+    sequence: 2
+    duration_minutes: 30
+
+  - id: product-vision-statement
+    name: Product Vision Statement
+    space: solution
+    priority: 1
+    day: 2
+    sequence: 3
+    duration_minutes: 60
+
+  - id: prototyp
+    name: Prototype
+    space: solution
+    priority: 1
+    day: 2
+    sequence: 4
+    duration_minutes: 180
+
+  - id: mvp-minimal-viable-product
+    name: MVP Definition
+    space: solution
+    priority: 1
+    day: 2
+    sequence: 5
+    duration_minutes: 90
+
+  - id: value-proposition-canvas
+    name: Value Proposition Canvas
+    space: solution
+    priority: 1
+    day: 2
+    sequence: 6
+    duration_minutes: 90
+
+tags:
+  - discovery
+  - problem-space
+  - solution-space
+  - user-research
+  - prototyping
+  - intensive

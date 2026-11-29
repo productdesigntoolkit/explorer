@@ -1,0 +1,17 @@
+# PDT Playbooks Index
+# Automatisch aktualisiert bei Playbook-Generierung
+
+version: "1.0.0"
+last_updated: "2026-02-08"
+
+playbooks:
+  - id: discovery-sprint-2d
+    name: Discovery Sprint – 2 Tage
+    spaces: [problem, solution]
+    days: 2
+    audience: [students, practitioners]
+    templates_count: 13
+    hours_total: 17.25
+    created: "2026-02-08"
+    path: playbooks/discovery-sprint-2d/
+    tags: [discovery, problem-space, solution-space, user-research, prototyping, intensive]

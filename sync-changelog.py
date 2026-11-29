@@ -14,18 +14,9 @@ Nur Standardbibliothek.
 
 import os, re, sys, json, argparse, datetime
 
+import pdtlib
+
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
-
-
-def frontmatter(path):
-    s = open(path, encoding="utf-8").read()
-    end = s.find("\n---", 3)
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm
 
 
 def find_method(gitbook, mid):
@@ -36,15 +27,14 @@ def find_method(gitbook, mid):
         for fn in sorted(os.listdir(d)):
             if not fn.endswith(".md") or fn == "README.md":
                 continue
-            fm = frontmatter(os.path.join(d, fn))
+            fm = pdtlib.read_frontmatter(os.path.join(d, fn))[0]
             if fm.get("skill") == mid:
                 return space, fm
     return None, None
 
 
 def total_methods(explorer):
-    src = open(os.path.join(explorer, "data.js"), encoding="utf-8").read()
-    d = json.loads(src.split("const PDT_DATA = ", 1)[1].rstrip().rstrip(";\n").rstrip(";"))
+    d = pdtlib.load_data_js(os.path.join(explorer, "data.js"))
     return sum(len(v) for v in d["methods"].values())
 
 

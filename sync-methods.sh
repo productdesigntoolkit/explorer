@@ -6,6 +6,10 @@
 #   ./sync-methods.sh          spiegeln, bauen, pruefen
 #   ./sync-methods.sh --check  nichts schreiben, nur melden was abweicht
 #
+# Rechte (rights-exceptions.json), Plugin und Playbooks werden nach _sources/
+# gespiegelt (sync-rights.py, sync-sources.py), damit der Build der GitHub
+# Action nur Dateien im Explorer braucht.
+#
 # Bewusst lokal und nicht als GitHub Action: gitbook-methods ist privat,
 # explorer ist oeffentlich. Ein Token dafuer im oeffentlichen Repo waere
 # ein zu hoher Preis fuer einen gesparten Handgriff.
@@ -41,6 +45,8 @@ if [[ $CHECK -eq 1 ]]; then
     drift=1
   fi
   [[ $drift -eq 0 ]] && echo "  Spiegel aktuell."
+  python3 "$EXPLORER/sync-rights.py" --root "$ROOT" --check || drift=1
+  python3 "$EXPLORER/sync-sources.py" --check || drift=1
   python3 "$EXPLORER/sync-summary.py" --root "$ROOT" --check || drift=1
   python3 "$EXPLORER/sync-space-readmes.py" --root "$ROOT" --check || drift=1
   python3 "$EXPLORER/sync-commands.py" --root "$ROOT" --check || drift=1
@@ -87,6 +93,11 @@ for f in "$SKILLS"/*.md; do
   cp "$f" "$EXPLORER/skills/"
 done
 echo "  skills: $(ls "$SKILLS"/*.md | grep -v '/README.md$' | wc -l | tr -d ' ') Skills"
+
+echo
+echo "Quellen fuer den Build (Rechte, Plugin, Playbooks) spiegeln"
+python3 "$EXPLORER/sync-rights.py" --root "$ROOT"
+python3 "$EXPLORER/sync-sources.py"
 
 echo
 echo "Bauen"

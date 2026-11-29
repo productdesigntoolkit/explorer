@@ -17,6 +17,8 @@ Exit 1, sobald ein Test fehlschlaegt. Nur Standardbibliothek.
 
 import os, re, sys, json, argparse, subprocess, zipfile, tempfile, shutil
 
+import pdtlib
+
 PLUGIN = "pdt-claude-plugin"
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 CMD_SECTIONS = ["Methode", "Deine Rolle", "Prozess", "Output-Format", "Sprache"]
@@ -26,21 +28,6 @@ results = []
 
 def check(group, name, ok, detail=""):
     results.append((group, name, bool(ok), detail))
-
-
-def frontmatter(path):
-    s = open(path, encoding="utf-8").read()
-    if not s.startswith("---"):
-        return {}, s
-    end = s.find("\n---", 3)
-    if end == -1:
-        return {}, s
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm, s[end + 4:]
 
 
 TOP = {"start", "strategy", "problem", "solution", "product", "market"}
@@ -59,7 +46,7 @@ def methods_with_skill(root):
         d = os.path.join(root, "gitbook-methods", space)
         for fn in os.listdir(d):
             if fn.endswith(".md") and fn != "README.md":
-                if frontmatter(os.path.join(d, fn))[0].get("skill"):
+                if pdtlib.read_frontmatter(os.path.join(d, fn))[0].get("skill"):
                     n += 1
     return n
 
@@ -116,7 +103,7 @@ def group_b(root):
 
     no_desc, has_name, no_hint, ws, todo, secs, nolink = [], [], [], [], [], [], []
     for mid, p in {**meths, **tops}.items():
-        fm, body = frontmatter(p)
+        fm, body = pdtlib.read_frontmatter(p)
         if not fm.get("description"):
             no_desc.append(mid)
         if "name" in fm:
@@ -153,7 +140,7 @@ def group_c(root):
     check("C", "C3 sechs Spezialisten", len([f for f in files if f.startswith("specialist-")]) == 6)
     no_desc, short, refs = [], [], []
     for name, p in files.items():
-        fm, body = frontmatter(p)
+        fm, body = pdtlib.read_frontmatter(p)
         if not fm.get("description"):
             no_desc.append(name)
         elif len(fm["description"]) < 80:
@@ -181,7 +168,7 @@ def group_d(root):
         check("D", f"D3 {name}/SKILL.md vorhanden", os.path.isfile(sp))
         if not os.path.isfile(sp):
             continue
-        fm, body = frontmatter(sp)
+        fm, body = pdtlib.read_frontmatter(sp)
         check("D", f"D4 {name} name stimmt mit Ordner", fm.get("name") == name, fm.get("name", ""))
         desc = fm.get("description", "")
         check("D", f"D5 {name} description mit Auslösern", len(desc) > 120 and ("when" in desc.lower() or "Use" in desc))
@@ -198,8 +185,7 @@ def group_e(root, here):
     r = subprocess.run([sys.executable, os.path.join(here, "check-methods.py"), "--root", root],
                        capture_output=True, text=True)
     check("E", "E2 Methodenkette fehlerfrei", r.returncode == 0)
-    data = json.loads(open(os.path.join(here, "data.js"), encoding="utf-8").read()
-                      .split("const PDT_DATA = ", 1)[1].rstrip().rstrip(";\n").rstrip(";"))
+    data = pdtlib.load_data_js(os.path.join(here, "data.js"))
     total = sum(len(v) for v in data["methods"].values())
     soll = methods_with_skill(root)
     check("E", "E3 ein Command je Methode mit Skill", len(method_commands(root)) == soll,
@@ -209,7 +195,7 @@ def group_e(root, here):
     for space in SPACES:
         for fn in os.listdir(os.path.join(gitbook, space)):
             if fn.endswith(".md") and fn != "README.md":
-                fm, _ = frontmatter(os.path.join(gitbook, space, fn))
+                fm, _ = pdtlib.read_frontmatter(os.path.join(gitbook, space, fn))
                 if fm.get("skill"):
                     ids.add(fm["skill"])
     r = subprocess.run([sys.executable, os.path.join(here, "build-plugin-docs.py"), "--root", root, "--check"],
@@ -232,7 +218,7 @@ def group_e(root, here):
     check("A", "A10 NOTICE vorhanden", os.path.isfile(nt))
     if os.path.isfile(nt):
         txt = open(nt, encoding="utf-8").read()
-        titles = {frontmatter(p_)[0].get("title") for p_ in method_commands(root).values()}
+        titles = {pdtlib.read_frontmatter(p_)[0].get("title") for p_ in method_commands(root).values()}
         fehlend = [t for t in titles if t and t not in txt]
         check("E", "E9 jede Methode in der NOTICE genannt", not fehlend, ", ".join(sorted(fehlend)[:5]))
         urls = re.findall(r"https?://\S+", txt)

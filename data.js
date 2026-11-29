@@ -803,5 +803,3192 @@ const PDT_DATA = {
         "skill": "ugc-tracker"
       }
     ]
+  },
+  "bereiche": [
+    {
+      "id": "strategy",
+      "name": "Strategy Space",
+      "frage": "WHY",
+      "reihenfolge": 1,
+      "beschreibung": "Strategische Grundlagen und Positionierung"
+    },
+    {
+      "id": "problem",
+      "name": "Problem Space",
+      "frage": "WHAT",
+      "reihenfolge": 2,
+      "beschreibung": "Probleme und Nutzer verstehen"
+    },
+    {
+      "id": "solution",
+      "name": "Solution Space",
+      "frage": "WHAT",
+      "reihenfolge": 3,
+      "beschreibung": "Lösungskonzeption und Validierung"
+    },
+    {
+      "id": "product",
+      "name": "Product Space",
+      "frage": "HOW",
+      "reihenfolge": 4,
+      "beschreibung": "Produktentwicklung und -management"
+    },
+    {
+      "id": "market",
+      "name": "Market Space",
+      "frage": "WHEN",
+      "reihenfolge": 5,
+      "beschreibung": "Markteinführung und Wachstum"
+    }
+  ],
+  "skills": [
+    {
+      "id": "bcg-matrix",
+      "title": "BCG Matrix",
+      "bereich": "strategy",
+      "group": "Portfolio & Innovation",
+      "oneliner": "Portfolio analysis by market growth and share",
+      "description": "Die BCG Matrix kategorisiert Produkte oder Geschäftsbereiche in vier Quadranten basierend auf Marktwachstum und relativem Marktanteil.",
+      "einsatz": "Nutze die BCG Matrix zur Portfolioanalyse und strategischen Planung in etablierten Unternehmen. Sie eignet sich besonders für die Bewertung mehrerer Produkte oder Geschäftsbereiche und die Entwicklung von Investitions- und Desinvestitionsstrategien.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/bcg_matrix",
+      "file": "BCG_Matrix.md",
+      "tags": [
+        "portfolio-innovation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "blue-ocean-4-actions-framework",
+      "title": "Blue Ocean 4 Actions Framework",
+      "bereich": "strategy",
+      "group": "Positioning & Advantage",
+      "oneliner": "Create uncontested market space",
+      "description": "Das Blue Ocean 4 Actions Framework hilft dabei, neue Markträume zu schaffen, indem es vier strategische Aktionen kombiniert: Eliminieren, Reduzieren, Erhöhen und Kreieren.",
+      "einsatz": "Verwende diese Methode, wenn du innovative Geschäftsmodelle entwickeln, bestehende Märkte revolutionieren oder dich klar von Mitbewerbern abgrenzen möchtest. Besonders wertvoll bei der Strategieentwicklung und Produktinnovation in gesättigten Märkten.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/blue_ocean_4_actions_framework",
+      "file": "Blue_Ocean_4_Actions_Framework.md",
+      "tags": [
+        "positioning-advantage"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "business-model-canvas",
+      "title": "Business Model Canvas",
+      "bereich": "strategy",
+      "group": "Business Model & Pricing",
+      "oneliner": "Map all 9 building blocks of a business model",
+      "description": "Das Business Model Canvas visualisiert alle wichtigen Bausteine eines Geschäftsmodells auf einer einzigen Seite.",
+      "einsatz": "Die Methode eignet sich ideal für die Entwicklung neuer Geschäftsmodelle, die Analyse bestehender Unternehmen oder die Überprüfung von Produktideen. Sie wird besonders in frühen Projektphasen eingesetzt, um alle relevanten Aspekte eines Geschäfts zu erfassen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/business_model_canvas",
+      "file": "Business_Model_Canvas.md",
+      "tags": [
+        "business-model-pricing"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-SA-3.0",
+        "rechteinhaber": "Strategyzer AG",
+        "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
+      },
+      "download": "nein",
+      "zugang": "explorer",
+      "hat_skill_datei": false
+    },
+    {
+      "id": "ecosystem-canvas",
+      "title": "Ecosystem Canvas",
+      "bereich": "strategy",
+      "group": "Business Model & Pricing",
+      "oneliner": "Design a collaborative business model across ecosystem participants",
+      "description": "Das Ecosystem Canvas visualisiert alle wichtigen Bausteine eines kollaborativen Geschäftsmodells auf einer einzigen Seite und klärt, wer was beiträgt, braucht und bekommt.",
+      "einsatz": "Das Canvas eignet sich für alle, die innovative Geschäftsideen innerhalb eines bestehenden oder neu zu erschliessenden Netzwerks entwickeln, überprüfen und weiterdenken wollen und dabei auf Partner, Plattformen oder vernetzte Märkte angewiesen sind. Es unterstützt Unternehmen beim Verstehen, Gestalten und Kommunizieren von Geschäftsmodellen im Ökosystem und gibt komplementären Geschäftspartnern ei",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/ecosystem_canvas",
+      "file": "Ecosystem_Canvas.md",
+      "tags": [
+        "business-model-pricing"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "impact-mapping-strategy",
+      "title": "Impact Mapping (Strategy)",
+      "bereich": "strategy",
+      "group": "Direction & Goals",
+      "oneliner": "Connect strategic goals to deliverables",
+      "description": "Impact Mapping visualisiert den strategischen Weg von Geschäftszielen über Akteure und deren Verhaltensänderungen hin zu konkreten Produktfunktionen.",
+      "einsatz": "Impact Mapping eignet sich ideal für die strategische Produktplanung, Roadmap-Erstellung und Stakeholder-Alignment. Besonders wertvoll bei komplexen Produkten mit vielen Beteiligten oder wenn der Zusammenhang zwischen Features und Geschäftszielen unklar ist.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/impact_mapping_strategy_",
+      "file": "Impact_Mapping_Strategy_.md",
+      "tags": [
+        "direction-goals"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "innovation-matrix",
+      "title": "Innovationsmatrix",
+      "bereich": "strategy",
+      "group": "Portfolio & Innovation",
+      "oneliner": "Map innovation opportunities",
+      "description": "Die Innovationsmatrix (auch Three Horizons of Growth) strukturiert Innovationsaktivitäten entlang dreier Zeithorizonte: Kerngeschäft optimieren (H1), Wachstumsfelder entwickeln (H2) und disruptive Ideen erkunden (H3).",
+      "einsatz": "Einsatz im Strategy Space zu Beginn der Vision Discovery, vor Marktstrategie und OKRs. Die Matrix zwingt zur expliziten Entscheidung, wie viel Energie in das bestehende Kerngeschäft und wie viel in zukünftige Geschäftsmöglichkeiten fliesst. Typische Verteilung: 70% H1, 20% H2, 10% H3, bewusste Abweichungen begründen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/innovationsmatrix",
+      "file": "Innovationsmatrix.md",
+      "tags": [
+        "portfolio-innovation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "market-sizing-tam-sam-som",
+      "title": "Market Sizing TAM SAM SOM",
+      "bereich": "strategy",
+      "group": "Market & Environment",
+      "oneliner": "Estimate addressable market",
+      "description": "Market Sizing analysiert das Marktpotenzial in drei Dimensionen: Total Addressable Market (TAM), Serviceable Addressable Market (SAM) und Serviceable Obtainable Market (SOM).",
+      "einsatz": "Verwende Market Sizing in der frühen Geschäftsentwicklung, bei Investorenpräsentationen oder strategischen Planungen. Die Methode eignet sich besonders für Startups, neue Produktlaunches und Markteintrittsentscheidungen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/market_sizing_tam_sam_som_",
+      "file": "Market_Sizing_TAM_SAM_SOM_.md",
+      "tags": [
+        "market-environment"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "market-strategy",
+      "title": "Marktstrategie",
+      "bereich": "strategy",
+      "group": "Direction & Goals",
+      "oneliner": "Define market strategy",
+      "description": "Die Marktstrategie definiert, wie ein Produkt oder Service erfolgreich am Markt positioniert wird.",
+      "einsatz": "Diese Methode wird eingesetzt, um vor der Produktentwicklung oder Markteinführung eine fundierte strategische Grundlage zu schaffen. Sie hilft dabei, Marktchancen zu identifizieren, die optimale Zielgruppe zu definieren und sich erfolgreich von der Konkurrenz zu differenzieren.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/marktstrategie",
+      "file": "Marktstrategie.md",
+      "tags": [
+        "direction-goals"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "north-star-metrics",
+      "title": "North Star Metrics",
+      "bereich": "strategy",
+      "group": "Direction & Goals",
+      "oneliner": "Define the one metric that captures delivered value",
+      "description": "Die North Star Metric (NSM) ist die eine Kennzahl, die den Kernwert misst, den ein Produkt für seine Nutzer schafft.",
+      "einsatz": "Einsatz wenn das Team einen einheitlichen Fokus braucht und verhindert werden soll, dass verschiedene Bereiche auf widersprüchliche Metriken optimieren. Die North Star Metric ist besonders wertvoll für Produktteams die skalieren, da sie verhindert, dass lokale Optimierungen den globalen Produkterfolg untergraben. Sie ergänzt OKRs als langfristigen Kompass über mehrere Quartale hinweg.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/north_star_metrics",
+      "file": "North_Star_Metrics.md",
+      "tags": [
+        "direction-goals"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "okr-framework",
+      "title": "OKR Framework",
+      "bereich": "strategy",
+      "group": "Direction & Goals",
+      "oneliner": "Objectives and Key Results",
+      "description": "Das OKR Framework (Objectives and Key Results) ist eine Zielsetzungsmethode, die ambitionierte Ziele mit messbaren Ergebnissen verknüpft.",
+      "einsatz": "Das Framework wird eingesetzt, um strategische Ziele in konkrete, messbare Ergebnisse zu übersetzen und die Ausrichtung zwischen verschiedenen Teams zu gewährleisten. Besonders wertvoll für Produktteams, Startups und agile Organisationen, die schnell auf Veränderungen reagieren müssen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/okr_framework",
+      "file": "OKR_Framework.md",
+      "tags": [
+        "direction-goals"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "pestel-analyse",
+      "title": "PESTEL Analyse",
+      "bereich": "strategy",
+      "group": "Market & Environment",
+      "oneliner": "Macro-environmental factors",
+      "description": "Die PESTEL Analyse untersucht systematisch sechs externe Einflussfaktoren (Political, Economic, Social, Technological, Environmental, Legal) auf ein Unternehmen oder Projekt.",
+      "einsatz": "Verwende die PESTEL Analyse zu Beginn von Projekten, bei Marktanalysen oder strategischen Planungen. Sie eignet sich besonders für die Bewertung neuer Märkte, Produkteinführungen oder bei grundlegenden Geschäftsentscheidungen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/pestel_analyse",
+      "file": "PESTEL_Analyse.md",
+      "tags": [
+        "market-environment"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "porters-five-forces",
+      "title": "Porters Five Forces",
+      "bereich": "strategy",
+      "group": "Market & Environment",
+      "oneliner": "Industry competitive forces",
+      "description": "Porter's Five Forces ist ein strategisches Analyseframework zur Bewertung der Wettbewerbsintensität und Attraktivität einer Branche.",
+      "einsatz": "Verwende Porter's Five Forces bei der Marktanalyse, Strategieentwicklung oder vor dem Markteintritt. Die Methode eignet sich besonders gut für die Bewertung neuer Geschäftsfelder, die Analyse der Wettbewerbssituation und die Identifikation von Chancen und Risiken in bestehenden Märkten.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/porters_five_forces",
+      "file": "Porters_Five_Forces.md",
+      "tags": [
+        "market-environment"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "pricing-strategy-canvas",
+      "title": "Pricing Strategy Canvas",
+      "bereich": "strategy",
+      "group": "Business Model & Pricing",
+      "oneliner": "Pricing model design",
+      "description": "Der Pricing Strategy Canvas ist ein strategisches Tool zur systematischen Entwicklung und Visualisierung einer durchdachten Preisstrategie.",
+      "einsatz": "Diese Methode eignet sich für die strategische Preisfindung bei neuen Produkten, die Überprüfung bestehender Preisstrategien oder bei der Marktpositionierung. Besonders wertvoll ist das Canvas bei komplexen Produkten mit verschiedenen Zielgruppen und Wertversprechen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/pricing_strategy_canvas",
+      "file": "Pricing_Strategy_Canvas.md",
+      "tags": [
+        "business-model-pricing"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "product-lifecycle",
+      "title": "Product Lifecycle",
+      "bereich": "strategy",
+      "group": "Market & Environment",
+      "oneliner": "Product maturity stages",
+      "description": "Der Produktlebenszyklus beschreibt die vier Phasen Einführung, Wachstum, Reife und Rückgang, die ein Produkt im Markt durchläuft, und leitet daraus die jeweils passende Strategie ab.",
+      "einsatz": "Verwende das Modell, wenn Investitionen, Preisstrategie oder Produktentwicklung für ein bestehendes Produkt neu ausgerichtet werden. Es liefert den zeitlichen Kontext für alle übrigen strategischen Entscheidungen und beantwortet die Frage, ob ausgebaut, verteidigt oder abgelöst werden soll.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/product_lifecycle",
+      "file": "Product_Lifecycle.md",
+      "tags": [
+        "market-environment"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "product-strategy",
+      "title": "Produktstrategie",
+      "bereich": "strategy",
+      "group": "Direction & Goals",
+      "oneliner": "Product strategy definition",
+      "description": "Die Produktstrategie definiert die langfristige Vision und den strategischen Rahmen für die Produktentwicklung.",
+      "einsatz": "Die Produktstrategie wird zu Beginn der Produktentwicklung oder bei strategischen Neuausrichtungen eingesetzt. Sie dient als Kompass für Product Manager, Entwicklungsteams und Stakeholder, um konsistente und zielgerichtete Produktentscheidungen zu treffen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/produktstrategie",
+      "file": "Produktstrategie.md",
+      "tags": [
+        "direction-goals"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "stp-model",
+      "title": "STP Model",
+      "bereich": "strategy",
+      "group": "Positioning & Advantage",
+      "oneliner": "Segmentation, targeting and positioning",
+      "description": "Das STP Model (Segmentation, Targeting, Positioning) strukturiert die Marktbearbeitung in drei aufeinanderfolgenden Schritten: Zuerst wird der Markt in homogene Segmente aufgeteilt, dann wird das attraktivste Zielsegment ausgewählt, und schliesslich wird eine differenzierte Positionierung für dieses Segment entwickelt.",
+      "einsatz": "Einsatz bei der Entwicklung einer Go-to-Market-Strategie, bei der Repositionierung eines bestehenden Produkts, oder wenn das Team definieren muss, wen es mit welcher Botschaft erreichen will. Das STP Model ist die Brücke zwischen Marktanalyse (PESTEL, Porters Five Forces) und operativer Marktstrategie (GTM, Marketing Strategy Canvas). Besonders wertvoll wenn verschiedene Kundensegmente unterschied",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/stp_model",
+      "file": "STP_Model.md",
+      "tags": [
+        "positioning-advantage"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "swot-analyse",
+      "title": "SWOT Analyse",
+      "bereich": "strategy",
+      "group": "Positioning & Advantage",
+      "oneliner": "Strengths, Weaknesses, Opportunities, Threats",
+      "description": "Die SWOT-Analyse erfasst interne Stärken und Schwächen sowie externe Chancen und Risiken.",
+      "einsatz": "Einsatz im Strategy Space zur Situationsanalyse vor wichtigen Entscheidungen: Produkt-Launch, Markteintritt, Pivot, Portfolio-Anpassung. SWOT allein liefert nur eine Bestandsaufnahme; erst die TOWS-Kombination erzeugt konkrete Handlungsoptionen und macht die Analyse zu einer Entscheidungsgrundlage.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/swot_analyse",
+      "file": "SWOT_Analyse.md",
+      "tags": [
+        "positioning-advantage"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "seven-powers",
+      "title": "Seven Powers",
+      "bereich": "strategy",
+      "group": "Positioning & Advantage",
+      "oneliner": "Test which structure keeps an advantage defensible",
+      "description": "7 Powers ist ein Analyseraster von Hamilton Helmer, das die sieben Strukturen benennt, die einem Unternehmen dauerhaft überdurchschnittliche Renditen sichern.",
+      "einsatz": "Verwende 7 Powers, wenn die Frage lautet, ob ein Geschäftsmodell verteidigbar ist, nicht nur ob es funktioniert. Die Methode eignet sich für die Standortbestimmung eines bestehenden Produkts, für die Bewertung von Wachstumsoptionen und als Prüfschritt in Business Cases, bevor investiert wird. Sie ergänzt Porters Five Forces: Five Forces analysiert die Branche von aussen, 7 Powers die Position der ",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/seven-powers",
+      "file": "seven-powers.md",
+      "tags": [
+        "positioning-advantage"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "affinity-mapping",
+      "title": "Affinity Mapping",
+      "bereich": "problem",
+      "group": "Synthesis & Analysis",
+      "oneliner": "Clustering research findings into themes",
+      "description": "Affinity Mapping ist eine kollaborative Methode, um grosse Mengen qualitativer Daten durch Gruppierung ähnlicher Inhalte zu strukturieren und Muster zu erkennen.",
+      "einsatz": "Die Methode wird nach Nutzerinterviews, Brainstorming-Sessions oder Workshops eingesetzt, wenn viele unstrukturierte Daten vorliegen. Sie eignet sich besonders für die Analyse von Nutzerbedürfnissen, die Identifikation von Problemen oder die Entwicklung von Lösungsansätzen aus gesammelten Erkenntnissen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/affinity_mapping",
+      "file": "Affinity_Mapping.md",
+      "tags": [
+        "synthesis-analysis"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "competitive-analysis",
+      "title": "Competitive Analysis",
+      "bereich": "problem",
+      "group": "Problem Definition",
+      "oneliner": "Competitive landscape",
+      "description": "Eine systematische Untersuchung der Konkurrenz, um deren Stärken, Schwächen und Strategien zu verstehen.",
+      "einsatz": "Die Competitive Analysis wird eingesetzt, um den Wettbewerb zu verstehen, Benchmarks zu setzen und strategische Entscheidungen zu treffen. Sie ist besonders wertvoll in der frühen Produktentwicklung, bei Markteinführungen oder zur regelmässigen Marktbeobachtung.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/competitive_analysis",
+      "file": "Competitive_Analysis.md",
+      "tags": [
+        "problem-definition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "contextual-inquiry-observation",
+      "title": "Contextual Inquiry - Observation",
+      "bereich": "problem",
+      "group": "Research & Discovery",
+      "oneliner": "Observing users in their environment",
+      "description": "Bei der Contextual Inquiry werden Nutzer direkt in ihrer natürlichen Arbeits- oder Nutzungsumgebung beobachtet.",
+      "einsatz": "Du setzt diese Methode ein, wenn du das tatsächliche Nutzerverhalten in der realen Umgebung verstehen möchtest. Besonders wertvoll ist sie zu Beginn eines Projekts oder bei komplexen Arbeitsprozessen, wo Nutzer ihre Gewohnheiten oft nicht bewusst reflektieren können.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/contextual_inquiry_-_observation",
+      "file": "Contextual_Inquiry_-_Observation.md",
+      "tags": [
+        "research-discovery"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "customer-journey-mapping",
+      "title": "Customer Journey Mapping",
+      "bereich": "problem",
+      "group": "Synthesis & Analysis",
+      "oneliner": "End-to-end user experience",
+      "description": "Customer Journey Mapping visualisiert die gesamte Erfahrung eines Kunden mit einem Produkt oder Service über alle Berührungspunkte hinweg.",
+      "einsatz": "Diese Methode wird eingesetzt, um die Kundenperspektive zu verstehen und Verbesserungsmöglichkeiten in der Customer Experience zu finden. Sie eignet sich besonders für die Analyse bestehender Services oder die Entwicklung neuer Kundenerlebnisse in allen Projektphasen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/customer_journey_mapping",
+      "file": "Customer_Journey_Mapping.md",
+      "tags": [
+        "synthesis-analysis"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "empathy-map",
+      "title": "Empathy Maps",
+      "bereich": "problem",
+      "group": "Synthesis & Analysis",
+      "oneliner": "Understanding what users think, feel, say, do",
+      "description": "Eine Empathy Map visualisiert, was eine Persona sieht, hört, sagt, tut, denkt und fühlt, sowie ihre Pains und Gains.",
+      "einsatz": "Einsatz im Problem Space nach User Interviews und Beobachtungen, vor oder parallel zum Customer Profile des Value Proposition Canvas. Die Empathy Map zwingt dazu, Erkenntnisse aus Research in die Perspektive der Persona zu übersetzen und verhindert, dass Teams zu früh in Lösungsdenken abgleiten.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/empathy_maps",
+      "file": "Empathy_Maps.md",
+      "tags": [
+        "synthesis-analysis"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "ideal-customer-profile-icp",
+      "title": "Ideal Customer Profile (ICP)",
+      "bereich": "problem",
+      "group": "Research & Discovery",
+      "oneliner": "Defining which customer segment to research",
+      "description": "Ein strategisches Profil deines perfekten Kunden, das die Merkmale jener Unternehmen oder Personen beschreibt, die den höchsten Nutzen aus deinem Produkt ziehen und gleichzeitig den grössten Wert für dein Geschäft generieren.",
+      "einsatz": "Einsatz in frühen Phasen der Produktentwicklung, im Go-to-Market und in der kontinuierlichen Verfeinerung der Vertriebs- und Marketingstrategie. Das ICP fokussiert Ressourcen auf jene Zielgruppe, bei der Produkt-Market-Fit am wahrscheinlichsten ist und schärft Positionierung, Messaging sowie Lead-Qualifizierung. Besonders relevant für B2B-Geschäftsmodelle, SaaS und Account-Based Marketing.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/ideal_customer_profile_icp",
+      "file": "Ideal_Customer_Profile_ICP.md",
+      "tags": [
+        "research-discovery"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "impact-mapping-discovery",
+      "title": "Impact Mapping (Discovery)",
+      "bereich": "problem",
+      "group": "Value Discovery",
+      "oneliner": "Connecting business goals to user needs",
+      "description": "Impact Mapping ist eine strategische Planungsmethode, die das \\\"Warum\\\" (Geschäftsziele) mit dem \\\"Wer\\\" (Akteure), dem \\\"Wie\\\" (Verhalten) und dem \\\"Was\\\" (Deliverables) verknüpft.",
+      "einsatz": "Impact Mapping eignet sich ideal zu Projektbeginn oder bei strategischen Neuausrichtungen, um Klarheit über Ziele und Prioritäten zu schaffen. Die Methode ist besonders wertvoll für Produktteams, die verstehen möchten, welche Features den grössten Einfluss auf die Unternehmensziele haben.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/impact_mapping_discovery_",
+      "file": "Impact_Mapping_Discovery_.md",
+      "tags": [
+        "value-discovery"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "jobs-to-be-done-framework",
+      "title": "Jobs-to-be-Done Framework",
+      "bereich": "problem",
+      "group": "Problem Definition",
+      "oneliner": "What users are trying to accomplish",
+      "description": "Das Jobs-to-be-Done Framework hilft dabei, die eigentlichen Aufgaben und Bedürfnisse zu verstehen, für die Kunden ein Produkt \\\"anheuern\\\".",
+      "einsatz": "Verwende diese Methode in der Recherche- und Definitionsphase, um Kundenbedürfnisse aus einer neuen Perspektive zu betrachten. Besonders wertvoll bei der Produktentwicklung, Marktanalyse und wenn bestehende Lösungen die wahren Kundenjobs nicht erfüllen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/jobs-to-be-done_framework",
+      "file": "Jobs-to-be-Done_Framework.md",
+      "tags": [
+        "problem-definition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "personas",
+      "title": "Personas",
+      "bereich": "problem",
+      "group": "Synthesis & Analysis",
+      "oneliner": "Representative user profiles",
+      "description": "Personas sind fiktive, aber datenbasierte Charaktere, die typische Nutzergruppen eines Produkts repräsentieren.",
+      "einsatz": "Verwende Personas in der Konzeptphase, um ein gemeinsames Verständnis deiner Zielgruppe zu schaffen. Sie eignen sich besonders gut für Produktstrategie-Meetings, Feature-Priorisierung und als Entscheidungshilfe bei Designfragen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/personas",
+      "file": "Personas.md",
+      "tags": [
+        "synthesis-analysis"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "problem-statement",
+      "title": "Problem Statement",
+      "bereich": "problem",
+      "group": "Problem Definition",
+      "oneliner": "Articulating the core problem",
+      "description": "Ein Problem Statement ist eine präzise, nutzerzentrierte Formulierung eines Design-Problems, die das \\\"Was\\\", \\\"Wer\\\" und \\\"Warum\\\" klar definiert.",
+      "einsatz": "Das Problem Statement wird nach der Recherche- und Analysephase eingesetzt, um die gesammelten Erkenntnisse in eine klare Problemdefinition zu überführen. Es eignet sich besonders zu Beginn der Ideation-Phase und als Referenzpunkt während des gesamten Design-Prozesses.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/problem_statement",
+      "file": "Problem_Statement.md",
+      "tags": [
+        "problem-definition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "stakeholder-mapping",
+      "title": "Stakeholder Mapping",
+      "bereich": "problem",
+      "group": "Research & Discovery",
+      "oneliner": "Identifying and prioritizing stakeholders",
+      "description": "Eine visuelle Methode zur Identifikation und Kategorisierung aller relevanten Personen, Gruppen und Organisationen, die von einem Projekt betroffen sind oder Einfluss darauf haben.",
+      "einsatz": "Wird zu Projektbeginn eingesetzt, um alle relevanten Akteure zu erfassen und deren Einfluss sowie Interesse am Projekt zu bewerten. Besonders wertvoll bei komplexen Projekten mit vielen beteiligten Parteien oder wenn politische und organisatorische Dynamiken eine Rolle spielen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/stakeholder_mapping",
+      "file": "Stakeholder_Mapping.md",
+      "tags": [
+        "research-discovery"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "surveys-questionnaires",
+      "title": "Surveys / Questionnaires",
+      "bereich": "problem",
+      "group": "Research & Discovery",
+      "oneliner": "Quantitative data collection",
+      "description": "Surveys sind strukturierte Befragungen zur systematischen Sammlung von Daten, Meinungen und Verhaltensmustern einer Zielgruppe.",
+      "einsatz": "Surveys werden eingesetzt, um quantitative Daten zu sammeln, Hypothesen zu validieren und Trends in grösseren Nutzergruppen zu identifizieren. Sie eignen sich besonders für die Marktforschung, Kundenzufriedenheitsmessung und die Bewertung von Produktkonzepten vor der Entwicklung.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/surveys_questionnaires",
+      "file": "Surveys_Questionnaires.md",
+      "tags": [
+        "research-discovery"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "user-interviews",
+      "title": "User Interviews",
+      "bereich": "problem",
+      "group": "Research & Discovery",
+      "oneliner": "Structured interviews to understand user needs",
+      "description": "User Interviews sind strukturierte Gespräche mit Zielnutzern, um deren Bedürfnisse, Verhaltensweisen und Schmerzpunkte zu verstehen.",
+      "einsatz": "User Interviews werden in der Discover- und Define-Phase eingesetzt, um Nutzerprobleme zu identifizieren und zu verstehen. Sie eignen sich besonders für die Entwicklung von Personas, User Journeys und zur Validierung von Annahmen über die Zielgruppe.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/user_interviews",
+      "file": "User_Interviews.md",
+      "tags": [
+        "research-discovery"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "user-journey-mapping",
+      "title": "User Journey Mapping",
+      "bereich": "problem",
+      "group": "Synthesis & Analysis",
+      "oneliner": "Detailed specific user flows",
+      "description": "User Journey Mapping visualisiert die komplette Erfahrung eines Nutzers mit einem Produkt oder Service über alle Berührungspunkte hinweg.",
+      "einsatz": "Diese Methode wird eingesetzt, um bestehende Nutzererfahrungen zu analysieren, Verbesserungspotentiale zu identifizieren und ein gemeinsames Verständnis für die Customer Experience im Team zu schaffen. Besonders wertvoll in der Analyse- und Konzeptionsphase von Produktentwicklungsprojekten.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/user_journey_mapping",
+      "file": "User_Journey_Mapping.md",
+      "tags": [
+        "synthesis-analysis"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "value-proposition-canvas-customer-profile",
+      "title": "Value Proposition Canvas — Customer Profile",
+      "bereich": "problem",
+      "group": "Value Discovery",
+      "oneliner": "Jobs, pains and gains on the customer side",
+      "description": "Das Customer Profile ist die linke Hälfte des Value Proposition Canvas und dient der systematischen Analyse der Zielkunden.",
+      "einsatz": "Einsatz am Ende der Problem Discovery, nach Empathy Map und Nutzerinterviews. Das Customer Profile wird ausgefüllt, bevor die Lösungsseite (Value Map) bearbeitet wird. Jobs, Pains und Gains werden bewusst ohne Lösungsbezug beschrieben, um Lösungs-Bias zu vermeiden.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/value_proposition_canvas_customer_profile",
+      "file": "Value_Proposition_Canvas_Customer_Profile.md",
+      "tags": [
+        "value-discovery"
+      ],
+      "lizenz": {
+        "spdx": null,
+        "rechteinhaber": "Strategyzer AG",
+        "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
+      },
+      "download": "nein",
+      "zugang": "explorer",
+      "hat_skill_datei": false
+    },
+    {
+      "id": "value-proposition-jobs-to-be-done",
+      "title": "Value Proposition Jobs to be done",
+      "bereich": "problem",
+      "group": "Value Discovery",
+      "oneliner": "Mapping value to user jobs",
+      "description": "Eine systematische Methode zur Identifikation und Analyse der wichtigsten Aufgaben, die Kunden zu erledigen versuchen.",
+      "einsatz": "Einsetzen in der frühen Produktentwicklung zur Kundenanalyse, bei der Überarbeitung bestehender Angebote oder zur Entwicklung neuer Geschäftsmodelle. Besonders wertvoll, wenn man über die offensichtlichen Funktionen hinaus verstehen möchte, welche emotionalen und sozialen Jobs Kunden erledigen wollen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/value_proposition_jobs_to_be_done",
+      "file": "Value_Proposition_Jobs_to_be_done.md",
+      "tags": [
+        "value-discovery"
+      ],
+      "lizenz": {
+        "spdx": null,
+        "rechteinhaber": "Strategyzer AG",
+        "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
+      },
+      "download": "nein",
+      "zugang": "explorer",
+      "hat_skill_datei": false
+    },
+    {
+      "id": "value-proposition-pains-and-gains",
+      "title": "Value Proposition Pains and Gains",
+      "bereich": "problem",
+      "group": "Value Discovery",
+      "oneliner": "User pains to relieve and gains to create",
+      "description": "Eine strukturierte Methode zur Analyse von Kundenproblemen (Pains) und gewünschten Nutzen (Gains), um daraus gezielte Wertversprechen zu entwickeln.",
+      "einsatz": "Diese Methode wird eingesetzt, um tiefere Einblicke in die Kundenbedürfnisse zu gewinnen und die Grundlage für eine überzeugende Value Proposition zu schaffen. Besonders wertvoll in der frühen Produktentwicklung, bei der Marktvalidierung oder wenn bestehende Angebote optimiert werden sollen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/value_proposition_pains_and_gains",
+      "file": "Value_Proposition_Pains_and_Gains.md",
+      "tags": [
+        "value-discovery"
+      ],
+      "lizenz": {
+        "spdx": null,
+        "rechteinhaber": "Strategyzer AG",
+        "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
+      },
+      "download": "nein",
+      "zugang": "explorer",
+      "hat_skill_datei": false
+    },
+    {
+      "id": "ab-testing",
+      "title": "A/B Testing",
+      "bereich": "solution",
+      "group": "Validation",
+      "oneliner": "Testing solution variants",
+      "description": "A/B Testing ist eine experimentelle Methode zur Optimierung von Produkteigenschaften durch den direkten Vergleich zweier Varianten mit echten Nutzern.",
+      "einsatz": "Nutze A/B Testing, wenn du konkrete Hypothesen über Produktverbesserungen testen möchtest, beispielsweise bei der Optimierung von Buttons, Layouts, Texten oder User Flows. Die Methode eignet sich besonders für digitale Produkte mit ausreichend Traffic und messbaren Zielmetriken.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/a_b_testing",
+      "file": "A_B_Testing.md",
+      "tags": [
+        "validation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "crazy-8s",
+      "title": "Crazy 8s",
+      "bereich": "solution",
+      "group": "Ideation",
+      "oneliner": "8 ideas in 8 minutes",
+      "description": "Crazy 8s ist eine zeitbasierte Brainstorming-Methode, bei der in 8 Minuten 8 verschiedene Lösungsideen skizziert werden.",
+      "einsatz": "Verwende Crazy 8s, wenn du schnell viele unterschiedliche Lösungsansätze für ein definiertes Problem generieren möchtest. Besonders effektiv nach der Problemdefinition oder vor detaillierteren Konzeptphasen, um kreative Blockaden zu überwinden.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/crazy_8s",
+      "file": "Crazy_8s.md",
+      "tags": [
+        "ideation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "how-might-we",
+      "title": "How Might We Questions",
+      "bereich": "solution",
+      "group": "Ideation",
+      "oneliner": "Reframing problems as opportunities",
+      "description": "How Might We Questions verwandeln Probleme und Insights in lösungsorientierte Fragestellungen, die Kreativität und Innovation fördern.",
+      "einsatz": "Verwende How Might We Questions nach der Problem- oder Nutzererforschung, um konkrete Ansatzpunkte für die Ideenentwicklung zu schaffen. Besonders wertvoll vor Brainstorming-Sessions oder wenn Teams in der Problemanalyse \"feststecken\" und den Schritt zur Lösungsfindung nicht finden.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/how_might_we_questions",
+      "file": "How_Might_We_Questions.md",
+      "tags": [
+        "ideation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "kpi-success-metrics-definition",
+      "title": "Key Performance Indicators (KPI)",
+      "bereich": "solution",
+      "group": "Definition",
+      "oneliner": "Success metrics",
+      "description": "Key Performance Indicators sind messbare Kennzahlen, die den Erfolg und die Leistung eines Produkts, Services oder Unternehmens bewerten.",
+      "einsatz": "KPIs werden eingesetzt, um den Fortschritt gegenüber strategischen Zielen zu messen, Verbesserungspotentiale zu identifizieren und die Performance verschiedener Bereiche zu vergleichen. Sie sind besonders wichtig in der Produktentwicklung, im Marketing und bei der Geschäftsführung.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/key_performance_indicators_-_kpi",
+      "file": "Key_Performance_Indicators_-_KPI.md",
+      "tags": [
+        "definition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "mvp-minimal-viable-product",
+      "title": "MVP (Minimal Viable Product)",
+      "bereich": "solution",
+      "group": "Prototyping",
+      "oneliner": "Minimum viable scope",
+      "description": "Das Minimal Viable Product (MVP) ist eine frühe Version eines Produkts mit nur den grundlegendsten Funktionen, die ausreichen, um erste Nutzerfeedbacks zu sammeln und die Kernhypothesen zu validieren.",
+      "einsatz": "Das MVP wird in der frühen Entwicklungsphase eingesetzt, um Produktideen kostengünstig zu testen, bevor grössere Investitionen getätigt werden. Es eignet sich besonders gut für neue Produkte, Startups oder wenn Unsicherheit über Marktbedürfnisse besteht.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/mvp_-_minimal_viable_product",
+      "file": "MVP_-_Minimal_Viable_Product.md",
+      "tags": [
+        "prototyping"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "mockups-wireframes",
+      "title": "Mockups",
+      "bereich": "solution",
+      "group": "Prototyping",
+      "oneliner": "Visual representations",
+      "description": "Mockups sind statische, visuelle Darstellungen eines Produkts oder einer Benutzeroberfläche, die das finale Design und Layout zeigen.",
+      "einsatz": "Mockups werden eingesetzt, wenn das grundlegende Konzept und die Informationsarchitektur definiert sind und nun das visuelle Design entwickelt werden soll. Sie eignen sich besonders für die Kommunikation mit Stakeholdern, Entwicklern und zur Vorbereitung von Usability-Tests.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/mockups",
+      "file": "Mockups.md",
+      "tags": [
+        "prototyping"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "pilot-beta",
+      "title": "Pilot / Beta",
+      "bereich": "solution",
+      "group": "Validation",
+      "oneliner": "Limited rollout",
+      "description": "Ein Pilot Beta ist eine begrenzte Testphase mit ausgewählten Nutzern, um ein fast fertiges Produkt unter realen Bedingungen zu validieren und letzte Verbesserungen vor dem Launch zu identifizieren.",
+      "einsatz": "Diese Methode wird kurz vor der Markteinführung eingesetzt, wenn das Produkt bereits funktionsfähig ist und nur noch finale Optimierungen benötigt. Sie hilft dabei, kritische Fehler zu entdecken, die Nutzerakzeptanz zu messen und wertvolles Feedback für den erfolgreichen Launch zu sammeln.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/pilot_beta",
+      "file": "Pilot_Beta.md",
+      "tags": [
+        "validation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "product-market-fit",
+      "title": "Product-Market Fit",
+      "bereich": "solution",
+      "group": "Validation",
+      "oneliner": "Does the market pull the product, or is every deal pushed",
+      "description": "Product-Market Fit beschreibt den Zustand, in dem ein Produkt einen Markt bedient, der es von sich aus zieht, statt dass jeder Abschluss erkämpft werden muss.",
+      "einsatz": "Verwende dieses Raster, wenn entschieden werden muss, ob skaliert oder nachgebessert wird. Es beantwortet die Frage, ob die Belege aus Validierung und Pilotbetrieb tatsächlich für einen Fit sprechen oder ob Einzelerfolge als Trend gelesen werden. Es ist weniger eine eigene Methode als die Verdichtung dessen, was MVP, Pilot und Nutzertests bereits geliefert haben. Besonders relevant vor Investition",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/product_market_fit",
+      "file": "Product_Market_Fit.md",
+      "tags": [
+        "validation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "product-vision-statement",
+      "title": "Product Vision Statement",
+      "bereich": "solution",
+      "group": "Definition",
+      "oneliner": "Clear product vision",
+      "description": "Ein Product Vision Statement ist eine prägnante Aussage, die die langfristige Zielrichtung und den gewünschten Impact eines Produkts beschreibt.",
+      "einsatz": "Diese Methode wird zu Beginn der Produktentwicklung eingesetzt, um Klarheit über die strategische Ausrichtung zu schaffen. Sie hilft bei der Fokussierung des Teams, der Kommunikation mit Stakeholdern und als Entscheidungshilfe während des gesamten Entwicklungsprozesses.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/product_vision_statement",
+      "file": "Product_Vision_Statement.md",
+      "tags": [
+        "definition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "prototyp",
+      "title": "Prototype",
+      "bereich": "solution",
+      "group": "Prototyping",
+      "oneliner": "Interactive prototypes",
+      "description": "Ein Prototype ist eine frühe, vereinfachte Version eines Produkts oder einer Idee, die zum Testen und Lernen erstellt wird.",
+      "einsatz": "Prototyping wird eingesetzt, um Ideen greifbar zu machen, Nutzerreaktionen zu testen und technische Machbarkeit zu prüfen. Die Methode ist besonders wertvoll in frühen Entwicklungsphasen, wenn noch viele Unbekannte existieren und schnelles Lernen wichtiger ist als Perfektion.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/prototype",
+      "file": "Prototype.md",
+      "tags": [
+        "prototyping"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "service-blueprints",
+      "title": "Service Blueprints",
+      "bereich": "solution",
+      "group": "Definition",
+      "oneliner": "Full service experience design",
+      "description": "Ein Service Blueprint visualisiert einen Service-Prozess in horizontalen Layern: Physical Evidence, Customer Actions, Onstage Actions, Backstage Actions und Support Processes.",
+      "einsatz": "Einsatz im Solution Space bei der Entwicklung oder Optimierung von Services, bei denen mehrere Abteilungen koordiniert werden müssen. Service Blueprints sind besonders wertvoll für hybride Services (digital + physisch) und wenn Pain Points systematisch entlang der gesamten Wertschöpfungskette identifiziert werden sollen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/service_blueprints",
+      "file": "Service_Blueprints.md",
+      "tags": [
+        "definition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "storyboards",
+      "title": "Storyboards",
+      "bereich": "solution",
+      "group": "Ideation",
+      "oneliner": "Visual storytelling of the solution",
+      "description": "Storyboards sind sequenzielle visuelle Darstellungen, die den Ablauf einer User Journey oder eines Nutzungsszenarios in Form von Bildsequenzen erzählen.",
+      "einsatz": "Storyboards werden eingesetzt, um User Journeys zu visualisieren, Designkonzepte zu kommunizieren und emotionale Reaktionen von Nutzern darzustellen. Sie eignen sich besonders gut zur Präsentation von Ideen vor Stakeholdern und zur Identifikation von Schwachstellen in der Nutzererfahrung.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/storyboards",
+      "file": "Storyboards.md",
+      "tags": [
+        "ideation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "usability-testing",
+      "title": "Usability Testing",
+      "bereich": "solution",
+      "group": "Validation",
+      "oneliner": "Testing with real users",
+      "description": "Beim Usability Testing wird ein Produkt mit echten Nutzern getestet, um Bedienungsprobleme und Verbesserungsmöglichkeiten zu identifizieren.",
+      "einsatz": "Du setzt Usability Testing ein, wenn du die Benutzerfreundlichkeit deines Produkts validieren möchtest. Die Methode eignet sich besonders vor wichtigen Produktentscheidungen oder vor dem Launch, um kostspielige Nachbesserungen zu vermeiden.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/usability_testing",
+      "file": "Usability_Testing.md",
+      "tags": [
+        "validation"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "value-proposition-canvas-value-map",
+      "title": "Value Proposition Canvas — Value Map",
+      "bereich": "solution",
+      "group": "Definition",
+      "oneliner": "Mapping the solution to user needs",
+      "description": "Die Value Map ist die rechte Hälfte des Value Proposition Canvas und beschreibt, wie das Angebot auf die Kundenbedürfnisse antwortet.",
+      "einsatz": "Einsatz im Solution Space, nachdem das Customer Profile vollständig ausgefüllt wurde. Die Value Map zwingt zur expliziten Verbindung zwischen Kundenbedürfnissen und Angebotselementen: jeder Pain Reliever adressiert einen konkreten Pain, jeder Gain Creator erzeugt einen konkreten Gain.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/value_proposition_canvas_value_map",
+      "file": "Value_Proposition_Canvas_Value_Map.md",
+      "tags": [
+        "definition"
+      ],
+      "lizenz": {
+        "spdx": null,
+        "rechteinhaber": "Strategyzer AG",
+        "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
+      },
+      "download": "nein",
+      "zugang": "explorer",
+      "hat_skill_datei": false
+    },
+    {
+      "id": "feature-maps",
+      "title": "Feature Maps",
+      "bereich": "product",
+      "group": "Requirements & Features",
+      "oneliner": "Feature hierarchy and grouping",
+      "description": "Feature Maps visualisieren alle Funktionen eines Produkts in einer strukturierten Übersicht und zeigen deren Zusammenhänge sowie Prioritäten auf.",
+      "einsatz": "Feature Maps werden in der Konzeptionsphase eingesetzt, um den Funktionsumfang eines Produkts zu planen und zu priorisieren. Sie eignen sich besonders für komplexe digitale Produkte, bei denen verschiedene Features miteinander interagieren und eine klare Roadmap benötigt wird.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/feature_maps",
+      "file": "Feature_Maps.md",
+      "tags": [
+        "requirements-features"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "lean-canvas",
+      "title": "Lean Canvas",
+      "bereich": "product",
+      "group": "Vision & Strategy",
+      "oneliner": "Lean startup business model",
+      "description": "Das Lean Canvas ist eine einseitige Geschäftsmodell-Vorlage, die dabei hilft, Geschäftsideen schnell und strukturiert zu durchdenken.",
+      "einsatz": "Diese Methode eignet sich ideal in der frühen Konzeptionsphase, um Geschäftsideen zu strukturieren und kritische Erfolgsfaktoren zu identifizieren. Besonders wertvoll für Startups, neue Produktentwicklung und beim Testen von Geschäftshypothesen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/lean_canvas",
+      "file": "Lean_Canvas.md",
+      "tags": [
+        "vision-strategy"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-SA-3.0",
+        "rechteinhaber": "Ash Maurya",
+        "quelle": "https://leanstack.com/lean-canvas"
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "moscow-method",
+      "title": "MoSCoW Method",
+      "bereich": "product",
+      "group": "Planning & Prioritization",
+      "oneliner": "Must, Should, Could and Won't prioritization",
+      "description": "Die MoSCoW Method ist eine Priorisierungsrahmen, der Features, Anforderungen oder Aufgaben in vier Kategorien einteilt: Must Have (unverzichtbar), Should Have (wichtig), Could Have (wünschenswert) und Won't Have (bewusst ausgeschlossen).",
+      "einsatz": "Einsatz beim Festlegen des Scopes für einen Release, Sprint oder MVP, wenn das Team klären muss, was zwingend enthalten sein muss und was verschoben werden kann. Besonders wertvoll bei Ressourcendruck, kurzen Deadlines oder wenn unterschiedliche Stakeholder verschiedene Prioritäten vertreten. MoSCoW ergänzt datenbasierte Methoden wie RICE Scoring mit einer schnell kommunizierbaren Kategorisierung.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/moscow_method",
+      "file": "MoSCoW_Method.md",
+      "tags": [
+        "planning-prioritization"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "mockup-method",
+      "title": "Mockup Method",
+      "bereich": "product",
+      "group": "Architecture & Technology",
+      "oneliner": "Structured mockup approach",
+      "description": "Die Mockup Method erstellt statische, visuelle Prototypen von digitalen oder physischen Produkten, um Design-Konzepte schnell zu visualisieren und zu validieren.",
+      "einsatz": "Diese Methode wird in frühen Design-Phasen eingesetzt, um Ideen visuell zu kommunizieren, Stakeholder-Feedback einzuholen und Design-Entscheidungen zu treffen. Besonders wertvoll für die Präsentation von User Interfaces, Produktverpackungen oder physischen Produkten vor der aufwändigen Entwicklung.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/mockup_method",
+      "file": "Mockup_Method.md",
+      "tags": [
+        "architecture-technology"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "non-functional-requirements",
+      "title": "Non Functional Requirements - NFRs",
+      "bereich": "product",
+      "group": "Requirements & Features",
+      "oneliner": "Performance, security, scalability",
+      "description": "Non Functional Requirements (NFRs) definieren die Qualitätsanforderungen eines Systems wie Performance, Sicherheit und Benutzerfreundlichkeit.",
+      "einsatz": "NFRs werden in der Anforderungsanalyse und Systemarchitektur eingesetzt, um messbare Qualitätskriterien zu definieren. Sie sind besonders wichtig bei komplexen Systemen, kritischen Anwendungen und wenn spezifische Performance- oder Sicherheitsstandards erfüllt werden müssen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/non_functional_requirements_-_nfrs",
+      "file": "Non_Functional_Requirements_-_NFRs.md",
+      "tags": [
+        "requirements-features"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "prd-document",
+      "title": "PRD Document",
+      "bereich": "product",
+      "group": "Requirements & Features",
+      "oneliner": "Product Requirements Document",
+      "description": "Das PRD (Product Requirements Document) ist ein zentrales Dokument, das die Vision, Ziele, Funktionen und Anforderungen eines Produkts strukturiert definiert.",
+      "einsatz": "Das PRD wird zu Beginn der Produktentwicklung erstellt, wenn die grundlegende Produktidee definiert ist, aber vor der technischen Umsetzung. Es eignet sich besonders für komplexere Produkte oder Features, bei denen mehrere Teams zusammenarbeiten und eine klare Dokumentation der Anforderungen erforderlich ist.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/prd_document",
+      "file": "PRD_Document.md",
+      "tags": [
+        "requirements-features"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "product-vision-board",
+      "title": "Product Vision Board",
+      "bereich": "product",
+      "group": "Vision & Strategy",
+      "oneliner": "High-level product vision",
+      "description": "Das Product Vision Board ist ein strategisches Template, das die Produktvision strukturiert visualisiert und alle wichtigen Aspekte auf einer Seite zusammenfasst.",
+      "einsatz": "Das Board eignet sich ideal für die frühe Produktentwicklung, bei Produktneulancierungen oder wenn bestehende Produkte neu ausgerichtet werden sollen. Es wird in Workshops mit Stakeholdern verwendet, um Klarheit über Ziele, Zielgruppen und den einzigartigen Wert des Produkts zu schaffen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/product_vision_board",
+      "file": "Product_Vision_Board.md",
+      "tags": [
+        "vision-strategy"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "product-vision-board-extended",
+      "title": "Product Vision Board Extended",
+      "bereich": "product",
+      "group": "Vision & Strategy",
+      "oneliner": "Detailed vision with metrics",
+      "description": "Das Product Vision Board Extended ist Roman Pichlers erweitertes Canvas mit zehn Boxen und schliesst die Lücke zwischen dem klassischen Product Vision Board und dem Business Model Canvas.",
+      "einsatz": "Einsatz im Product Space, nachdem das klassische Product Vision Board eine grobe Produktvision etabliert hat. Die Extended-Variante wird gewählt, wenn das Geschäftsmodell rund um das Produkt gleichzeitig entwickelt werden muss, aber ein vollständiges Business Model Canvas noch zu detailliert wäre. Pichler empfiehlt die Extended-Version für Produkte mit neuartigem Geschäftsmodell.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/product_vision_board_extended",
+      "file": "Product_Vision_Board_Extended.md",
+      "tags": [
+        "vision-strategy"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "rice-scoring",
+      "title": "RICE Scoring",
+      "bereich": "product",
+      "group": "Planning & Prioritization",
+      "oneliner": "Reach, Impact, Confidence, Effort",
+      "description": "RICE Scoring ist ein quantitatives Bewertungsframework, das Features und Projekte anhand von vier Faktoren priorisiert: Reach (Reichweite), Impact (Wirkung), Confidence (Vertrauen) und Effort (Aufwand).",
+      "einsatz": "RICE Scoring wird eingesetzt, wenn du mehrere Features, Projekte oder Initiativen objektiv bewerten und priorisieren möchtest. Besonders nützlich bei der Roadmap-Planung, Feature-Priorisierung und Ressourcenallokation in Produktteams.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/rice_scoring",
+      "file": "RICE_Scoring.md",
+      "tags": [
+        "planning-prioritization"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "roadmap",
+      "title": "Roadmap",
+      "bereich": "product",
+      "group": "Planning & Prioritization",
+      "oneliner": "Product roadmap with milestones",
+      "description": "Eine Roadmap ist ein strategisches Planungsinstrument, das die zeitliche Abfolge von Produktentwicklungsschritten, Meilensteinen und Zielen visualisiert.",
+      "einsatz": "Die Roadmap wird in der strategischen Produktplanung eingesetzt, um langfristige Ziele mit konkreten Entwicklungsschritten zu verknüpfen. Sie hilft bei der Priorisierung von Features, der Ressourcenplanung und der Kommunikation mit Stakeholdern über die Produktentwicklung.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/roadmap",
+      "file": "Roadmap.md",
+      "tags": [
+        "planning-prioritization"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "security-architecture-canvas",
+      "title": "Security Architecture Canvas",
+      "bereich": "product",
+      "group": "Architecture & Technology",
+      "oneliner": "Security design",
+      "description": "Das Security Architecture Canvas ist ein strukturiertes Framework zur systematischen Planung und Visualisierung der Sicherheitsarchitektur eines digitalen Products.",
+      "einsatz": "Diese Methode wird eingesetzt, wenn die Sicherheitsarchitektur eines digitalen Products oder Systems geplant, dokumentiert oder überprüft werden soll. Besonders wertvoll ist sie in frühen Entwicklungsphasen, bei Sicherheitsaudits oder wenn verschiedene Stakeholder ein gemeinsames Verständnis der Sicherheitsanforderungen entwickeln müssen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/security_architecture_canvas",
+      "file": "Security_Architecture_Canvas.md",
+      "tags": [
+        "architecture-technology"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "sprint-planning",
+      "title": "Sprint Planning",
+      "bereich": "product",
+      "group": "Planning & Prioritization",
+      "oneliner": "Agile sprint planning",
+      "description": "Sprint Planning ist eine strukturierte Planungsmethode aus dem Scrum-Framework, bei der das Entwicklungsteam gemeinsam definiert, welche Funktionen oder User Stories im kommenden Sprint umgesetzt werden.",
+      "einsatz": "Sprint Planning wird zu Beginn jedes Sprints eingesetzt, um das Backlog zu priorisieren und realistische Ziele für die nächsten 1-4 Wochen zu definieren. Die Methode eignet sich besonders für agile Produktentwicklung, wenn Teams iterativ und inkrementell arbeiten möchten.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/sprint_planning",
+      "file": "Sprint_Planning.md",
+      "tags": [
+        "planning-prioritization"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "system-architecture-diagram",
+      "title": "System Architecture Diagram",
+      "bereich": "product",
+      "group": "Architecture & Technology",
+      "oneliner": "Technical system overview",
+      "description": "Ein System Architecture Diagram visualisiert die technische Struktur eines digitalen Produkts und zeigt die Beziehungen zwischen verschiedenen Komponenten, Services und Datenflüssen auf.",
+      "einsatz": "Das System Architecture Diagram wird in der Entwicklungsphase eingesetzt, um die technische Architektur zu planen, zu kommunizieren und zu dokumentieren. Es eignet sich besonders bei komplexen digitalen Produkten mit mehreren integrierten Services, APIs oder Datenbanken.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/system_architecture_diagram",
+      "file": "System_Architecture_Diagram.md",
+      "tags": [
+        "architecture-technology"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "tech-stack-selection-matrix",
+      "title": "Tech Stack Selection Matrix",
+      "bereich": "product",
+      "group": "Architecture & Technology",
+      "oneliner": "Technology evaluation",
+      "description": "Eine systematische Bewertungsmatrix zur objektiven Auswahl der optimalen Technologien für ein Digitalprojekt.",
+      "einsatz": "Diese Methode eignet sich besonders in der frühen Projektphase, wenn grundlegende Technologie-Entscheidungen getroffen werden müssen. Sie ist ideal für interdisziplinäre Teams, die gemeinsam eine fundierte Tech-Stack-Auswahl treffen wollen, ohne sich von subjektiven Präferenzen leiten zu lassen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/tech_stack_selection_matrix",
+      "file": "Tech_Stack_Selection_Matrix.md",
+      "tags": [
+        "architecture-technology"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "user-story-mapping",
+      "title": "User Story Mapping",
+      "bereich": "product",
+      "group": "Requirements & Features",
+      "oneliner": "User stories by journey",
+      "description": "User Story Mapping ist eine visuelle Technik, um User Stories in einem zweidimensionalen Raster zu organisieren und zu priorisieren.",
+      "einsatz": "User Story Mapping wird eingesetzt, um komplexe Produktanforderungen zu strukturieren, ein Backlog zu erstellen und Release-Pläne zu entwickeln. Die Methode eignet sich besonders gut für agile Teams, die eine nutzerzentrierte Sicht auf ihr Produkt entwickeln möchten.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/user_story_mapping",
+      "file": "User_Story_Mapping.md",
+      "tags": [
+        "requirements-features"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "aarrr-framework",
+      "title": "AARRR Framework",
+      "bereich": "market",
+      "group": "Growth & Acquisition",
+      "oneliner": "Pirate Metrics",
+      "description": "Das AARRR Framework analysiert den gesamten Nutzerzyklus anhand von fünf Kennzahlen: Acquisition, Activation, Retention, Referral und Revenue.",
+      "einsatz": "Das Framework eignet sich besonders für digitale Produkte und Services zur systematischen Optimierung der User Journey. Es wird in der Growth-Phase eingesetzt, um Conversion-Trichter zu analysieren und gezielte Massnahmen zur Nutzergewinnung und -bindung zu entwickeln.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/aarrr_framework",
+      "file": "AARRR_Framework.md",
+      "tags": [
+        "growth-acquisition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "ab-testing-marketing",
+      "title": "A/B Testing Marketing",
+      "bereich": "market",
+      "group": "Measurement & Optimization",
+      "oneliner": "Marketing experiments",
+      "description": "A/B Testing Marketing ist eine experimentelle Methode, bei der zwei oder mehr Varianten einer Marketingmassnahme gleichzeitig getestet werden, um herauszufinden, welche Version bessere Ergebnisse erzielt.",
+      "einsatz": "Verwende A/B Testing Marketing, um die Wirksamkeit verschiedener Marketingelemente zu vergleichen und zu optimieren. Die Methode eignet sich besonders für E-Mail-Kampagnen, Landing Pages, Anzeigen, Website-Elemente oder Call-to-Action-Buttons, wenn du messbare Verbesserungen erzielen möchtest.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/a_b_testing_marketing",
+      "file": "A_B_Testing_Marketing.md",
+      "tags": [
+        "measurement-optimization"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "brand-voice-guide",
+      "title": "Brand Voice Guide",
+      "bereich": "market",
+      "group": "Brand & Content",
+      "oneliner": "Brand personality and tone",
+      "description": "Ein Brand Voice Guide definiert die einheitliche Kommunikationsstimme einer Marke durch konkrete Tonalitäts-Richtlinien.",
+      "einsatz": "Verwende einen Brand Voice Guide, wenn du eine einheitliche Markenkommunikation aufbauen oder bestehende Kommunikation standardisieren möchtest. Besonders wertvoll für Teams, die an verschiedenen Kanälen arbeiten oder externe Dienstleister beauftragen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/brand_voice_guide",
+      "file": "Brand_Voice_Guide.md",
+      "tags": [
+        "brand-content"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "crm-funnel-mapping",
+      "title": "CRM Funnel Mapping",
+      "bereich": "market",
+      "group": "Growth & Acquisition",
+      "oneliner": "Customer relationship funnel",
+      "description": "CRM Funnel Mapping visualisiert die gesamte Customer Journey von der ersten Berührung bis zur langfristigen Kundenbindung.",
+      "einsatz": "Diese Methode wird eingesetzt, um die Effektivität von Verkaufsprozessen zu analysieren und die Kundenreise zu optimieren. Besonders wertvoll für die Entwicklung von CRM-Strategien, die Identifikation von Schwachstellen im Verkaufstrichter und die Verbesserung der Conversion-Raten zwischen den einzelnen Funnel-Stufen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/crm_funnel_mapping",
+      "file": "CRM_Funnel_Mapping.md",
+      "tags": [
+        "growth-acquisition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "co-creation-canvas",
+      "title": "Co-Creation Canvas",
+      "bereich": "market",
+      "group": "Segmentation & Targeting",
+      "oneliner": "Customer co-creation",
+      "description": "Der Co-Creation Canvas ist ein visuelles Framework zur strukturierten Planung und Durchführung von Kollaborationsprojekten mit verschiedenen Stakeholdern.",
+      "einsatz": "Die Methode eignet sich besonders für die Planung von partizipativen Designprozessen, Innovationsprojekten oder Community-basierten Initiativen. Sie wird eingesetzt, wenn verschiedene Akteure zusammengebracht werden sollen, um gemeinsam Lösungen zu entwickeln oder Werte zu schaffen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/co-creation_canvas",
+      "file": "Co-Creation_Canvas.md",
+      "tags": [
+        "segmentation-targeting"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "communication-plan",
+      "title": "Communication Plan",
+      "bereich": "market",
+      "group": "Go-to-Market",
+      "oneliner": "Communication strategy",
+      "description": "Ein Communication Plan ist eine strukturierte Übersicht aller Kommunikationsmassnahmen für ein Projekt oder Produkt.",
+      "einsatz": "Diese Methode wird eingesetzt, wenn du eine koordinierte Kommunikationsstrategie für Produktlaunches, Projektmeilensteine oder Change-Prozesse benötigst. Sie hilft dabei, alle Stakeholder rechtzeitig und zielgerichtet zu informieren und Missverständnisse zu vermeiden.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/communication_plan",
+      "file": "Communication_Plan.md",
+      "tags": [
+        "go-to-market"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "content-calendar",
+      "title": "Content Calendar",
+      "bereich": "market",
+      "group": "Brand & Content",
+      "oneliner": "Content planning",
+      "description": "Ein Content Calendar ist ein strategisches Planungstool, das alle geplanten Inhalte chronologisch organisiert und visualisiert.",
+      "einsatz": "Diese Methode eignet sich für die strategische Planung von Content-Marketing, Social Media Aktivitäten und Kommunikationskampagnen. Du setzt sie ein, wenn du regelmässig Inhalte publizierst und diese strukturiert planen möchtest.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/content_calendar",
+      "file": "Content_Calendar.md",
+      "tags": [
+        "brand-content"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "segmentation-matrix",
+      "title": "Customer Segmentation Matrix",
+      "bereich": "market",
+      "group": "Segmentation & Targeting",
+      "oneliner": "Market segmentation",
+      "description": "Die Segmentation Matrix ist ein systematisches Tool zur Unterteilung des Zielmarkts in homogene Kundengruppen basierend auf verschiedenen Kriterien.",
+      "einsatz": "Setze die Segmentation Matrix ein, wenn du deinen Markt besser verstehen und strukturieren möchtest. Besonders wertvoll ist sie in der frühen Produktentwicklung, bei der Marktanalyse oder wenn du neue Zielgruppen identifizieren willst.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/customer_segmentation_matrix",
+      "file": "Customer_Segmentation_Matrix.md",
+      "tags": [
+        "segmentation-targeting"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "flywheel-model",
+      "title": "Flywheel Model",
+      "bereich": "market",
+      "group": "Growth & Acquisition",
+      "oneliner": "Self-reinforcing growth",
+      "description": "Das Flywheel Model visualisiert Geschäftsprozesse als sich selbst verstärkende Kreisläufe, bei denen jede Komponente die nächste antreibt und kontinuierlich Momentum aufbaut.",
+      "einsatz": "Das Flywheel Model eignet sich besonders für die Strategieentwicklung, Geschäftsmodell-Innovation und die Analyse von Kundenerlebnissen. Es wird eingesetzt, wenn Teams verstehen möchten, wie verschiedene Geschäftselemente zusammenwirken und sich gegenseitig verstärken können.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/flywheel_model",
+      "file": "Flywheel_Model.md",
+      "tags": [
+        "growth-acquisition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "freemium-funnel",
+      "title": "Freemium Funnel",
+      "bereich": "market",
+      "group": "Growth & Acquisition",
+      "oneliner": "Freemium conversion",
+      "description": "Der Freemium Funnel ist ein strategisches Framework zur Entwicklung von kostenlosen Produktversionen, die Nutzer schrittweise zu zahlenden Kunden konvertieren.",
+      "einsatz": "Diese Methode eignet sich für digitale Produkte und Services, die über ein Freemium-Geschäftsmodell monetarisiert werden sollen. Besonders wertvoll in der Produktstrategie-Phase, wenn du die Grenzen zwischen kostenloser und kostenpflichtiger Version definieren musst.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/freemium_funnel",
+      "file": "Freemium_Funnel.md",
+      "tags": [
+        "growth-acquisition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "go-to-market-strategy",
+      "title": "Go To Market Strategy",
+      "bereich": "market",
+      "group": "Go-to-Market",
+      "oneliner": "Comprehensive GTM plan",
+      "description": "Eine Go-to-Market-Strategie definiert, wie ein Produkt erfolgreich auf den Markt gebracht wird.",
+      "einsatz": "Die Methode wird vor Produktlaunches, bei der Erschliessung neuer Märkte oder bei der Einführung neuer Features eingesetzt. Sie hilft dabei, Marktrisiken zu minimieren und den Produkterfolg durch strukturierte Planung zu maximieren.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/go_to_market_strategy",
+      "file": "Go_To_Market_Strategy.md",
+      "tags": [
+        "go-to-market"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "hooked-model",
+      "title": "Hooked Model",
+      "bereich": "market",
+      "group": "Growth & Acquisition",
+      "oneliner": "Trigger, action, reward and investment loop",
+      "description": "Das Hooked Model von Nir Eyal beschreibt, wie Produkte durch einen sich wiederholenden Vier-Phasen-Zyklus Gewohnheiten beim Nutzer aufbauen.",
+      "einsatz": "Das Hooked Model eignet sich für Teams, die digitale Produkte mit hohem Wiederkehrpotenzial entwickeln: Apps, Plattformen, Social Networks, Content-Services oder SaaS-Produkte. Es hilft dabei, Nutzungsgewohnheiten bewusst und ethisch zu gestalten, Retention-Probleme zu diagnostizieren und Produkterlebnisse so zu strukturieren, dass Nutzer intrinsisch motiviert zurückkehren.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/hooked_model",
+      "file": "Hooked_Model.md",
+      "tags": [
+        "growth-acquisition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "influencer-map",
+      "title": "Influencer Map",
+      "bereich": "market",
+      "group": "Brand & Content",
+      "oneliner": "Influencer strategy",
+      "description": "Die Influencer Map visualisiert alle Personen und Gruppen, die Einfluss auf eine Produktentscheidung oder einen Kaufprozess haben.",
+      "einsatz": "Setze die Influencer Map ein, wenn du B2B-Produkte entwickelst, komplexe Kaufentscheidungen analysierst oder Stakeholder-Beziehungen in Organisationen verstehen möchtest. Besonders wertvoll bei mehrstufigen Entscheidungsprozessen mit verschiedenen Beteiligten.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/influencer_map",
+      "file": "Influencer_Map.md",
+      "tags": [
+        "brand-content"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "loyalty-builder",
+      "title": "Loyalty Builder",
+      "bereich": "market",
+      "group": "Measurement & Optimization",
+      "oneliner": "Retention and loyalty",
+      "description": "Der Loyalty Builder ist eine strukturierte Methode zur Entwicklung von Kundenbindungsstrategien, die emotionale und rationale Faktoren kombiniert.",
+      "einsatz": "Diese Methode wird eingesetzt, wenn bestehende Kundenbeziehungen gestärkt oder neue Bindungsstrategien entwickelt werden sollen. Sie eignet sich besonders für die strategische Planung von Kundenbindungsprogrammen und die Analyse bestehender Loyalitätsmassnahmen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/loyalty_builder",
+      "file": "Loyalty_Builder.md",
+      "tags": [
+        "measurement-optimization"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "marketing-attribution-model",
+      "title": "Marketing Attribution Model",
+      "bereich": "market",
+      "group": "Measurement & Optimization",
+      "oneliner": "Channel attribution",
+      "description": "Ein Marketing Attribution Model ordnet Conversion-Erfolge verschiedenen Marketing-Touchpoints entlang der Customer Journey zu.",
+      "einsatz": "Setze das Marketing Attribution Model ein, wenn du verstehen willst, welche Marketing-Aktivitäten tatsächlich zu Conversions führen. Besonders wertvoll bei Multi-Channel-Kampagnen und komplexen Customer Journeys mit mehreren Berührungspunkten vor dem Kauf.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/marketing_attribution_model",
+      "file": "Marketing_Attribution_Model.md",
+      "tags": [
+        "measurement-optimization"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "marketing-kpi-dashboard",
+      "title": "Marketing KPI Dashboard",
+      "bereich": "market",
+      "group": "Measurement & Optimization",
+      "oneliner": "Marketing metrics",
+      "description": "Ein Marketing KPI Dashboard visualisiert die wichtigsten Kennzahlen der Marketingaktivitäten in einem übersichtlichen Format.",
+      "einsatz": "Diese Methode eignet sich perfekt zur kontinuierlichen Überwachung deiner Marketingperformance und für regelmässige Reportings an Stakeholder. Setze sie ein, wenn du den ROI deiner Marketinginvestitionen transparent machen und Optimierungspotenziale schnell identifizieren möchtest.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/marketing_kpi_dashboard",
+      "file": "Marketing_KPI_Dashboard.md",
+      "tags": [
+        "measurement-optimization"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "marketing-strategy-canvas",
+      "title": "Marketing Strategy Canvas",
+      "bereich": "market",
+      "group": "Go-to-Market",
+      "oneliner": "Overall marketing approach on one page",
+      "description": "Ein strategisches Framework zur Planung und Umsetzung digitaler Marketingstrategien. Der Canvas strukturiert die digitale Transformation einer Organisation in zwölf miteinander verknüpfte Handlungsfelder und hilft, eine ganzheitliche Marketing- und Digitalstrategie zu entwickeln.",
+      "einsatz": "Der Marketing Strategy Canvas wird eingesetzt, um bestehende Marketingaktivitäten systematisch auf ihren Digitalisierungsgrad zu analysieren und eine integrierte digitale Marketingstrategie zu erarbeiten. Er eignet sich besonders für KMU im Kontext der digitalen Transformation, wenn Handlungsfelder priorisiert und konkrete Massnahmen definiert werden sollen. Das Framework kann sowohl als Analysein",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/marketing_strategy_canvas",
+      "file": "Marketing_Strategy_Canvas.md",
+      "tags": [
+        "go-to-market"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "positioning-template",
+      "title": "Positioning Template",
+      "bereich": "market",
+      "group": "Go-to-Market",
+      "oneliner": "Market positioning",
+      "description": "Das Positioning Template hilft dabei, eine klare und prägnante Positionierung für ein Produkt oder eine Dienstleistung zu entwickeln.",
+      "einsatz": "Das Template wird in der frühen Strategiephase eingesetzt, um die Positionierung eines Produkts klar zu definieren und im Team zu verankern. Es eignet sich besonders gut für Produktlaunches, Repositionierungen oder wenn verschiedene Stakeholder ein gemeinsames Verständnis der Produktpositionierung entwickeln müssen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/positioning_template",
+      "file": "Positioning_Template.md",
+      "tags": [
+        "go-to-market"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "sales-playbook",
+      "title": "Sales Playbook",
+      "bereich": "market",
+      "group": "Go-to-Market",
+      "oneliner": "Sales process and tactics",
+      "description": "Ein Sales Playbook ist ein strukturierter Leitfaden, der bewährte Verkaufsstrategien, Prozesse und Skripte für verschiedene Verkaufssituationen dokumentiert.",
+      "einsatz": "Diese Methode wird eingesetzt, um Verkaufsteams zu schulen, neue Mitarbeitende schneller einzuarbeiten und erfolgreiche Verkaufsansätze zu skalieren. Besonders wertvoll für Startups und Unternehmen, die ihren Verkaufsprozess systematisieren und reproduzierbare Ergebnisse erzielen möchten.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/sales_playbook",
+      "file": "Sales_Playbook.md",
+      "tags": [
+        "go-to-market"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "uac-tracker",
+      "title": "UAC Tracker",
+      "bereich": "market",
+      "group": "Growth & Acquisition",
+      "oneliner": "Unmet, underserved and overserved customer jobs",
+      "description": "Der UAC Tracker dokumentiert systematisch Unmet, Underserved und Overserved Customer Jobs, um versteckte Marktchancen zu identifizieren.",
+      "einsatz": "Verwende den UAC Tracker in der Analyse- und Opportunity-Phase, um Marktlücken zu identifizieren und Produktentscheidungen zu priorisieren. Besonders wertvoll für die strategische Produktplanung und die Bewertung von Marktchancen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/uac_tracker",
+      "file": "UAC_Tracker.md",
+      "tags": [
+        "growth-acquisition"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    },
+    {
+      "id": "ugc-tracker",
+      "title": "UGC Tracker",
+      "bereich": "market",
+      "group": "Brand & Content",
+      "oneliner": "Tracking user-generated content",
+      "description": "Der UGC Tracker systematisiert die Erfassung, Bewertung und Wiederverwendung von User Generated Content – also Inhalten, die von echten Nutzern, Kunden oder der Community erstellt wurden.",
+      "einsatz": "Verwende den UGC Tracker in der Content- und Growth-Phase, wenn du organisch gewachsene Nutzerbeiträge (Reviews, Social Posts, Videos, Fotos) strategisch in deine Kommunikation integrieren möchtest. Besonders wertvoll für Community-getriebene Produkte, D2C-Marken und alle Teams, die Social Proof als Wachstumshebel nutzen wollen.",
+      "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/ugc_tracker",
+      "file": "UGC_Tracker.md",
+      "tags": [
+        "brand-content"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "hat_skill_datei": true
+    }
+  ],
+  "agents": [
+    {
+      "id": "space-market",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "market",
+      "name": "Market-Space-Agent",
+      "skills": [
+        "aarrr-framework",
+        "ab-testing-marketing",
+        "brand-voice-guide",
+        "co-creation-canvas",
+        "communication-plan",
+        "content-calendar",
+        "crm-funnel-mapping",
+        "flywheel-model",
+        "freemium-funnel",
+        "go-to-market-strategy",
+        "hooked-model",
+        "influencer-map",
+        "loyalty-builder",
+        "marketing-attribution-model",
+        "marketing-kpi-dashboard",
+        "marketing-strategy-canvas",
+        "positioning-template",
+        "sales-playbook",
+        "segmentation-matrix",
+        "uac-tracker",
+        "ugc-tracker"
+      ],
+      "einzeiler": "Methodische Hoheit über Solution Validation und Solution Availability",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "space-problem",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "problem",
+      "name": "Problem-Space-Agent",
+      "skills": [
+        "affinity-mapping",
+        "competitive-analysis",
+        "contextual-inquiry-observation",
+        "customer-journey-mapping",
+        "empathy-map",
+        "ideal-customer-profile-icp",
+        "impact-mapping-discovery",
+        "jobs-to-be-done-framework",
+        "personas",
+        "problem-statement",
+        "stakeholder-mapping",
+        "surveys-questionnaires",
+        "user-interviews",
+        "user-journey-mapping"
+      ],
+      "einzeiler": "Methodische Hoheit über Problem Discovery und Problem Definition",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "space-product",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "product",
+      "name": "Product-Space-Agent",
+      "skills": [
+        "feature-maps",
+        "lean-canvas",
+        "mockup-method",
+        "moscow-method",
+        "non-functional-requirements",
+        "prd-document",
+        "product-vision-board",
+        "product-vision-board-extended",
+        "rice-scoring",
+        "roadmap",
+        "security-architecture-canvas",
+        "sprint-planning",
+        "system-architecture-diagram",
+        "tech-stack-selection-matrix",
+        "user-story-mapping"
+      ],
+      "einzeiler": "Methodische Hoheit über Solution Design und Solution Development",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "space-solution",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "solution",
+      "name": "Solution-Space-Agent",
+      "skills": [
+        "ab-testing",
+        "crazy-8s",
+        "how-might-we",
+        "kpi-success-metrics-definition",
+        "mockups-wireframes",
+        "mvp-minimal-viable-product",
+        "pilot-beta",
+        "product-market-fit",
+        "product-vision-statement",
+        "prototyp",
+        "service-blueprints",
+        "storyboards",
+        "usability-testing"
+      ],
+      "einzeiler": "Methodische Hoheit über Solution Prototyping und Solution Validation",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "space-strategy",
+      "plugin": "pdt",
+      "rolle": "bereichs-agent",
+      "bereich": "strategy",
+      "name": "Strategy-Space-Agent",
+      "skills": [
+        "bcg-matrix",
+        "blue-ocean-4-actions-framework",
+        "ecosystem-canvas",
+        "impact-mapping-strategy",
+        "innovation-matrix",
+        "market-sizing-tam-sam-som",
+        "market-strategy",
+        "north-star-metrics",
+        "okr-framework",
+        "pestel-analyse",
+        "porters-five-forces",
+        "pricing-strategy-canvas",
+        "product-lifecycle",
+        "product-strategy",
+        "seven-powers",
+        "stp-model",
+        "swot-analyse",
+        "tech-radar"
+      ],
+      "einzeiler": "Methodische Hoheit über Vision Discovery und Strategy Definition",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-architect",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Architect",
+      "einzeiler": "Konsultiert bei technischen Lösungskonzepten, Tech-Stack-Entscheidungen und Systemarchitektur",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-branding",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Branding",
+      "einzeiler": "Default-Konsultation für Market Space, gelegentlich auch für Naming/Markenbildung in Strategy Space",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-challenger",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Challenger",
+      "einzeiler": "Mit der stärksten Eigenlogik unter den Spezialisten",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-legal",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Legal",
+      "einzeiler": "Konsultiert bei Trademark/IP-Fragen, DSGVO/Datenschutz und Werbeaussagen",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-researcher",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Researcher",
+      "einzeiler": "Konsultiert von jedem der 5 Space-Agents, wenn eine Behauptung, Zahl oder Marktaussage Evidenz braucht",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "specialist-security",
+      "plugin": "pdt",
+      "rolle": "spezialist",
+      "bereich": null,
+      "name": "Security",
+      "einzeiler": "Konsultiert bei Risiken, Threats und Compliance-relevanten technischen Fragen",
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "pdt",
+      "name": "Product Design Toolkit",
+      "version": "0.1.0",
+      "description": "Product Design Toolkit: 85 Methoden für die Produktentwicklung, geführt in Claude Code. Fünf Spaces von Strategie bis Markt, mit Space-Agents und Funktions-Spezialisten.",
+      "homepage": "https://productdesigntoolkit.github.io/explorer/",
+      "repository": "https://github.com/productdesigntoolkit/pdt-claude-plugin",
+      "skills": [
+        "aarrr-framework",
+        "ab-testing",
+        "ab-testing-marketing",
+        "affinity-mapping",
+        "bcg-matrix",
+        "blue-ocean-4-actions-framework",
+        "brand-voice-guide",
+        "co-creation-canvas",
+        "communication-plan",
+        "competitive-analysis",
+        "content-calendar",
+        "contextual-inquiry-observation",
+        "crazy-8s",
+        "crm-funnel-mapping",
+        "customer-journey-mapping",
+        "ecosystem-canvas",
+        "empathy-map",
+        "feature-maps",
+        "flywheel-model",
+        "freemium-funnel",
+        "go-to-market-strategy",
+        "hooked-model",
+        "how-might-we",
+        "ideal-customer-profile-icp",
+        "impact-mapping-discovery",
+        "impact-mapping-strategy",
+        "influencer-map",
+        "innovation-matrix",
+        "jobs-to-be-done-framework",
+        "kpi-success-metrics-definition",
+        "lean-canvas",
+        "loyalty-builder",
+        "market-sizing-tam-sam-som",
+        "market-strategy",
+        "marketing-attribution-model",
+        "marketing-kpi-dashboard",
+        "marketing-strategy-canvas",
+        "mockup-method",
+        "mockups-wireframes",
+        "moscow-method",
+        "mvp-minimal-viable-product",
+        "non-functional-requirements",
+        "north-star-metrics",
+        "okr-framework",
+        "personas",
+        "pestel-analyse",
+        "pilot-beta",
+        "porters-five-forces",
+        "positioning-template",
+        "prd-document",
+        "pricing-strategy-canvas",
+        "problem-statement",
+        "product-lifecycle",
+        "product-market-fit",
+        "product-strategy",
+        "product-vision-board",
+        "product-vision-board-extended",
+        "product-vision-statement",
+        "prototyp",
+        "rice-scoring",
+        "roadmap",
+        "sales-playbook",
+        "security-architecture-canvas",
+        "segmentation-matrix",
+        "service-blueprints",
+        "seven-powers",
+        "sprint-planning",
+        "stakeholder-mapping",
+        "storyboards",
+        "stp-model",
+        "surveys-questionnaires",
+        "swot-analyse",
+        "system-architecture-diagram",
+        "tech-stack-selection-matrix",
+        "uac-tracker",
+        "ugc-tracker",
+        "usability-testing",
+        "user-interviews",
+        "user-journey-mapping",
+        "user-story-mapping"
+      ],
+      "agents": [
+        "space-market",
+        "space-problem",
+        "space-product",
+        "space-solution",
+        "space-strategy",
+        "specialist-architect",
+        "specialist-branding",
+        "specialist-challenger",
+        "specialist-legal",
+        "specialist-researcher",
+        "specialist-security"
+      ],
+      "weitere_befehle": [
+        "tech-radar"
+      ],
+      "wegweiser": [
+        "start",
+        "strategy",
+        "problem",
+        "solution",
+        "product",
+        "market"
+      ],
+      "hilfs_skills": [
+        "method-finder",
+        "pdt-memory"
+      ],
+      "installation": {
+        "marketplace": "pdt",
+        "installieren": "claude plugin install pdt@pdt"
+      },
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer",
+      "quelle_stand": {
+        "repo": "productdesigntoolkit/pdt-claude-plugin",
+        "ref": "main",
+        "commit": "b69e4616c4b1d961a3b6cd52410dccce8c3afa25"
+      }
+    }
+  ],
+  "playbooks": [
+    {
+      "id": "discovery-sprint-2d",
+      "name": "Discovery Sprint – 2 Tage",
+      "description": "Dieses intensive 2-Tages Playbook führt durch den kompletten Discovery Sprint – von der Problem-Definition über User Research bis zur Lösung mit Prototyp und MVP-Definition. Ideal für Teams, die schnell validieren möchten, ob sie das richtige Problem lösen und die richtige Lösung bauen.",
+      "herkunft": "generiert",
+      "dauer": {
+        "tage": 2,
+        "minuten": 1035,
+        "stunden": 17.25
+      },
+      "zielgruppe": [
+        "students",
+        "practitioners"
+      ],
+      "sprache": "de",
+      "bereiche": [
+        "problem",
+        "solution"
+      ],
+      "plugins": [
+        "pdt"
+      ],
+      "skills": [
+        {
+          "id": "problem-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "user-interviews",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "personas",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "empathy-map",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "jobs-to-be-done-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "value-proposition-jobs-to-be-done",
+          "nur_beschreibung": true,
+          "minuten": 60
+        },
+        {
+          "id": "value-proposition-pains-and-gains",
+          "nur_beschreibung": true,
+          "minuten": 60
+        },
+        {
+          "id": "how-might-we",
+          "nur_beschreibung": false,
+          "minuten": 45
+        },
+        {
+          "id": "crazy-8s",
+          "nur_beschreibung": false,
+          "minuten": 30
+        },
+        {
+          "id": "product-vision-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "prototyp",
+          "nur_beschreibung": false,
+          "minuten": 180
+        },
+        {
+          "id": "mvp-minimal-viable-product",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "value-proposition-canvas",
+          "nur_beschreibung": true,
+          "skill_bekannt": false,
+          "minuten": 90
+        }
+      ],
+      "ablauf": [
+        {
+          "tag": 1,
+          "titel": null,
+          "fokus": null,
+          "minuten": 540,
+          "skills": [
+            {
+              "id": "problem-statement",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "user-interviews",
+              "minuten": 120,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "personas",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "empathy-map",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "jobs-to-be-done-framework",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "value-proposition-jobs-to-be-done",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": true
+            },
+            {
+              "id": "value-proposition-pains-and-gains",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": true
+            }
+          ]
+        },
+        {
+          "tag": 2,
+          "titel": null,
+          "fokus": null,
+          "minuten": 495,
+          "skills": [
+            {
+              "id": "how-might-we",
+              "minuten": 45,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "crazy-8s",
+              "minuten": 30,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "product-vision-statement",
+              "minuten": 60,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "prototyp",
+              "minuten": 180,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "mvp-minimal-viable-product",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "value-proposition-canvas",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": true,
+              "skill_bekannt": false
+            }
+          ]
+        }
+      ],
+      "kontext": null,
+      "tags": [
+        "discovery",
+        "problem-space",
+        "solution-space",
+        "user-research",
+        "prototyping",
+        "intensive"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "discovery-sprint-3d",
+      "name": "Discovery Sprint, 3 Tage",
+      "description": "Schnelle Validierung von Problem und Lösungsansatz",
+      "herkunft": "preset",
+      "dauer": {
+        "tage": 3,
+        "minuten": 900,
+        "stunden": 15.0
+      },
+      "zielgruppe": [
+        "students",
+        "practitioners"
+      ],
+      "sprache": "de",
+      "bereiche": [
+        "problem",
+        "solution"
+      ],
+      "plugins": [
+        "pdt"
+      ],
+      "skills": [
+        {
+          "id": "problem-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "jobs-to-be-done-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "personas",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "empathy-map",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "value-proposition-canvas",
+          "nur_beschreibung": true,
+          "skill_bekannt": false,
+          "minuten": 90
+        },
+        {
+          "id": "how-might-we",
+          "nur_beschreibung": false,
+          "minuten": 45
+        },
+        {
+          "id": "crazy-8s",
+          "nur_beschreibung": false,
+          "minuten": 30
+        },
+        {
+          "id": "storyboards",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "prototyp",
+          "nur_beschreibung": false,
+          "minuten": 180
+        },
+        {
+          "id": "usability-testing",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "mvp-minimal-viable-product",
+          "nur_beschreibung": false,
+          "minuten": 75
+        }
+      ],
+      "ablauf": [
+        {
+          "tag": 1,
+          "titel": "Problem Discovery",
+          "fokus": "Problemverständnis und Nutzerforschung",
+          "minuten": 300,
+          "skills": [
+            {
+              "id": "problem-statement",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "jobs-to-be-done-framework",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "personas",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "empathy-map",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 2,
+          "titel": "Solution Ideation",
+          "fokus": "Lösungsideen entwickeln und visualisieren",
+          "minuten": 300,
+          "skills": [
+            {
+              "id": "value-proposition-canvas",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": true,
+              "skill_bekannt": false
+            },
+            {
+              "id": "how-might-we",
+              "minuten": 45,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "crazy-8s",
+              "minuten": 30,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "storyboards",
+              "minuten": 60,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "prototyp",
+              "minuten": 75,
+              "tag": 2,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 3,
+          "titel": "Solution Validation",
+          "fokus": "Prototyp testen und MVP definieren",
+          "minuten": 300,
+          "skills": [
+            {
+              "id": "prototyp",
+              "minuten": 105,
+              "tag": 3,
+              "notiz": "Fortsetzung von Tag 2",
+              "nur_beschreibung": false
+            },
+            {
+              "id": "usability-testing",
+              "minuten": 120,
+              "tag": 3,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "mvp-minimal-viable-product",
+              "minuten": 75,
+              "tag": 3,
+              "nur_beschreibung": false
+            }
+          ]
+        }
+      ],
+      "kontext": null,
+      "tags": [
+        "discovery",
+        "validation",
+        "beginner-friendly",
+        "hands-on"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "full-journey",
+      "name": "Full Journey",
+      "description": "Komplette Produktentwicklung von Strategy bis Market",
+      "herkunft": "preset",
+      "dauer": {
+        "tage": 5,
+        "minuten": 1800,
+        "stunden": 30.0
+      },
+      "zielgruppe": [
+        "practitioners",
+        "advanced"
+      ],
+      "sprache": "de",
+      "bereiche": [
+        "strategy",
+        "problem",
+        "solution",
+        "product",
+        "market"
+      ],
+      "plugins": [
+        "pdt"
+      ],
+      "skills": [
+        {
+          "id": "business-model-canvas",
+          "nur_beschreibung": true,
+          "minuten": 120
+        },
+        {
+          "id": "okr-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "swot-analyse",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "market-strategy",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "problem-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "jobs-to-be-done-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "personas",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "user-journey-mapping",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "value-proposition-canvas",
+          "nur_beschreibung": true,
+          "skill_bekannt": false,
+          "minuten": 90
+        },
+        {
+          "id": "how-might-we",
+          "nur_beschreibung": false,
+          "minuten": 45
+        },
+        {
+          "id": "product-vision-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "prototyp",
+          "nur_beschreibung": false,
+          "minuten": 165
+        },
+        {
+          "id": "product-vision-board",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "user-story-mapping",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "roadmap",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "rice-scoring",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "positioning-template",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "go-to-market-strategy",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "marketing-kpi-dashboard",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "aarrr-framework",
+          "nur_beschreibung": false,
+          "minuten": 60
+        }
+      ],
+      "ablauf": [
+        {
+          "tag": 1,
+          "titel": "Strategy & Vision",
+          "fokus": "Strategische Grundlagen und Geschäftsmodell",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "business-model-canvas",
+              "minuten": 120,
+              "tag": 1,
+              "nur_beschreibung": true
+            },
+            {
+              "id": "okr-framework",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "swot-analyse",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "market-strategy",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 2,
+          "titel": "Problem Discovery",
+          "fokus": "Nutzerforschung und Problemverständnis",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "problem-statement",
+              "minuten": 60,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "jobs-to-be-done-framework",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "personas",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "user-journey-mapping",
+              "minuten": 120,
+              "tag": 2,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 3,
+          "titel": "Solution Design",
+          "fokus": "Lösungsentwicklung und Prototyping",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "value-proposition-canvas",
+              "minuten": 90,
+              "tag": 3,
+              "nur_beschreibung": true,
+              "skill_bekannt": false
+            },
+            {
+              "id": "how-might-we",
+              "minuten": 45,
+              "tag": 3,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "product-vision-statement",
+              "minuten": 60,
+              "tag": 3,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "prototyp",
+              "minuten": 165,
+              "tag": 3,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 4,
+          "titel": "Product Definition",
+          "fokus": "Produktplanung und Priorisierung",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "product-vision-board",
+              "minuten": 90,
+              "tag": 4,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "user-story-mapping",
+              "minuten": 120,
+              "tag": 4,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "roadmap",
+              "minuten": 90,
+              "tag": 4,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "rice-scoring",
+              "minuten": 60,
+              "tag": 4,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 5,
+          "titel": "Go-to-Market",
+          "fokus": "Markteinführung und Marketing",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "positioning-template",
+              "minuten": 90,
+              "tag": 5,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "go-to-market-strategy",
+              "minuten": 120,
+              "tag": 5,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "marketing-kpi-dashboard",
+              "minuten": 90,
+              "tag": 5,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "aarrr-framework",
+              "minuten": 60,
+              "tag": 5,
+              "nur_beschreibung": false
+            }
+          ]
+        }
+      ],
+      "kontext": null,
+      "tags": [
+        "comprehensive",
+        "bootcamp",
+        "advanced",
+        "end-to-end"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "strategy-deep-dive",
+      "name": "Strategy Deep Dive",
+      "description": "Strategische Analyse und Ausrichtung für Führungskräfte",
+      "herkunft": "preset",
+      "dauer": {
+        "tage": 2,
+        "minuten": 720,
+        "stunden": 12.0
+      },
+      "zielgruppe": [
+        "executives",
+        "leadership"
+      ],
+      "sprache": "de",
+      "bereiche": [
+        "strategy"
+      ],
+      "plugins": [
+        "pdt"
+      ],
+      "skills": [
+        {
+          "id": "swot-analyse",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "pestel-analyse",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "porters-five-forces",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "business-model-canvas",
+          "nur_beschreibung": true,
+          "minuten": 120
+        },
+        {
+          "id": "okr-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "market-sizing-tam-sam-som",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "market-strategy",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "product-strategy",
+          "nur_beschreibung": false,
+          "minuten": 90
+        }
+      ],
+      "ablauf": [
+        {
+          "tag": 1,
+          "titel": "Analysis & Assessment",
+          "fokus": "Ist-Analyse und Umfeldbetrachtung",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "swot-analyse",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "pestel-analyse",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "porters-five-forces",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "business-model-canvas",
+              "minuten": 120,
+              "tag": 1,
+              "nur_beschreibung": true
+            }
+          ]
+        },
+        {
+          "tag": 2,
+          "titel": "Strategy & Direction",
+          "fokus": "Strategieentwicklung und Zielsetzung",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "okr-framework",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "market-sizing-tam-sam-som",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "market-strategy",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "product-strategy",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            }
+          ]
+        }
+      ],
+      "kontext": null,
+      "tags": [
+        "strategy",
+        "executive",
+        "leadership",
+        "analysis"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    }
+  ],
+  "counts": {
+    "methoden": 85,
+    "skills": 80,
+    "agents": 11,
+    "bereichs_agents": 5,
+    "spezialisten": 6,
+    "plugins": 1,
+    "playbooks": 4,
+    "bereiche": 5,
+    "hilfs_skills": 2,
+    "je_bereich": {
+      "strategy": {
+        "methoden": 18,
+        "skills": 17
+      },
+      "problem": {
+        "methoden": 17,
+        "skills": 14
+      },
+      "solution": {
+        "methoden": 14,
+        "skills": 13
+      },
+      "product": {
+        "methoden": 15,
+        "skills": 15
+      },
+      "market": {
+        "methoden": 21,
+        "skills": 21
+      }
+    }
   }
 };

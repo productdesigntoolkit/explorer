@@ -11,6 +11,8 @@ Nur Standardbibliothek, kein pyyaml.
 
 import os, re, sys, json, argparse, subprocess
 
+import pdtlib
+
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 CMD_FOR_SPACE = {s: s.replace("-space", "") for s in SPACES}
 
@@ -23,23 +25,6 @@ def add(level, check, msg):
 
 
 # ---------- Einlesen ----------
-
-def frontmatter(path):
-    """Minimaler Frontmatter-Parser, gleiche Logik wie build.py."""
-    with open(path, encoding="utf-8") as f:
-        content = f.read()
-    if not content.startswith("---"):
-        return {}, content
-    end = content.find("\n---", 3)
-    if end == -1:
-        return {}, content
-    fm = {}
-    for line in content[4:end].splitlines():
-        if ":" in line:
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm, content[end + 4:].lstrip("\n")
-
 
 def method_files(base):
     """{space: {dateiname_ohne_endung: pfad}}"""
@@ -60,9 +45,8 @@ def load_data_js(explorer):
     if not os.path.isfile(p):
         add(ERROR, "data.js", "data.js nicht gefunden")
         return None
-    src = open(p, encoding="utf-8").read()
     try:
-        return json.loads(src.split("const PDT_DATA = ", 1)[1].rstrip().rstrip(";\n").rstrip(";"))
+        return pdtlib.load_data_js(p)
     except Exception as e:
         add(ERROR, "data.js", f"data.js nicht parsebar: {e}")
         return None
@@ -103,7 +87,7 @@ def skill_ids(g):
     out = {}
     for space in SPACES:
         for name, path in g[space].items():
-            fm, _ = frontmatter(path)
+            fm, _ = pdtlib.read_frontmatter(path)
             out[(space, name)] = fm.get("skill")
     return out
 
@@ -189,6 +173,40 @@ def check_counts(explorer, root):
         add(ERROR, "zaehler", r.stderr.strip().splitlines()[-1])
 
 
+def check_counts_block(data):
+    """Der Block counts in data.js muss zu den Listen in data.js passen (eine Zaehlquelle)."""
+    if not data:
+        return
+    c = data.get("counts")
+    if not c:
+        add(ERROR, "counts", "data.js hat keinen Block counts (build.py laufen lassen)")
+        return
+    skills, agents = data.get("skills", []), data.get("agents", [])
+    plugin = (data.get("plugins") or [{}])[0]
+    soll = {
+        "methoden": len(skills),
+        "skills": len(plugin.get("skills", [])),
+        "agents": len(agents),
+        "bereichs_agents": sum(1 for a in agents if a["rolle"] == "bereichs-agent"),
+        "spezialisten": sum(1 for a in agents if a["rolle"] == "spezialist"),
+        "plugins": len(data.get("plugins", [])),
+        "playbooks": len(data.get("playbooks", [])),
+        "bereiche": len(data.get("bereiche", [])),
+    }
+    for k, v in soll.items():
+        if c.get(k) != v:
+            add(ERROR, "counts", f"counts.{k} ist {c.get(k)}, die Liste gibt {v}")
+    legacy = sum(len(v) for v in data["methods"].values())
+    if c.get("methoden") != legacy:
+        add(ERROR, "counts", f"counts.methoden ist {c.get('methoden')}, das Altformat methods hat {legacy}")
+    for b, per in c.get("je_bereich", {}).items():
+        n = sum(1 for s_ in skills if s_["bereich"] == b)
+        if per.get("methoden") != n:
+            add(ERROR, "counts", f"counts.je_bereich.{b}.methoden ist {per.get('methoden')}, die Liste gibt {n}")
+    if sum(p["methoden"] for p in c.get("je_bereich", {}).values()) != c.get("methoden"):
+        add(ERROR, "counts", "Summe je_bereich.methoden ist nicht counts.methoden")
+
+
 def check_changelog(gitbook, data):
     """CHANGELOG.md muss existieren und im obersten Eintrag die aktuelle Methodenzahl nennen."""
     if not data:
@@ -257,6 +275,7 @@ def main():
     check_skills(explorer, master, g, e, sids)
     check_data_js(data, g)
     check_counts(explorer, root)
+    check_counts_block(data)
     check_changelog(gitbook, data)
 
     total = sum(len(v) for v in g.values())

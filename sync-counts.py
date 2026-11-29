@@ -2,13 +2,17 @@
 """Schreibt alle Methodenzaehler aus data.js in die Dokumente, die sie nennen.
 
 Eine Methode zu ergaenzen heisst heute, an mehreren Stellen Zahlen nachzuziehen.
-Dieses Skript ist die einzige Stelle, die das tut. `--check` schreibt nicht,
+Dieses Skript ist die einzige Stelle, die das tut. Die Zahlen stammen aus dem Block
+`counts` in data.js (build.py). Seiten unter src/ und brands/*/brand.json tragen
+Platzhalter {{COUNT_*}} statt Ziffern; `--check` meldet fest geschriebene Zahlen. `--check` schreibt nicht,
 sondern meldet nur Abweichungen und liefert Exit 1.
 
 Nur Standardbibliothek.
 """
 
 import os, re, sys, json, argparse
+
+import pdtlib
 
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 CMD_FOR_SPACE = {s: s.replace("-space", "") for s in SPACES}
@@ -21,29 +25,15 @@ LABEL_FOR_SPACE = {
 }
 
 
-def shipped_counts(root):
-    """Methoden mit skill-Feld je Space. Kleiner als die Bibliothek, wenn
-    eine Methode aus Rechtegruenden nicht ausgeliefert wird."""
-    per = {}
-    for s_ in SPACES:
-        d = os.path.join(root, "gitbook-methods", s_)
-        n = 0
-        for fn in os.listdir(d):
-            if not fn.endswith(".md") or fn == "README.md":
-                continue
-            txt = open(os.path.join(d, fn), encoding="utf-8").read()
-            if re.search(r"(?m)^skill: \S+$", txt):
-                n += 1
-        per[s_] = n
-    return per, sum(per.values())
-
-
 def load_counts(explorer):
+    """Counts from the `counts` block of data.js (written by build.py, the one source)."""
     p = os.path.join(explorer, "data.js")
-    src = open(p, encoding="utf-8").read()
-    data = json.loads(src.split("const PDT_DATA = ", 1)[1].rstrip().rstrip(";\n").rstrip(";"))
-    per = {s: len(data["methods"].get(s, [])) for s in SPACES}
-    return per, sum(per.values())
+    data = pdtlib.load_data_js(p)
+    if "counts" not in data:
+        sys.exit("data.js hat keinen Block counts, build.py laufen lassen")
+    c = data["counts"]
+    per = {s: c["je_bereich"][CMD_FOR_SPACE[s]]["methoden"] for s in SPACES}
+    return per, c["methoden"]
 
 
 def targets(root, explorer, per, total):
@@ -69,22 +59,8 @@ def targets(root, explorer, per, total):
         (r"\*\*[\d+]+ Methoden, Tools und Templates\*\*", f"**{total} Methoden, Tools und Templates**"),
     ]))
 
-    # Seiten des Explorers. Die Zahlen gehoeren in die Quelle unter src/ und in
-    # die Markenkonfigurationen, nicht in die generierten Seiten im Root und in
-    # hwz/. Wer hier schreibt, laesst danach build-brands.py laufen.
-    for page in ["infografik.html", "plugin.html"]:
-        t.append((os.path.join(explorer, "src", page), [(r"\b\d+ Methoden\b", f"{total} Methoden")]))
-    for brand in sorted(os.listdir(os.path.join(explorer, "brands"))):
-        cfg = os.path.join(explorer, "brands", brand, "brand.json")
-        if os.path.isfile(cfg):
-            t.append((cfg, [(r"\b\d+ Methoden\b", f"{total} Methoden")]))
-    sper, stotal = shipped_counts(root)
-    plugin_rules = [(r'(<div class="fact-n">)\d+(</div><div class="fact-l">Methoden als Befehle)', rf"\g<1>{stotal}\g<2>")]
-    for s_ in SPACES:
-        plugin_rules.append(
-            (rf'(<span class="space-name">{LABEL_FOR_SPACE[s_]}</span>.*?<span class="space-n">)\d+(</span>)',
-             rf"\g<1>{sper[s_]}\g<2>"))
-    t.append((os.path.join(explorer, "src", "plugin.html"), plugin_rules))
+    # Seiten und Markenkonfigurationen nennen Zahlen nicht mehr als Ziffern, sondern
+    # als {{COUNT_*}} (build-brands.py fuellt sie aus data.js). Siehe stray_numbers().
 
     # Space-Commands des Plugins, zwei Zaehler je Datei
     for s in SPACES:
@@ -93,6 +69,23 @@ def targets(root, explorer, per, total):
             (r"## Templates \(\d+\)", f"## Templates ({per[s]})"),
         ]))
     return t
+
+
+def stray_numbers(explorer):
+    """Fest geschriebene Methoden-/Agent-Zahlen in Quellseiten und Markenwerten (sollten {{COUNT_*}} sein)."""
+    pat = re.compile(r"\b\d+ (Methoden|Agents|Spaces)\b|<div class=\"fact-n\">\d+<|<span class=\"space-n\">\d+<")
+    files = [os.path.join(explorer, "src", f) for f in sorted(os.listdir(os.path.join(explorer, "src")))
+             if f.endswith(".html")]
+    files += [os.path.join(explorer, "brands", b, "brand.json")
+              for b in sorted(os.listdir(os.path.join(explorer, "brands")))]
+    out = []
+    for path in files:
+        if not os.path.isfile(path):
+            continue
+        for n, line in enumerate(open(path, encoding="utf-8"), 1):
+            if pat.search(line):
+                out.append(f"{os.path.relpath(path, explorer)}:{n}: fest geschriebene Zahl, {{{{COUNT_*}}}} verwenden")
+    return out
 
 
 def main():
@@ -125,6 +118,7 @@ def main():
                 open(path, "w", encoding="utf-8").write(new)
                 written.append(rel)
 
+    drift += stray_numbers(here)
     print(f"{total} Methoden: " + ", ".join(f"{CMD_FOR_SPACE[s]} {per[s]}" for s in SPACES))
     if args.check:
         if drift:

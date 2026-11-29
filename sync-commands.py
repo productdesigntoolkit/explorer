@@ -14,6 +14,8 @@ Nur Standardbibliothek.
 
 import os, re, sys, argparse
 
+import pdtlib
+
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 CMD_FOR_SPACE = {s: s.replace("-space", "") for s in SPACES}
 
@@ -27,19 +29,6 @@ GROUP_ORDER = {
 }
 
 
-def frontmatter(path):
-    s = open(path, encoding="utf-8").read()
-    if not s.startswith("---"):
-        return {}
-    end = s.find("\n---", 3)
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm
-
-
 def sortkey(t):
     t = re.sub(r"[^\w\s]", " ", t.lower())
     return re.sub(r"\s+", " ", t).strip()
@@ -51,7 +40,7 @@ def methods(gitbook, space):
     for fn in sorted(os.listdir(d)):
         if not fn.endswith(".md") or fn == "README.md":
             continue
-        fm = frontmatter(os.path.join(d, fn))
+        fm = pdtlib.read_frontmatter(os.path.join(d, fn))[0]
         out.append({"title": fm.get("title", fn[:-3]),
                     "group": fm.get("group"),
                     "oneliner": fm.get("oneliner", "")})

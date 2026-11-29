@@ -14,6 +14,8 @@ Luecken werden benannt, nicht verschwiegen. Nur Standardbibliothek.
 
 import os, re, sys, json, argparse, datetime
 
+import pdtlib
+
 SPACES = [
     ("strategy-space", "Strategy Space"),
     ("problem-space", "Problem Space"),
@@ -22,17 +24,6 @@ SPACES = [
     ("market-space", "Market Space"),
 ]
 TARGETS = ["pdt-claude-plugin", "pdt-skills"]
-
-
-def frontmatter(path):
-    s = open(path, encoding="utf-8").read()
-    end = s.find("\n---", 3)
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm, s[end + 4:]
 
 
 def field(block, name):
@@ -57,7 +48,7 @@ def collect(gitbook):
         for fn in sorted(os.listdir(d)):
             if not fn.endswith(".md") or fn == "README.md":
                 continue
-            fm, body = frontmatter(os.path.join(d, fn))
+            fm, body = pdtlib.read_frontmatter(os.path.join(d, fn))
             q = body.split("## Quellen", 1)[-1] if "## Quellen" in body else ""
             row = {
                 "id": fm.get("skill"),

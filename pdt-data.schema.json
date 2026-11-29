@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://productdesigntoolkit.github.io/explorer/pdt-data.schema.json",
+  "title": "pdt-data/1",
+  "description": "Public data layer of the PDT Explorer: names, categories, numbers and the list of all methods. No descriptions, usage texts, flows, installation commands, licence or status texts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "stand", "counts", "bereiche", "skills", "agents", "playbooks", "plugins"],
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "bereichId": {"enum": ["strategy", "problem", "solution", "product", "market"]},
+    "name": {"type": "string", "minLength": 1},
+    "count": {"type": "integer", "minimum": 0}
+  },
+  "properties": {
+    "schema": {"const": "pdt-data/1"},
+    "stand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["explorer_commit", "erzeugt"],
+      "properties": {
+        "explorer_commit": {"type": "string", "pattern": "^([0-9a-f]{40}|unbekannt)$"},
+        "erzeugt": {"type": "string", "pattern": "^([0-9]{4}-[0-9]{2}-[0-9]{2}|unbekannt)$"}
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["methoden", "bereiche", "agents", "playbooks", "plugins", "je_bereich"],
+      "properties": {
+        "methoden": {"$ref": "#/$defs/count"},
+        "bereiche": {"$ref": "#/$defs/count"},
+        "agents": {"$ref": "#/$defs/count"},
+        "playbooks": {"$ref": "#/$defs/count"},
+        "plugins": {"$ref": "#/$defs/count"},
+        "je_bereich": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["strategy", "problem", "solution", "product", "market"],
+          "properties": {
+            "strategy": {"$ref": "#/$defs/count"},
+            "problem": {"$ref": "#/$defs/count"},
+            "solution": {"$ref": "#/$defs/count"},
+            "product": {"$ref": "#/$defs/count"},
+            "market": {"$ref": "#/$defs/count"}
+          }
+        }
+      }
+    },
+    "bereiche": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "frage", "reihenfolge", "beschreibung"],
+        "properties": {
+          "id": {"$ref": "#/$defs/bereichId"},
+          "name": {"$ref": "#/$defs/name"},
+          "frage": {"enum": ["WHY", "WHAT", "HOW", "WHEN"]},
+          "reihenfolge": {"type": "integer", "minimum": 1},
+          "beschreibung": {"$ref": "#/$defs/name"}
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "titel", "bereich"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "titel": {"$ref": "#/$defs/name"},
+          "bereich": {"$ref": "#/$defs/bereichId"}
+        }
+      }
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "rolle"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"$ref": "#/$defs/name"},
+          "rolle": {"enum": ["bereichs-agent", "spezialist"]}
+        }
+      }
+    },
+    "playbooks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "bereiche", "dauer_tage"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"$ref": "#/$defs/name"},
+          "bereiche": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/bereichId"}},
+          "dauer_tage": {"type": "integer", "minimum": 1}
+        }
+      }
+    },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "version", "agents", "skills"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"$ref": "#/$defs/name"},
+          "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+          "agents": {"$ref": "#/$defs/count"},
+          "skills": {"$ref": "#/$defs/count"}
+        }
+      }
+    }
+  }
+}

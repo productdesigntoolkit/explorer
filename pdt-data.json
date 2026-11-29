@@ -1,0 +1,591 @@
+{
+  "schema": "pdt-data/1",
+  "stand": {
+    "explorer_commit": "f7ae4b3a6145f4ebaf43d5f3b842e516cec28861",
+    "erzeugt": "2026-11-29"
+  },
+  "counts": {
+    "methoden": 85,
+    "bereiche": 5,
+    "agents": 11,
+    "playbooks": 4,
+    "plugins": 1,
+    "je_bereich": {
+      "strategy": 18,
+      "problem": 17,
+      "solution": 14,
+      "product": 15,
+      "market": 21
+    }
+  },
+  "bereiche": [
+    {
+      "id": "strategy",
+      "name": "Strategy Space",
+      "frage": "WHY",
+      "reihenfolge": 1,
+      "beschreibung": "Strategische Grundlagen und Positionierung"
+    },
+    {
+      "id": "problem",
+      "name": "Problem Space",
+      "frage": "WHAT",
+      "reihenfolge": 2,
+      "beschreibung": "Probleme und Nutzer verstehen"
+    },
+    {
+      "id": "solution",
+      "name": "Solution Space",
+      "frage": "WHAT",
+      "reihenfolge": 3,
+      "beschreibung": "Lösungskonzeption und Validierung"
+    },
+    {
+      "id": "product",
+      "name": "Product Space",
+      "frage": "HOW",
+      "reihenfolge": 4,
+      "beschreibung": "Produktentwicklung und -management"
+    },
+    {
+      "id": "market",
+      "name": "Market Space",
+      "frage": "WHEN",
+      "reihenfolge": 5,
+      "beschreibung": "Markteinführung und Wachstum"
+    }
+  ],
+  "skills": [
+    {
+      "id": "bcg-matrix",
+      "titel": "BCG Matrix",
+      "bereich": "strategy"
+    },
+    {
+      "id": "blue-ocean-4-actions-framework",
+      "titel": "Blue Ocean 4 Actions Framework",
+      "bereich": "strategy"
+    },
+    {
+      "id": "business-model-canvas",
+      "titel": "Business Model Canvas",
+      "bereich": "strategy"
+    },
+    {
+      "id": "ecosystem-canvas",
+      "titel": "Ecosystem Canvas",
+      "bereich": "strategy"
+    },
+    {
+      "id": "impact-mapping-strategy",
+      "titel": "Impact Mapping (Strategy)",
+      "bereich": "strategy"
+    },
+    {
+      "id": "innovation-matrix",
+      "titel": "Innovationsmatrix",
+      "bereich": "strategy"
+    },
+    {
+      "id": "market-sizing-tam-sam-som",
+      "titel": "Market Sizing TAM SAM SOM",
+      "bereich": "strategy"
+    },
+    {
+      "id": "market-strategy",
+      "titel": "Marktstrategie",
+      "bereich": "strategy"
+    },
+    {
+      "id": "north-star-metrics",
+      "titel": "North Star Metrics",
+      "bereich": "strategy"
+    },
+    {
+      "id": "okr-framework",
+      "titel": "OKR Framework",
+      "bereich": "strategy"
+    },
+    {
+      "id": "pestel-analyse",
+      "titel": "PESTEL Analyse",
+      "bereich": "strategy"
+    },
+    {
+      "id": "porters-five-forces",
+      "titel": "Porters Five Forces",
+      "bereich": "strategy"
+    },
+    {
+      "id": "pricing-strategy-canvas",
+      "titel": "Pricing Strategy Canvas",
+      "bereich": "strategy"
+    },
+    {
+      "id": "product-lifecycle",
+      "titel": "Product Lifecycle",
+      "bereich": "strategy"
+    },
+    {
+      "id": "product-strategy",
+      "titel": "Produktstrategie",
+      "bereich": "strategy"
+    },
+    {
+      "id": "stp-model",
+      "titel": "STP Model",
+      "bereich": "strategy"
+    },
+    {
+      "id": "swot-analyse",
+      "titel": "SWOT Analyse",
+      "bereich": "strategy"
+    },
+    {
+      "id": "seven-powers",
+      "titel": "Seven Powers",
+      "bereich": "strategy"
+    },
+    {
+      "id": "affinity-mapping",
+      "titel": "Affinity Mapping",
+      "bereich": "problem"
+    },
+    {
+      "id": "competitive-analysis",
+      "titel": "Competitive Analysis",
+      "bereich": "problem"
+    },
+    {
+      "id": "contextual-inquiry-observation",
+      "titel": "Contextual Inquiry - Observation",
+      "bereich": "problem"
+    },
+    {
+      "id": "customer-journey-mapping",
+      "titel": "Customer Journey Mapping",
+      "bereich": "problem"
+    },
+    {
+      "id": "empathy-map",
+      "titel": "Empathy Maps",
+      "bereich": "problem"
+    },
+    {
+      "id": "ideal-customer-profile-icp",
+      "titel": "Ideal Customer Profile (ICP)",
+      "bereich": "problem"
+    },
+    {
+      "id": "impact-mapping-discovery",
+      "titel": "Impact Mapping (Discovery)",
+      "bereich": "problem"
+    },
+    {
+      "id": "jobs-to-be-done-framework",
+      "titel": "Jobs-to-be-Done Framework",
+      "bereich": "problem"
+    },
+    {
+      "id": "personas",
+      "titel": "Personas",
+      "bereich": "problem"
+    },
+    {
+      "id": "problem-statement",
+      "titel": "Problem Statement",
+      "bereich": "problem"
+    },
+    {
+      "id": "stakeholder-mapping",
+      "titel": "Stakeholder Mapping",
+      "bereich": "problem"
+    },
+    {
+      "id": "surveys-questionnaires",
+      "titel": "Surveys / Questionnaires",
+      "bereich": "problem"
+    },
+    {
+      "id": "user-interviews",
+      "titel": "User Interviews",
+      "bereich": "problem"
+    },
+    {
+      "id": "user-journey-mapping",
+      "titel": "User Journey Mapping",
+      "bereich": "problem"
+    },
+    {
+      "id": "value-proposition-canvas-customer-profile",
+      "titel": "Value Proposition Canvas — Customer Profile",
+      "bereich": "problem"
+    },
+    {
+      "id": "value-proposition-jobs-to-be-done",
+      "titel": "Value Proposition Jobs to be done",
+      "bereich": "problem"
+    },
+    {
+      "id": "value-proposition-pains-and-gains",
+      "titel": "Value Proposition Pains and Gains",
+      "bereich": "problem"
+    },
+    {
+      "id": "ab-testing",
+      "titel": "A/B Testing",
+      "bereich": "solution"
+    },
+    {
+      "id": "crazy-8s",
+      "titel": "Crazy 8s",
+      "bereich": "solution"
+    },
+    {
+      "id": "how-might-we",
+      "titel": "How Might We Questions",
+      "bereich": "solution"
+    },
+    {
+      "id": "kpi-success-metrics-definition",
+      "titel": "Key Performance Indicators (KPI)",
+      "bereich": "solution"
+    },
+    {
+      "id": "mvp-minimal-viable-product",
+      "titel": "MVP (Minimal Viable Product)",
+      "bereich": "solution"
+    },
+    {
+      "id": "mockups-wireframes",
+      "titel": "Mockups",
+      "bereich": "solution"
+    },
+    {
+      "id": "pilot-beta",
+      "titel": "Pilot / Beta",
+      "bereich": "solution"
+    },
+    {
+      "id": "product-market-fit",
+      "titel": "Product-Market Fit",
+      "bereich": "solution"
+    },
+    {
+      "id": "product-vision-statement",
+      "titel": "Product Vision Statement",
+      "bereich": "solution"
+    },
+    {
+      "id": "prototyp",
+      "titel": "Prototype",
+      "bereich": "solution"
+    },
+    {
+      "id": "service-blueprints",
+      "titel": "Service Blueprints",
+      "bereich": "solution"
+    },
+    {
+      "id": "storyboards",
+      "titel": "Storyboards",
+      "bereich": "solution"
+    },
+    {
+      "id": "usability-testing",
+      "titel": "Usability Testing",
+      "bereich": "solution"
+    },
+    {
+      "id": "value-proposition-canvas-value-map",
+      "titel": "Value Proposition Canvas — Value Map",
+      "bereich": "solution"
+    },
+    {
+      "id": "feature-maps",
+      "titel": "Feature Maps",
+      "bereich": "product"
+    },
+    {
+      "id": "lean-canvas",
+      "titel": "Lean Canvas",
+      "bereich": "product"
+    },
+    {
+      "id": "moscow-method",
+      "titel": "MoSCoW Method",
+      "bereich": "product"
+    },
+    {
+      "id": "mockup-method",
+      "titel": "Mockup Method",
+      "bereich": "product"
+    },
+    {
+      "id": "non-functional-requirements",
+      "titel": "Non Functional Requirements - NFRs",
+      "bereich": "product"
+    },
+    {
+      "id": "prd-document",
+      "titel": "PRD Document",
+      "bereich": "product"
+    },
+    {
+      "id": "product-vision-board",
+      "titel": "Product Vision Board",
+      "bereich": "product"
+    },
+    {
+      "id": "product-vision-board-extended",
+      "titel": "Product Vision Board Extended",
+      "bereich": "product"
+    },
+    {
+      "id": "rice-scoring",
+      "titel": "RICE Scoring",
+      "bereich": "product"
+    },
+    {
+      "id": "roadmap",
+      "titel": "Roadmap",
+      "bereich": "product"
+    },
+    {
+      "id": "security-architecture-canvas",
+      "titel": "Security Architecture Canvas",
+      "bereich": "product"
+    },
+    {
+      "id": "sprint-planning",
+      "titel": "Sprint Planning",
+      "bereich": "product"
+    },
+    {
+      "id": "system-architecture-diagram",
+      "titel": "System Architecture Diagram",
+      "bereich": "product"
+    },
+    {
+      "id": "tech-stack-selection-matrix",
+      "titel": "Tech Stack Selection Matrix",
+      "bereich": "product"
+    },
+    {
+      "id": "user-story-mapping",
+      "titel": "User Story Mapping",
+      "bereich": "product"
+    },
+    {
+      "id": "aarrr-framework",
+      "titel": "AARRR Framework",
+      "bereich": "market"
+    },
+    {
+      "id": "ab-testing-marketing",
+      "titel": "A/B Testing Marketing",
+      "bereich": "market"
+    },
+    {
+      "id": "brand-voice-guide",
+      "titel": "Brand Voice Guide",
+      "bereich": "market"
+    },
+    {
+      "id": "crm-funnel-mapping",
+      "titel": "CRM Funnel Mapping",
+      "bereich": "market"
+    },
+    {
+      "id": "co-creation-canvas",
+      "titel": "Co-Creation Canvas",
+      "bereich": "market"
+    },
+    {
+      "id": "communication-plan",
+      "titel": "Communication Plan",
+      "bereich": "market"
+    },
+    {
+      "id": "content-calendar",
+      "titel": "Content Calendar",
+      "bereich": "market"
+    },
+    {
+      "id": "segmentation-matrix",
+      "titel": "Customer Segmentation Matrix",
+      "bereich": "market"
+    },
+    {
+      "id": "flywheel-model",
+      "titel": "Flywheel Model",
+      "bereich": "market"
+    },
+    {
+      "id": "freemium-funnel",
+      "titel": "Freemium Funnel",
+      "bereich": "market"
+    },
+    {
+      "id": "go-to-market-strategy",
+      "titel": "Go To Market Strategy",
+      "bereich": "market"
+    },
+    {
+      "id": "hooked-model",
+      "titel": "Hooked Model",
+      "bereich": "market"
+    },
+    {
+      "id": "influencer-map",
+      "titel": "Influencer Map",
+      "bereich": "market"
+    },
+    {
+      "id": "loyalty-builder",
+      "titel": "Loyalty Builder",
+      "bereich": "market"
+    },
+    {
+      "id": "marketing-attribution-model",
+      "titel": "Marketing Attribution Model",
+      "bereich": "market"
+    },
+    {
+      "id": "marketing-kpi-dashboard",
+      "titel": "Marketing KPI Dashboard",
+      "bereich": "market"
+    },
+    {
+      "id": "marketing-strategy-canvas",
+      "titel": "Marketing Strategy Canvas",
+      "bereich": "market"
+    },
+    {
+      "id": "positioning-template",
+      "titel": "Positioning Template",
+      "bereich": "market"
+    },
+    {
+      "id": "sales-playbook",
+      "titel": "Sales Playbook",
+      "bereich": "market"
+    },
+    {
+      "id": "uac-tracker",
+      "titel": "UAC Tracker",
+      "bereich": "market"
+    },
+    {
+      "id": "ugc-tracker",
+      "titel": "UGC Tracker",
+      "bereich": "market"
+    }
+  ],
+  "agents": [
+    {
+      "id": "space-market",
+      "name": "Market-Space-Agent",
+      "rolle": "bereichs-agent"
+    },
+    {
+      "id": "space-problem",
+      "name": "Problem-Space-Agent",
+      "rolle": "bereichs-agent"
+    },
+    {
+      "id": "space-product",
+      "name": "Product-Space-Agent",
+      "rolle": "bereichs-agent"
+    },
+    {
+      "id": "space-solution",
+      "name": "Solution-Space-Agent",
+      "rolle": "bereichs-agent"
+    },
+    {
+      "id": "space-strategy",
+      "name": "Strategy-Space-Agent",
+      "rolle": "bereichs-agent"
+    },
+    {
+      "id": "specialist-architect",
+      "name": "Architect",
+      "rolle": "spezialist"
+    },
+    {
+      "id": "specialist-branding",
+      "name": "Branding",
+      "rolle": "spezialist"
+    },
+    {
+      "id": "specialist-challenger",
+      "name": "Challenger",
+      "rolle": "spezialist"
+    },
+    {
+      "id": "specialist-legal",
+      "name": "Legal",
+      "rolle": "spezialist"
+    },
+    {
+      "id": "specialist-researcher",
+      "name": "Researcher",
+      "rolle": "spezialist"
+    },
+    {
+      "id": "specialist-security",
+      "name": "Security",
+      "rolle": "spezialist"
+    }
+  ],
+  "playbooks": [
+    {
+      "id": "discovery-sprint-2d",
+      "name": "Discovery Sprint – 2 Tage",
+      "bereiche": [
+        "problem",
+        "solution"
+      ],
+      "dauer_tage": 2
+    },
+    {
+      "id": "discovery-sprint-3d",
+      "name": "Discovery Sprint, 3 Tage",
+      "bereiche": [
+        "problem",
+        "solution"
+      ],
+      "dauer_tage": 3
+    },
+    {
+      "id": "full-journey",
+      "name": "Full Journey",
+      "bereiche": [
+        "strategy",
+        "problem",
+        "solution",
+        "product",
+        "market"
+      ],
+      "dauer_tage": 5
+    },
+    {
+      "id": "strategy-deep-dive",
+      "name": "Strategy Deep Dive",
+      "bereiche": [
+        "strategy"
+      ],
+      "dauer_tage": 2
+    }
+  ],
+  "plugins": [
+    {
+      "id": "pdt",
+      "name": "Product Design Toolkit",
+      "version": "0.1.0",
+      "agents": 11,
+      "skills": 80
+    }
+  ]
+}

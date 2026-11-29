@@ -4,8 +4,8 @@
 data.js keeps the legacy keys `spaces` and `methods` unchanged (index.html,
 sync-counts.py and check-methods.py read them). New keys are only added:
 `bereiche` (the five areas), `skills` (one flat entry per method with
-id, bereich, licence and download rights), `agents` and `plugins` (read from
-the mirror _sources/plugin/, see sync-sources.py).
+id, bereich, licence and download rights), `agents`, `plugins` and `playbooks`
+(read from the mirrors in _sources/, see sync-sources.py).
 
 Rights come only from gitbook-methods/rights-exceptions.json, never from the
 presence of a file. Validation errors end the build with exit code 1.
@@ -246,14 +246,15 @@ def collect(rights_path):
     extra = pdtsources.extra_commands(sources, skill_ids, bereich_ids_)
     agents, e1, w1 = pdtsources.read_agents(sources, bereich_ids_, skill_ids, extra, "pdt", pdtsources.DEFAULT_LICENSE)
     plugin, e2, w2 = pdtsources.read_plugin(sources, bereich_ids_, skills, [a["id"] for a in agents])
-    errors += e1 + e2
-    for w in w1 + w2:
-        print(f"warning: {w}")
     plugins = [plugin] if plugin else []
-    print(f"Agents: {len(agents)}, plugins: {len(plugins)}")
+    playbooks, e3, w3 = pdtsources.read_playbooks(sources, bereich_ids_, skills, [p["id"] for p in plugins])
+    errors += e1 + e2 + e3
+    for w in w1 + w2 + w3:
+        print(f"warning: {w}")
+    print(f"Agents: {len(agents)}, plugins: {len(plugins)}, playbooks: {len(playbooks)}")
 
     data = {"spaces": SPACES, "methods": methods, "bereiche": bereiche, "skills": skills,
-            "agents": agents, "plugins": plugins}
+            "agents": agents, "plugins": plugins, "playbooks": playbooks}
     return data, errors
 
 

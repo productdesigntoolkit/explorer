@@ -7,6 +7,7 @@ on:
       - '*/**.md'
       - 'build.py'
       - 'pdtlib.py'
+      - 'pdtsources.py'
       - '_sources/**'
       - 'build-brands.py'
       - 'src/**'

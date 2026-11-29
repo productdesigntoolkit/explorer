@@ -165,3 +165,180 @@ def read_plugin(sources, bereich_ids, skills, agent_ids):
         "quelle_stand": {"repo": man.get("repo"), "ref": man.get("ref"), "commit": man.get("commit")},
     }
     return plugin, errors, warnings
+
+
+# ---------------------------------------------------------------- playbooks
+
+# Ids that appear in playbooks but are no directory skill: the Strategyzer Value Proposition
+# Canvas as a whole (the library holds its parts, customer profile and value map, as separate
+# methods). Decision B0 2026-11-29: this stays a warning, shown as description only.
+COMPOSITE_ALIASES = {"value-proposition-canvas"}
+
+
+def _readme_description(path):
+    """First paragraph under '## Beschreibung' of a playbook README."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        return ""
+    m = re.search(r"(?ms)^## Beschreibung\s*\n+(.+?)(?=\n\s*\n|\Z)", text)
+    return " ".join(m.group(1).split()) if m else ""
+
+
+def _skill_ref(sid, minuten, by_id, where, errors, warnings, tag=None, notiz=None):
+    ref = {"id": sid, "minuten": minuten}
+    if tag is not None:
+        ref["tag"] = tag
+    if notiz:
+        ref["notiz"] = notiz
+    if sid in by_id:
+        ref["nur_beschreibung"] = by_id[sid]["download"] == "nein"
+    elif sid in COMPOSITE_ALIASES:
+        ref["nur_beschreibung"] = True
+        ref["skill_bekannt"] = False
+        warnings.append(f"{where}: {sid!r} is no directory skill (Strategyzer composite), shown as description only")
+    else:
+        errors.append(f"{where}: unknown skill id {sid!r}")
+        ref["nur_beschreibung"] = False
+    return ref
+
+
+def _finish(pb, where, bereich_ids, errors):
+    for field in ("id", "name", "description", "sprache"):
+        if not str(pb.get(field) or "").strip():
+            errors.append(f"{where}: empty field {field}")
+    if not ID_RE.match(pb.get("id") or ""):
+        errors.append(f"{where}: id {pb.get('id')!r} is not kebab-case")
+    for b in pb["bereiche"]:
+        if b not in bereich_ids:
+            errors.append(f"{where}: bereich {b!r} is not one of the five areas")
+    if not pb["skills"] or pb["dauer"]["tage"] < 1:
+        errors.append(f"{where}: no skills or no days")
+    # unique skills with summed minutes, in order of first appearance
+    agg = {}
+    for day in pb["ablauf"]:
+        for r in day["skills"]:
+            a = agg.setdefault(r["id"], {k: v for k, v in r.items() if k not in ("tag", "notiz", "minuten")})
+            a["minuten"] = a.get("minuten", 0) + (r["minuten"] or 0)
+    pb["skills"] = list(agg.values())
+
+
+def read_playbooks(sources, bereich_ids, skills, plugin_ids):
+    """Playbooks: the generated playbook(s) under playbooks/<id>/_meta.yaml and the presets.
+
+    All of them are playbooks in the directory (decision 2026-11-29). Duration is derived
+    from the data (days of the schedule, sum of minutes) and compared with the stated value;
+    a deviation is an error. Skills that are Strategyzer methods (download nein) or the
+    composite Value Proposition Canvas are flagged nur_beschreibung.
+    """
+    errors, warnings = [], []
+    base = os.path.join(sources, "playbooks")
+    if not os.path.isdir(base):
+        return [], [f"{base}: missing, run sync-sources.py"], []
+    by_id = {s["id"]: s for s in skills}
+    try:
+        index = {e["id"]: e for e in pdtlib.load_yaml(os.path.join(base, "playbooks.yaml")).get("playbooks", [])}
+    except Exception as e:
+        return [], [f"playbooks.yaml: not readable: {e}"], []
+    plugins = list(plugin_ids)
+    out = []
+
+    for d in sorted(os.listdir(base)):
+        meta_path = os.path.join(base, d, "_meta.yaml")
+        if d == "presets" or not os.path.isfile(meta_path):
+            continue
+        where = f"playbook {d}"
+        try:
+            meta = pdtlib.load_yaml(meta_path)
+        except Exception as e:
+            errors.append(f"{where}: _meta.yaml not readable: {e}")
+            continue
+        if meta.get("id") != d:
+            errors.append(f"{where}: id {meta.get('id')!r} does not match the folder")
+        idx = index.get(d)
+        if idx is None:
+            warnings.append(f"{where}: not listed in playbooks.yaml")
+            idx = {}
+        tpl = sorted(meta.get("templates", []), key=lambda t: (t.get("day", 0), t.get("sequence", 0)))
+        days = {}
+        for t in tpl:
+            days.setdefault(int(t["day"]), []).append(
+                _skill_ref(t["id"], t.get("duration_minutes"), by_id, f"{where}, template", errors, warnings, tag=int(t["day"])))
+        ablauf = [{"tag": n, "titel": None, "fokus": None,
+                   "minuten": sum(r["minuten"] or 0 for r in refs), "skills": refs} for n, refs in sorted(days.items())]
+        tage = max(days) if days else 0
+        minuten = sum(day["minuten"] for day in ablauf)
+        dur = meta.get("duration", {})
+        for label, stated, derived in (("duration.days", dur.get("days"), tage),
+                                       ("duration.minutes_total", dur.get("minutes_total"), minuten),
+                                       ("playbooks.yaml days", idx.get("days", tage), tage),
+                                       ("playbooks.yaml templates_count", idx.get("templates_count", len(tpl)), len(tpl))):
+            if stated != derived:
+                errors.append(f"{where}: {label} says {stated}, the data gives {derived}")
+        audience = idx.get("audience") or ([meta["audience"]] if meta.get("audience") else [])
+        pb = {
+            "id": meta.get("id"), "name": meta.get("name"),
+            "description": _readme_description(os.path.join(base, d, "README.md")),
+            "herkunft": "generiert",
+            "dauer": {"tage": tage, "minuten": minuten, "stunden": round(minuten / 60, 2)},
+            "zielgruppe": audience, "sprache": meta.get("language"),
+            "bereiche": (meta.get("scope") or {}).get("spaces", []),
+            "plugins": plugins, "skills": [], "ablauf": ablauf, "kontext": None,
+            "tags": idx.get("tags") or meta.get("tags", []),
+            "lizenz": dict(DEFAULT_LICENSE), "download": "ja", "zugang": "explorer",
+        }
+        pb["skills"] = [r for day in ablauf for r in day["skills"]]
+        _finish(pb, where, bereich_ids, errors)
+        out.append(pb)
+
+    pdir = os.path.join(base, "presets")
+    for fn in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
+        if not fn.endswith(".yaml"):
+            continue
+        where = f"preset {fn[:-5]}"
+        try:
+            pre = pdtlib.load_yaml(os.path.join(pdir, fn))
+        except Exception as e:
+            errors.append(f"{where}: not readable: {e}")
+            continue
+        if pre.get("id") != fn[:-5]:
+            errors.append(f"{where}: id {pre.get('id')!r} does not match the file name")
+        structure = pre.get("structure", {})
+        ablauf = []
+        for key in sorted(structure, key=lambda k: int(re.sub(r"\D", "", k) or 0)):
+            if not re.fullmatch(r"day_\d+", key):
+                continue
+            n = int(key.split("_")[1])
+            day = structure[key]
+            refs = [_skill_ref(t["id"], t.get("duration"), by_id, f"{where}, {key}", errors, warnings,
+                               tag=n, notiz=t.get("note")) for t in day.get("templates", [])]
+            total = sum(r["minuten"] or 0 for r in refs)
+            if day.get("total_minutes") not in (None, total):
+                errors.append(f"{where}, {key}: total_minutes says {day.get('total_minutes')}, the data gives {total}")
+            ablauf.append({"tag": n, "titel": day.get("title"), "fokus": day.get("focus"), "minuten": total, "skills": refs})
+        tage = len(ablauf)
+        minuten = sum(d_["minuten"] for d_ in ablauf)
+        stated = (pre.get("defaults") or {}).get("days")
+        if stated != tage:
+            errors.append(f"{where}: defaults.days says {stated}, the schedule has {tage} days")
+        pb = {
+            "id": pre.get("id"), "name": pre.get("name"), "description": pre.get("description"),
+            "herkunft": "preset",
+            "dauer": {"tage": tage, "minuten": minuten, "stunden": round(minuten / 60, 2)},
+            "zielgruppe": (pre.get("defaults") or {}).get("audience", []),
+            "sprache": (pre.get("defaults") or {}).get("language"),
+            "bereiche": (pre.get("scope") or {}).get("spaces", []),
+            "plugins": plugins, "skills": [r for d_ in ablauf for r in d_["skills"]], "ablauf": ablauf,
+            "kontext": None, "tags": pre.get("tags", []),
+            "lizenz": dict(DEFAULT_LICENSE), "download": "ja", "zugang": "explorer",
+        }
+        _finish(pb, where, bereich_ids, errors)
+        out.append(pb)
+
+    ids = [p["id"] for p in out]
+    for dup in sorted({i for i in ids if ids.count(i) > 1}):
+        errors.append(f"duplicate playbook id {dup!r}")
+    for gone in sorted(set(index) - {p["id"] for p in out if p["herkunft"] == "generiert"}):
+        errors.append(f"playbooks.yaml lists {gone!r} but there is no playbook folder")
+    return out, errors, warnings

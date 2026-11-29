@@ -3106,5 +3106,856 @@ const PDT_DATA = {
         "commit": "b69e4616c4b1d961a3b6cd52410dccce8c3afa25"
       }
     }
+  ],
+  "playbooks": [
+    {
+      "id": "discovery-sprint-2d",
+      "name": "Discovery Sprint – 2 Tage",
+      "description": "Dieses intensive 2-Tages Playbook führt durch den kompletten Discovery Sprint – von der Problem-Definition über User Research bis zur Lösung mit Prototyp und MVP-Definition. Ideal für Teams, die schnell validieren möchten, ob sie das richtige Problem lösen und die richtige Lösung bauen.",
+      "herkunft": "generiert",
+      "dauer": {
+        "tage": 2,
+        "minuten": 1035,
+        "stunden": 17.25
+      },
+      "zielgruppe": [
+        "students",
+        "practitioners"
+      ],
+      "sprache": "de",
+      "bereiche": [
+        "problem",
+        "solution"
+      ],
+      "plugins": [
+        "pdt"
+      ],
+      "skills": [
+        {
+          "id": "problem-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "user-interviews",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "personas",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "empathy-map",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "jobs-to-be-done-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "value-proposition-jobs-to-be-done",
+          "nur_beschreibung": true,
+          "minuten": 60
+        },
+        {
+          "id": "value-proposition-pains-and-gains",
+          "nur_beschreibung": true,
+          "minuten": 60
+        },
+        {
+          "id": "how-might-we",
+          "nur_beschreibung": false,
+          "minuten": 45
+        },
+        {
+          "id": "crazy-8s",
+          "nur_beschreibung": false,
+          "minuten": 30
+        },
+        {
+          "id": "product-vision-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "prototyp",
+          "nur_beschreibung": false,
+          "minuten": 180
+        },
+        {
+          "id": "mvp-minimal-viable-product",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "value-proposition-canvas",
+          "nur_beschreibung": true,
+          "skill_bekannt": false,
+          "minuten": 90
+        }
+      ],
+      "ablauf": [
+        {
+          "tag": 1,
+          "titel": null,
+          "fokus": null,
+          "minuten": 540,
+          "skills": [
+            {
+              "id": "problem-statement",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "user-interviews",
+              "minuten": 120,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "personas",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "empathy-map",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "jobs-to-be-done-framework",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "value-proposition-jobs-to-be-done",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": true
+            },
+            {
+              "id": "value-proposition-pains-and-gains",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": true
+            }
+          ]
+        },
+        {
+          "tag": 2,
+          "titel": null,
+          "fokus": null,
+          "minuten": 495,
+          "skills": [
+            {
+              "id": "how-might-we",
+              "minuten": 45,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "crazy-8s",
+              "minuten": 30,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "product-vision-statement",
+              "minuten": 60,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "prototyp",
+              "minuten": 180,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "mvp-minimal-viable-product",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "value-proposition-canvas",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": true,
+              "skill_bekannt": false
+            }
+          ]
+        }
+      ],
+      "kontext": null,
+      "tags": [
+        "discovery",
+        "problem-space",
+        "solution-space",
+        "user-research",
+        "prototyping",
+        "intensive"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "discovery-sprint-3d",
+      "name": "Discovery Sprint, 3 Tage",
+      "description": "Schnelle Validierung von Problem und Lösungsansatz",
+      "herkunft": "preset",
+      "dauer": {
+        "tage": 3,
+        "minuten": 900,
+        "stunden": 15.0
+      },
+      "zielgruppe": [
+        "students",
+        "practitioners"
+      ],
+      "sprache": "de",
+      "bereiche": [
+        "problem",
+        "solution"
+      ],
+      "plugins": [
+        "pdt"
+      ],
+      "skills": [
+        {
+          "id": "problem-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "jobs-to-be-done-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "personas",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "empathy-map",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "value-proposition-canvas",
+          "nur_beschreibung": true,
+          "skill_bekannt": false,
+          "minuten": 90
+        },
+        {
+          "id": "how-might-we",
+          "nur_beschreibung": false,
+          "minuten": 45
+        },
+        {
+          "id": "crazy-8s",
+          "nur_beschreibung": false,
+          "minuten": 30
+        },
+        {
+          "id": "storyboards",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "prototyp",
+          "nur_beschreibung": false,
+          "minuten": 180
+        },
+        {
+          "id": "usability-testing",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "mvp-minimal-viable-product",
+          "nur_beschreibung": false,
+          "minuten": 75
+        }
+      ],
+      "ablauf": [
+        {
+          "tag": 1,
+          "titel": "Problem Discovery",
+          "fokus": "Problemverständnis und Nutzerforschung",
+          "minuten": 300,
+          "skills": [
+            {
+              "id": "problem-statement",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "jobs-to-be-done-framework",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "personas",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "empathy-map",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 2,
+          "titel": "Solution Ideation",
+          "fokus": "Lösungsideen entwickeln und visualisieren",
+          "minuten": 300,
+          "skills": [
+            {
+              "id": "value-proposition-canvas",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": true,
+              "skill_bekannt": false
+            },
+            {
+              "id": "how-might-we",
+              "minuten": 45,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "crazy-8s",
+              "minuten": 30,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "storyboards",
+              "minuten": 60,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "prototyp",
+              "minuten": 75,
+              "tag": 2,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 3,
+          "titel": "Solution Validation",
+          "fokus": "Prototyp testen und MVP definieren",
+          "minuten": 300,
+          "skills": [
+            {
+              "id": "prototyp",
+              "minuten": 105,
+              "tag": 3,
+              "notiz": "Fortsetzung von Tag 2",
+              "nur_beschreibung": false
+            },
+            {
+              "id": "usability-testing",
+              "minuten": 120,
+              "tag": 3,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "mvp-minimal-viable-product",
+              "minuten": 75,
+              "tag": 3,
+              "nur_beschreibung": false
+            }
+          ]
+        }
+      ],
+      "kontext": null,
+      "tags": [
+        "discovery",
+        "validation",
+        "beginner-friendly",
+        "hands-on"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "full-journey",
+      "name": "Full Journey",
+      "description": "Komplette Produktentwicklung von Strategy bis Market",
+      "herkunft": "preset",
+      "dauer": {
+        "tage": 5,
+        "minuten": 1800,
+        "stunden": 30.0
+      },
+      "zielgruppe": [
+        "practitioners",
+        "advanced"
+      ],
+      "sprache": "de",
+      "bereiche": [
+        "strategy",
+        "problem",
+        "solution",
+        "product",
+        "market"
+      ],
+      "plugins": [
+        "pdt"
+      ],
+      "skills": [
+        {
+          "id": "business-model-canvas",
+          "nur_beschreibung": true,
+          "minuten": 120
+        },
+        {
+          "id": "okr-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "swot-analyse",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "market-strategy",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "problem-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "jobs-to-be-done-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "personas",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "user-journey-mapping",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "value-proposition-canvas",
+          "nur_beschreibung": true,
+          "skill_bekannt": false,
+          "minuten": 90
+        },
+        {
+          "id": "how-might-we",
+          "nur_beschreibung": false,
+          "minuten": 45
+        },
+        {
+          "id": "product-vision-statement",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "prototyp",
+          "nur_beschreibung": false,
+          "minuten": 165
+        },
+        {
+          "id": "product-vision-board",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "user-story-mapping",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "roadmap",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "rice-scoring",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "positioning-template",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "go-to-market-strategy",
+          "nur_beschreibung": false,
+          "minuten": 120
+        },
+        {
+          "id": "marketing-kpi-dashboard",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "aarrr-framework",
+          "nur_beschreibung": false,
+          "minuten": 60
+        }
+      ],
+      "ablauf": [
+        {
+          "tag": 1,
+          "titel": "Strategy & Vision",
+          "fokus": "Strategische Grundlagen und Geschäftsmodell",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "business-model-canvas",
+              "minuten": 120,
+              "tag": 1,
+              "nur_beschreibung": true
+            },
+            {
+              "id": "okr-framework",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "swot-analyse",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "market-strategy",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 2,
+          "titel": "Problem Discovery",
+          "fokus": "Nutzerforschung und Problemverständnis",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "problem-statement",
+              "minuten": 60,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "jobs-to-be-done-framework",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "personas",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "user-journey-mapping",
+              "minuten": 120,
+              "tag": 2,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 3,
+          "titel": "Solution Design",
+          "fokus": "Lösungsentwicklung und Prototyping",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "value-proposition-canvas",
+              "minuten": 90,
+              "tag": 3,
+              "nur_beschreibung": true,
+              "skill_bekannt": false
+            },
+            {
+              "id": "how-might-we",
+              "minuten": 45,
+              "tag": 3,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "product-vision-statement",
+              "minuten": 60,
+              "tag": 3,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "prototyp",
+              "minuten": 165,
+              "tag": 3,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 4,
+          "titel": "Product Definition",
+          "fokus": "Produktplanung und Priorisierung",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "product-vision-board",
+              "minuten": 90,
+              "tag": 4,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "user-story-mapping",
+              "minuten": 120,
+              "tag": 4,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "roadmap",
+              "minuten": 90,
+              "tag": 4,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "rice-scoring",
+              "minuten": 60,
+              "tag": 4,
+              "nur_beschreibung": false
+            }
+          ]
+        },
+        {
+          "tag": 5,
+          "titel": "Go-to-Market",
+          "fokus": "Markteinführung und Marketing",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "positioning-template",
+              "minuten": 90,
+              "tag": 5,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "go-to-market-strategy",
+              "minuten": 120,
+              "tag": 5,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "marketing-kpi-dashboard",
+              "minuten": 90,
+              "tag": 5,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "aarrr-framework",
+              "minuten": 60,
+              "tag": 5,
+              "nur_beschreibung": false
+            }
+          ]
+        }
+      ],
+      "kontext": null,
+      "tags": [
+        "comprehensive",
+        "bootcamp",
+        "advanced",
+        "end-to-end"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    },
+    {
+      "id": "strategy-deep-dive",
+      "name": "Strategy Deep Dive",
+      "description": "Strategische Analyse und Ausrichtung für Führungskräfte",
+      "herkunft": "preset",
+      "dauer": {
+        "tage": 2,
+        "minuten": 720,
+        "stunden": 12.0
+      },
+      "zielgruppe": [
+        "executives",
+        "leadership"
+      ],
+      "sprache": "de",
+      "bereiche": [
+        "strategy"
+      ],
+      "plugins": [
+        "pdt"
+      ],
+      "skills": [
+        {
+          "id": "swot-analyse",
+          "nur_beschreibung": false,
+          "minuten": 60
+        },
+        {
+          "id": "pestel-analyse",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "porters-five-forces",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "business-model-canvas",
+          "nur_beschreibung": true,
+          "minuten": 120
+        },
+        {
+          "id": "okr-framework",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "market-sizing-tam-sam-som",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "market-strategy",
+          "nur_beschreibung": false,
+          "minuten": 90
+        },
+        {
+          "id": "product-strategy",
+          "nur_beschreibung": false,
+          "minuten": 90
+        }
+      ],
+      "ablauf": [
+        {
+          "tag": 1,
+          "titel": "Analysis & Assessment",
+          "fokus": "Ist-Analyse und Umfeldbetrachtung",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "swot-analyse",
+              "minuten": 60,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "pestel-analyse",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "porters-five-forces",
+              "minuten": 90,
+              "tag": 1,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "business-model-canvas",
+              "minuten": 120,
+              "tag": 1,
+              "nur_beschreibung": true
+            }
+          ]
+        },
+        {
+          "tag": 2,
+          "titel": "Strategy & Direction",
+          "fokus": "Strategieentwicklung und Zielsetzung",
+          "minuten": 360,
+          "skills": [
+            {
+              "id": "okr-framework",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "market-sizing-tam-sam-som",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "market-strategy",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            },
+            {
+              "id": "product-strategy",
+              "minuten": 90,
+              "tag": 2,
+              "nur_beschreibung": false
+            }
+          ]
+        }
+      ],
+      "kontext": null,
+      "tags": [
+        "strategy",
+        "executive",
+        "leadership",
+        "analysis"
+      ],
+      "lizenz": {
+        "spdx": "CC-BY-NC-SA-4.0",
+        "rechteinhaber": "Ralph Hutter",
+        "quelle": null
+      },
+      "download": "ja",
+      "zugang": "explorer"
+    }
   ]
 };

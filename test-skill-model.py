@@ -24,6 +24,9 @@ EXPECTED_METHODS = 85
 EXPECTED_NO_DOWNLOAD = 5
 SPACE_DIRS = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 
+sys.path.insert(0, HERE)
+import pdtsources  # noqa: E402
+
 spec = importlib.util.spec_from_file_location("build", os.path.join(HERE, "build.py"))
 build = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(build)
@@ -113,6 +116,27 @@ def main():
           plugins[0]["version"] and plugins[0]["installation"]["installieren"] and
           plugins[0]["hilfs_skills"] == ["method-finder", "pdt-memory"])
 
+    # ---- playbooks (B1.4) ----
+    pbs = data["playbooks"]
+    check("4 playbooks: discovery-sprint-2d, discovery-sprint-3d, full-journey, strategy-deep-dive",
+          sorted(p["id"] for p in pbs) == ["discovery-sprint-2d", "discovery-sprint-3d", "full-journey",
+                                           "strategy-deep-dive"])
+    check("playbook fields complete (dauer, zielgruppe, bereiche, skills, tags)",
+          all(p["name"] and p["description"] and p["dauer"]["tage"] >= 1 and p["dauer"]["minuten"] > 0 and
+              p["zielgruppe"] and p["bereiche"] and p["skills"] and p["tags"] and p["plugins"] == ["pdt"]
+              for p in pbs))
+    check("durations derived: 2d = 2 days / 1035 min, 3d = 3 days, full-journey = 5, deep-dive = 2",
+          {p["id"]: (p["dauer"]["tage"]) for p in pbs} ==
+          {"discovery-sprint-2d": 2, "discovery-sprint-3d": 3, "full-journey": 5, "strategy-deep-dive": 2}
+          and next(p for p in pbs if p["id"] == "discovery-sprint-2d")["dauer"]["minuten"] == 1035)
+    composite = pdtsources.COMPOSITE_ALIASES
+    unresolved = {r["id"] for p in pbs for r in p["skills"] if r["id"] not in set(ids)}
+    check("every playbook skill id is a known skill (only the Strategyzer composite is an allowed alias)",
+          unresolved <= composite, str(unresolved))
+    check("Strategyzer skills in playbooks are nur_beschreibung, all others are not",
+          all(r["nur_beschreibung"] == (r["id"] in set(nein) or r["id"] in composite)
+              for p in pbs for r in p["skills"]))
+
     # ---- negative, on a temporary copy ----
     tmp = tempfile.mkdtemp(prefix="pdt-skill-model-")
     real_root = build.ROOT
@@ -164,6 +188,30 @@ def main():
         p, o = mutate(a, lambda s: s.replace("skill: affinity-mapping", ""))
         check("method without skill field and without rights entry is an error",
               any("no skill field" in e for e in errs()))
+        restore(p, o)
+
+        p, o = mutate("_sources/playbooks/presets/full-journey.yaml",
+                      lambda s: s.replace("id: okr-framework", "id: okr-frameworkk"))
+        check("unknown skill id in a playbook is an error", any("unknown skill id" in e for e in errs()))
+        restore(p, o)
+
+        p, o = mutate("_sources/playbooks/discovery-sprint-2d/_meta.yaml",
+                      lambda s: s.replace("  days: 2", "  days: 3", 1))
+        check("stated duration that differs from the schedule is an error",
+              any("duration.days" in e for e in errs()))
+        restore(p, o)
+
+        p, o = mutate("_sources/plugin/agents/space-problem.md", lambda s: s.replace("/pdt:personas", "/pdt:personaz"))
+        check("unknown skill id in an agent is an error", any("skill 'personaz' is unknown" in e for e in errs()))
+        restore(p, o)
+
+        p, o = mutate("_sources/plugin/manifest.json",
+                      lambda s: s.replace('"commands": [', '"commands": [\n    "business-model-canvas",', 1))
+        check("plugin that ships a method with download nein is an error", any("forbids it" in e for e in errs()))
+        restore(p, o)
+
+        p, o = mutate("_sources/plugin/agents/specialist-legal.md", lambda s: s.replace("name: specialist-legal", "name: specialist-law", 1))
+        check("agent name that differs from the file name is an error", any("does not match the file name" in e for e in errs()))
         restore(p, o)
 
         bad = os.path.join(tmp, "rights.json")

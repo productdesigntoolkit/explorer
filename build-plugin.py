@@ -16,21 +16,10 @@ Nur Standardbibliothek.
 
 import os, re, sys, argparse
 
+import pdtlib
+
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 PLUGIN = "pdt-claude-plugin"
-
-
-def frontmatter(path):
-    s = open(path, encoding="utf-8").read()
-    if not s.startswith("---"):
-        return {}, s
-    end = s.find("\n---", 3)
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm, s[end + 4:].lstrip("\n")
 
 
 def method_index(gitbook):
@@ -43,7 +32,7 @@ def method_index(gitbook):
         for fn in sorted(os.listdir(d)):
             if not fn.endswith(".md") or fn == "README.md":
                 continue
-            fm, _ = frontmatter(os.path.join(d, fn))
+            fm, _ = pdtlib.read_frontmatter(os.path.join(d, fn))
             if fm.get("skill"):
                 out[fm["skill"]] = (space, fm.get("title", fn[:-3]), fm.get("description", ""))
     return out
@@ -51,7 +40,8 @@ def method_index(gitbook):
 
 def to_command(skill_src, mid, space, title, description):
     """Skill-Datei in eine Command-Datei umbauen."""
-    fm, body = frontmatter_from_text(skill_src)
+    fm, body = pdtlib.parse_frontmatter(skill_src, strip_quotes=False)
+    body = body.lstrip("\n")
     desc = description or fm.get("description", "")
     hint = fm.get("argument-hint", '"[optional: Produkt, Unternehmen oder Kontext]"')
     head = (f"---\n"
@@ -62,18 +52,6 @@ def to_command(skill_src, mid, space, title, description):
     body = body.replace("`workspace/", "`pdt-workspace/")
     # Der Namensraum kommt vom Plugin, Verweise auf pdt: bleiben als Aufruf gueltig
     return head + body
-
-
-def frontmatter_from_text(s):
-    if not s.startswith("---"):
-        return {}, s
-    end = s.find("\n---", 3)
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip()
-    return fm, s[end + 4:].lstrip("\n")
 
 
 def main():

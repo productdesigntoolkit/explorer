@@ -3,6 +3,8 @@
 
 import os, re, json
 
+import pdtlib
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 GITBOOK_BASE = "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs"
 
@@ -16,19 +18,8 @@ SPACES = {
 
 
 def get_frontmatter(content):
-    if not content.startswith("---"):
-        return {}, content
-    end = content.find("\n---", 3)
-    if end == -1:
-        return {}, content
-    fm_raw = content[4:end]
-    rest = content[end + 4:].lstrip("\n")
-    fm = {}
-    for line in fm_raw.splitlines():
-        if ":" in line:
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm, rest
+    fm, rest = pdtlib.parse_frontmatter(content)
+    return fm, rest.lstrip("\n")
 
 
 def get_section(content, heading):

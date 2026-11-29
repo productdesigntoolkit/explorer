@@ -11,6 +11,8 @@ Nur Standardbibliothek, kein pyyaml.
 
 import os, re, sys, json, argparse, subprocess
 
+import pdtlib
+
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 CMD_FOR_SPACE = {s: s.replace("-space", "") for s in SPACES}
 
@@ -23,23 +25,6 @@ def add(level, check, msg):
 
 
 # ---------- Einlesen ----------
-
-def frontmatter(path):
-    """Minimaler Frontmatter-Parser, gleiche Logik wie build.py."""
-    with open(path, encoding="utf-8") as f:
-        content = f.read()
-    if not content.startswith("---"):
-        return {}, content
-    end = content.find("\n---", 3)
-    if end == -1:
-        return {}, content
-    fm = {}
-    for line in content[4:end].splitlines():
-        if ":" in line:
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm, content[end + 4:].lstrip("\n")
-
 
 def method_files(base):
     """{space: {dateiname_ohne_endung: pfad}}"""
@@ -60,9 +45,8 @@ def load_data_js(explorer):
     if not os.path.isfile(p):
         add(ERROR, "data.js", "data.js nicht gefunden")
         return None
-    src = open(p, encoding="utf-8").read()
     try:
-        return json.loads(src.split("const PDT_DATA = ", 1)[1].rstrip().rstrip(";\n").rstrip(";"))
+        return pdtlib.load_data_js(p)
     except Exception as e:
         add(ERROR, "data.js", f"data.js nicht parsebar: {e}")
         return None
@@ -103,7 +87,7 @@ def skill_ids(g):
     out = {}
     for space in SPACES:
         for name, path in g[space].items():
-            fm, _ = frontmatter(path)
+            fm, _ = pdtlib.read_frontmatter(path)
             out[(space, name)] = fm.get("skill")
     return out
 

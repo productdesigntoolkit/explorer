@@ -15,6 +15,8 @@ Nur Standardbibliothek.
 
 import os, re, sys, json, argparse, datetime
 
+import pdtlib
+
 PLUGIN = "pdt-claude-plugin"
 SPACES = [
     ("strategy-space", "Strategy Space", "Warum und für wen?"),
@@ -23,17 +25,6 @@ SPACES = [
     ("product-space", "Product Space", "Was wird gebaut und wie?"),
     ("market-space", "Market Space", "Wie kommt es an den Markt?"),
 ]
-
-
-def frontmatter(path):
-    s = open(path, encoding="utf-8").read()
-    end = s.find("\n---", 3)
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm
 
 
 def first_sentence(text, limit=150):
@@ -52,7 +43,7 @@ def build(root):
         for fn in sorted(os.listdir(d)):
             if not fn.endswith(".md") or fn == "README.md":
                 continue
-            fm = frontmatter(os.path.join(d, fn))
+            fm = pdtlib.read_frontmatter(os.path.join(d, fn))[0]
             if not fm.get("skill"):
                 continue
             items.append((fm.get("title", fn[:-3]), fm["skill"],

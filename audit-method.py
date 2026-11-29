@@ -14,6 +14,8 @@ Exit 1, wenn ein Schritt offen ist. Nur Standardbibliothek.
 
 import os, re, sys, json, argparse, subprocess, datetime
 
+import pdtlib
+
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 CMD_FOR_SPACE = {s: s.replace("-space", "") for s in SPACES}
 YAML_KEYS = ["id", "name", "space", "phase", "activity", "priority", "aliases",
@@ -41,19 +43,6 @@ class Report:
         return [s for s in self.steps if s[2] == FAIL] + [a for a in self.audit if a[1] == FAIL]
 
 
-def frontmatter(path):
-    s = open(path, encoding="utf-8").read()
-    if not s.startswith("---"):
-        return {}, s
-    end = s.find("\n---", 3)
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm, s[end + 4:]
-
-
 def sections(text):
     return re.findall(r"^##\s+(.+?)\s*$", text, re.M)
 
@@ -69,7 +58,7 @@ def find_method(gitbook, needle):
             if not fn.endswith(".md") or fn == "README.md":
                 continue
             p = os.path.join(d, fn)
-            fm, _ = frontmatter(p)
+            fm, _ = pdtlib.read_frontmatter(p)
             cands = [fn[:-3], fm.get("skill", ""), fm.get("title", "")]
             for c in cands:
                 if c and c.lower().replace(" ", "").replace("-", "").replace("_", "").replace("/", "") == needle_l:
@@ -176,7 +165,7 @@ def main():
 
     # ---- Schritt 2, Methodentext
     body = open(mpath, encoding="utf-8").read()
-    _, text = frontmatter(mpath)
+    _, text = pdtlib.read_frontmatter(mpath)
     problems = []
     for k in ["title", "space", "description"]:
         if not fm.get(k):
@@ -213,7 +202,7 @@ def main():
     elif not os.path.isfile(spath):
         r.step(4, "Skill", FAIL, f"{sid}.md fehlt in pdt-skills")
     else:
-        sfm, stext = frontmatter(spath)
+        sfm, stext = pdtlib.read_frontmatter(spath)
         problems = []
         if sfm.get("name") != f"pdt:{sid}":
             problems.append(f"name ist '{sfm.get('name')}', erwartet 'pdt:{sid}'")
@@ -246,7 +235,7 @@ def main():
             problems.append("Skill weicht von der Quelle ab")
     djs = os.path.join(explorer, "data.js")
     if os.path.isfile(djs):
-        d = json.loads(open(djs, encoding="utf-8").read().split("const PDT_DATA = ", 1)[1].rstrip().rstrip(";\n").rstrip(";"))
+        d = pdtlib.load_data_js(djs)
         entry = [x for x in d["methods"].get(space, []) if x["file"] == f"{stem}.md"]
         if not entry:
             problems.append("fehlt in data.js, build.py laufen lassen")

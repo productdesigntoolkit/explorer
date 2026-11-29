@@ -10,6 +10,8 @@ Nur Standardbibliothek.
 
 import os, re, sys, json, argparse
 
+import pdtlib
+
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 CMD_FOR_SPACE = {s: s.replace("-space", "") for s in SPACES}
 LABEL_FOR_SPACE = {
@@ -40,8 +42,7 @@ def shipped_counts(root):
 
 def load_counts(explorer):
     p = os.path.join(explorer, "data.js")
-    src = open(p, encoding="utf-8").read()
-    data = json.loads(src.split("const PDT_DATA = ", 1)[1].rstrip().rstrip(";\n").rstrip(";"))
+    data = pdtlib.load_data_js(p)
     per = {s: len(data["methods"].get(s, [])) for s in SPACES}
     return per, sum(per.values())
 

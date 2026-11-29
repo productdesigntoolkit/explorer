@@ -27,6 +27,8 @@ Nur Standardbibliothek.
 
 import os, re, sys, argparse
 
+import pdtlib
+
 SPACES = ["strategy-space", "problem-space", "solution-space", "product-space", "market-space"]
 
 LIST_HEADING = "## Alle Methoden in diesem Space"
@@ -36,19 +38,6 @@ USE_HEADING = "## Wann diese Methoden nutzen?"
 def label(space):
     """strategy-space -> Strategy Space"""
     return space.replace("-space", "").capitalize() + " Space"
-
-
-def frontmatter(path):
-    s = open(path, encoding="utf-8").read()
-    if not s.startswith("---"):
-        return {}
-    end = s.find("\n---", 3)
-    fm = {}
-    for line in s[4:end].splitlines():
-        if ":" in line and not line.startswith(" "):
-            k, v = line.split(":", 1)
-            fm[k.strip()] = v.strip().strip('"')
-    return fm
 
 
 def sortkey(title):
@@ -64,7 +53,7 @@ def method_lines(gitbook, space):
     for fn in sorted(os.listdir(d)):
         if not fn.endswith(".md") or fn == "README.md":
             continue
-        fm = frontmatter(os.path.join(d, fn))
+        fm = pdtlib.read_frontmatter(os.path.join(d, fn))[0]
         title = fm.get("title") or fn[:-3].replace("_", " ")
         out.append((sortkey(title), f"* [{title}]({fn})"))
     return [line for _, line in sorted(out)]

@@ -6,6 +6,8 @@ on:
     paths:
       - '*/**.md'
       - 'build.py'
+      - 'pdtlib.py'
+      - '_sources/**'
       - 'build-brands.py'
       - 'src/**'
       - 'brands/**'

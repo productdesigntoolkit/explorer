@@ -50,8 +50,7 @@ def quiet_collect(rights):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--rights", default=os.environ.get(
-        "PDT_RIGHTS_FILE", os.path.join(os.path.dirname(HERE), "gitbook-methods", "rights-exceptions.json")))
+    ap.add_argument("--rights", default=build.default_rights())
     args = ap.parse_args()
 
     # ---- positive ----
@@ -71,8 +70,20 @@ def main():
     check("lean-canvas stays public", next(s for s in skills if s["id"] == "lean-canvas")["download"] == "ja")
     check("five bereiche in order", [b["id"] for b in data["bereiche"]] ==
           ["strategy", "problem", "solution", "product", "market"])
-    check("every skill has zugang explorer, tags list, lizenz.spdx",
-          all(s["zugang"] == "explorer" and isinstance(s["tags"], list) and s["lizenz"]["spdx"] for s in skills))
+    check("every skill has zugang explorer and a tags list",
+          all(s["zugang"] == "explorer" and isinstance(s["tags"], list) for s in skills))
+    restricted = sorted(k for k, v in raw.items() if not k.startswith("_") and "status" in v
+                        and "Creative Commons Attribution-ShareAlike 3.0" not in v.get("bedingung", ""))
+    no_spdx = sorted(s["id"] for s in skills if not s["lizenz"]["spdx"])
+    check("licence id empty exactly for the four restricted Strategyzer methods",
+          no_spdx == restricted and len(no_spdx) == 4, str(no_spdx))
+    check("all other methods carry an SPDX id (default CC-BY-NC-SA-4.0)",
+          all(s["lizenz"]["spdx"] for s in skills if s["id"] not in no_spdx) and
+          next(s for s in skills if s["id"] == "personas")["lizenz"]["spdx"] == "CC-BY-NC-SA-4.0")
+    check("tags derive from group (ASCII slug)",
+          all(s["tags"][:1] == [build.tag_slug(s["group"])] for s in skills if s["group"]) and
+          next(s for s in skills if s["id"] == "personas")["tags"] == ["synthesis-analysis"] and
+          all(re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", t) for s in skills for t in s["tags"]))
     check("legacy keys spaces and methods present",
           set(data) >= {"spaces", "methods"} and
           all(set(m) == {"title", "space", "file", "desc", "use", "gitbook", "skill"}

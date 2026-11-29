@@ -852,7 +852,9 @@ const PDT_DATA = {
       "einsatz": "Nutze die BCG Matrix zur Portfolioanalyse und strategischen Planung in etablierten Unternehmen. Sie eignet sich besonders für die Bewertung mehrerer Produkte oder Geschäftsbereiche und die Entwicklung von Investitions- und Desinvestitionsstrategien.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/bcg_matrix",
       "file": "BCG_Matrix.md",
-      "tags": [],
+      "tags": [
+        "portfolio-innovation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -872,7 +874,9 @@ const PDT_DATA = {
       "einsatz": "Verwende diese Methode, wenn du innovative Geschäftsmodelle entwickeln, bestehende Märkte revolutionieren oder dich klar von Mitbewerbern abgrenzen möchtest. Besonders wertvoll bei der Strategieentwicklung und Produktinnovation in gesättigten Märkten.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/blue_ocean_4_actions_framework",
       "file": "Blue_Ocean_4_Actions_Framework.md",
-      "tags": [],
+      "tags": [
+        "positioning-advantage"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -892,7 +896,9 @@ const PDT_DATA = {
       "einsatz": "Die Methode eignet sich ideal für die Entwicklung neuer Geschäftsmodelle, die Analyse bestehender Unternehmen oder die Überprüfung von Produktideen. Sie wird besonders in frühen Projektphasen eingesetzt, um alle relevanten Aspekte eines Geschäfts zu erfassen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/business_model_canvas",
       "file": "Business_Model_Canvas.md",
-      "tags": [],
+      "tags": [
+        "business-model-pricing"
+      ],
       "lizenz": {
         "spdx": "CC-BY-SA-3.0",
         "rechteinhaber": "Strategyzer AG",
@@ -912,7 +918,9 @@ const PDT_DATA = {
       "einsatz": "Das Canvas eignet sich für alle, die innovative Geschäftsideen innerhalb eines bestehenden oder neu zu erschliessenden Netzwerks entwickeln, überprüfen und weiterdenken wollen und dabei auf Partner, Plattformen oder vernetzte Märkte angewiesen sind. Es unterstützt Unternehmen beim Verstehen, Gestalten und Kommunizieren von Geschäftsmodellen im Ökosystem und gibt komplementären Geschäftspartnern ei",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/ecosystem_canvas",
       "file": "Ecosystem_Canvas.md",
-      "tags": [],
+      "tags": [
+        "business-model-pricing"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -932,7 +940,9 @@ const PDT_DATA = {
       "einsatz": "Impact Mapping eignet sich ideal für die strategische Produktplanung, Roadmap-Erstellung und Stakeholder-Alignment. Besonders wertvoll bei komplexen Produkten mit vielen Beteiligten oder wenn der Zusammenhang zwischen Features und Geschäftszielen unklar ist.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/impact_mapping_strategy_",
       "file": "Impact_Mapping_Strategy_.md",
-      "tags": [],
+      "tags": [
+        "direction-goals"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -952,7 +962,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz im Strategy Space zu Beginn der Vision Discovery, vor Marktstrategie und OKRs. Die Matrix zwingt zur expliziten Entscheidung, wie viel Energie in das bestehende Kerngeschäft und wie viel in zukünftige Geschäftsmöglichkeiten fliesst. Typische Verteilung: 70% H1, 20% H2, 10% H3, bewusste Abweichungen begründen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/innovationsmatrix",
       "file": "Innovationsmatrix.md",
-      "tags": [],
+      "tags": [
+        "portfolio-innovation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -972,7 +984,9 @@ const PDT_DATA = {
       "einsatz": "Verwende Market Sizing in der frühen Geschäftsentwicklung, bei Investorenpräsentationen oder strategischen Planungen. Die Methode eignet sich besonders für Startups, neue Produktlaunches und Markteintrittsentscheidungen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/market_sizing_tam_sam_som_",
       "file": "Market_Sizing_TAM_SAM_SOM_.md",
-      "tags": [],
+      "tags": [
+        "market-environment"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -992,7 +1006,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, um vor der Produktentwicklung oder Markteinführung eine fundierte strategische Grundlage zu schaffen. Sie hilft dabei, Marktchancen zu identifizieren, die optimale Zielgruppe zu definieren und sich erfolgreich von der Konkurrenz zu differenzieren.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/marktstrategie",
       "file": "Marktstrategie.md",
-      "tags": [],
+      "tags": [
+        "direction-goals"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1012,7 +1028,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz wenn das Team einen einheitlichen Fokus braucht und verhindert werden soll, dass verschiedene Bereiche auf widersprüchliche Metriken optimieren. Die North Star Metric ist besonders wertvoll für Produktteams die skalieren, da sie verhindert, dass lokale Optimierungen den globalen Produkterfolg untergraben. Sie ergänzt OKRs als langfristigen Kompass über mehrere Quartale hinweg.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/north_star_metrics",
       "file": "North_Star_Metrics.md",
-      "tags": [],
+      "tags": [
+        "direction-goals"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1032,7 +1050,9 @@ const PDT_DATA = {
       "einsatz": "Das Framework wird eingesetzt, um strategische Ziele in konkrete, messbare Ergebnisse zu übersetzen und die Ausrichtung zwischen verschiedenen Teams zu gewährleisten. Besonders wertvoll für Produktteams, Startups und agile Organisationen, die schnell auf Veränderungen reagieren müssen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/okr_framework",
       "file": "OKR_Framework.md",
-      "tags": [],
+      "tags": [
+        "direction-goals"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1052,7 +1072,9 @@ const PDT_DATA = {
       "einsatz": "Verwende die PESTEL Analyse zu Beginn von Projekten, bei Marktanalysen oder strategischen Planungen. Sie eignet sich besonders für die Bewertung neuer Märkte, Produkteinführungen oder bei grundlegenden Geschäftsentscheidungen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/pestel_analyse",
       "file": "PESTEL_Analyse.md",
-      "tags": [],
+      "tags": [
+        "market-environment"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1072,7 +1094,9 @@ const PDT_DATA = {
       "einsatz": "Verwende Porter's Five Forces bei der Marktanalyse, Strategieentwicklung oder vor dem Markteintritt. Die Methode eignet sich besonders gut für die Bewertung neuer Geschäftsfelder, die Analyse der Wettbewerbssituation und die Identifikation von Chancen und Risiken in bestehenden Märkten.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/porters_five_forces",
       "file": "Porters_Five_Forces.md",
-      "tags": [],
+      "tags": [
+        "market-environment"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1092,7 +1116,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode eignet sich für die strategische Preisfindung bei neuen Produkten, die Überprüfung bestehender Preisstrategien oder bei der Marktpositionierung. Besonders wertvoll ist das Canvas bei komplexen Produkten mit verschiedenen Zielgruppen und Wertversprechen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/pricing_strategy_canvas",
       "file": "Pricing_Strategy_Canvas.md",
-      "tags": [],
+      "tags": [
+        "business-model-pricing"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1112,7 +1138,9 @@ const PDT_DATA = {
       "einsatz": "Verwende das Modell, wenn Investitionen, Preisstrategie oder Produktentwicklung für ein bestehendes Produkt neu ausgerichtet werden. Es liefert den zeitlichen Kontext für alle übrigen strategischen Entscheidungen und beantwortet die Frage, ob ausgebaut, verteidigt oder abgelöst werden soll.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/product_lifecycle",
       "file": "Product_Lifecycle.md",
-      "tags": [],
+      "tags": [
+        "market-environment"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1132,7 +1160,9 @@ const PDT_DATA = {
       "einsatz": "Die Produktstrategie wird zu Beginn der Produktentwicklung oder bei strategischen Neuausrichtungen eingesetzt. Sie dient als Kompass für Product Manager, Entwicklungsteams und Stakeholder, um konsistente und zielgerichtete Produktentscheidungen zu treffen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/produktstrategie",
       "file": "Produktstrategie.md",
-      "tags": [],
+      "tags": [
+        "direction-goals"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1152,7 +1182,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz bei der Entwicklung einer Go-to-Market-Strategie, bei der Repositionierung eines bestehenden Produkts, oder wenn das Team definieren muss, wen es mit welcher Botschaft erreichen will. Das STP Model ist die Brücke zwischen Marktanalyse (PESTEL, Porters Five Forces) und operativer Marktstrategie (GTM, Marketing Strategy Canvas). Besonders wertvoll wenn verschiedene Kundensegmente unterschied",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/stp_model",
       "file": "STP_Model.md",
-      "tags": [],
+      "tags": [
+        "positioning-advantage"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1172,7 +1204,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz im Strategy Space zur Situationsanalyse vor wichtigen Entscheidungen: Produkt-Launch, Markteintritt, Pivot, Portfolio-Anpassung. SWOT allein liefert nur eine Bestandsaufnahme; erst die TOWS-Kombination erzeugt konkrete Handlungsoptionen und macht die Analyse zu einer Entscheidungsgrundlage.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/swot_analyse",
       "file": "SWOT_Analyse.md",
-      "tags": [],
+      "tags": [
+        "positioning-advantage"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1192,7 +1226,9 @@ const PDT_DATA = {
       "einsatz": "Verwende 7 Powers, wenn die Frage lautet, ob ein Geschäftsmodell verteidigbar ist, nicht nur ob es funktioniert. Die Methode eignet sich für die Standortbestimmung eines bestehenden Produkts, für die Bewertung von Wachstumsoptionen und als Prüfschritt in Business Cases, bevor investiert wird. Sie ergänzt Porters Five Forces: Five Forces analysiert die Branche von aussen, 7 Powers die Position der ",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/strategy-space/seven-powers",
       "file": "seven-powers.md",
-      "tags": [],
+      "tags": [
+        "positioning-advantage"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1212,7 +1248,9 @@ const PDT_DATA = {
       "einsatz": "Die Methode wird nach Nutzerinterviews, Brainstorming-Sessions oder Workshops eingesetzt, wenn viele unstrukturierte Daten vorliegen. Sie eignet sich besonders für die Analyse von Nutzerbedürfnissen, die Identifikation von Problemen oder die Entwicklung von Lösungsansätzen aus gesammelten Erkenntnissen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/affinity_mapping",
       "file": "Affinity_Mapping.md",
-      "tags": [],
+      "tags": [
+        "synthesis-analysis"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1232,7 +1270,9 @@ const PDT_DATA = {
       "einsatz": "Die Competitive Analysis wird eingesetzt, um den Wettbewerb zu verstehen, Benchmarks zu setzen und strategische Entscheidungen zu treffen. Sie ist besonders wertvoll in der frühen Produktentwicklung, bei Markteinführungen oder zur regelmässigen Marktbeobachtung.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/competitive_analysis",
       "file": "Competitive_Analysis.md",
-      "tags": [],
+      "tags": [
+        "problem-definition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1252,7 +1292,9 @@ const PDT_DATA = {
       "einsatz": "Du setzt diese Methode ein, wenn du das tatsächliche Nutzerverhalten in der realen Umgebung verstehen möchtest. Besonders wertvoll ist sie zu Beginn eines Projekts oder bei komplexen Arbeitsprozessen, wo Nutzer ihre Gewohnheiten oft nicht bewusst reflektieren können.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/contextual_inquiry_-_observation",
       "file": "Contextual_Inquiry_-_Observation.md",
-      "tags": [],
+      "tags": [
+        "research-discovery"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1272,7 +1314,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, um die Kundenperspektive zu verstehen und Verbesserungsmöglichkeiten in der Customer Experience zu finden. Sie eignet sich besonders für die Analyse bestehender Services oder die Entwicklung neuer Kundenerlebnisse in allen Projektphasen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/customer_journey_mapping",
       "file": "Customer_Journey_Mapping.md",
-      "tags": [],
+      "tags": [
+        "synthesis-analysis"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1292,7 +1336,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz im Problem Space nach User Interviews und Beobachtungen, vor oder parallel zum Customer Profile des Value Proposition Canvas. Die Empathy Map zwingt dazu, Erkenntnisse aus Research in die Perspektive der Persona zu übersetzen und verhindert, dass Teams zu früh in Lösungsdenken abgleiten.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/empathy_maps",
       "file": "Empathy_Maps.md",
-      "tags": [],
+      "tags": [
+        "synthesis-analysis"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1312,7 +1358,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz in frühen Phasen der Produktentwicklung, im Go-to-Market und in der kontinuierlichen Verfeinerung der Vertriebs- und Marketingstrategie. Das ICP fokussiert Ressourcen auf jene Zielgruppe, bei der Produkt-Market-Fit am wahrscheinlichsten ist und schärft Positionierung, Messaging sowie Lead-Qualifizierung. Besonders relevant für B2B-Geschäftsmodelle, SaaS und Account-Based Marketing.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/ideal_customer_profile_icp",
       "file": "Ideal_Customer_Profile_ICP.md",
-      "tags": [],
+      "tags": [
+        "research-discovery"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1332,7 +1380,9 @@ const PDT_DATA = {
       "einsatz": "Impact Mapping eignet sich ideal zu Projektbeginn oder bei strategischen Neuausrichtungen, um Klarheit über Ziele und Prioritäten zu schaffen. Die Methode ist besonders wertvoll für Produktteams, die verstehen möchten, welche Features den grössten Einfluss auf die Unternehmensziele haben.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/impact_mapping_discovery_",
       "file": "Impact_Mapping_Discovery_.md",
-      "tags": [],
+      "tags": [
+        "value-discovery"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1352,7 +1402,9 @@ const PDT_DATA = {
       "einsatz": "Verwende diese Methode in der Recherche- und Definitionsphase, um Kundenbedürfnisse aus einer neuen Perspektive zu betrachten. Besonders wertvoll bei der Produktentwicklung, Marktanalyse und wenn bestehende Lösungen die wahren Kundenjobs nicht erfüllen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/jobs-to-be-done_framework",
       "file": "Jobs-to-be-Done_Framework.md",
-      "tags": [],
+      "tags": [
+        "problem-definition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1372,7 +1424,9 @@ const PDT_DATA = {
       "einsatz": "Verwende Personas in der Konzeptphase, um ein gemeinsames Verständnis deiner Zielgruppe zu schaffen. Sie eignen sich besonders gut für Produktstrategie-Meetings, Feature-Priorisierung und als Entscheidungshilfe bei Designfragen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/personas",
       "file": "Personas.md",
-      "tags": [],
+      "tags": [
+        "synthesis-analysis"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1392,7 +1446,9 @@ const PDT_DATA = {
       "einsatz": "Das Problem Statement wird nach der Recherche- und Analysephase eingesetzt, um die gesammelten Erkenntnisse in eine klare Problemdefinition zu überführen. Es eignet sich besonders zu Beginn der Ideation-Phase und als Referenzpunkt während des gesamten Design-Prozesses.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/problem_statement",
       "file": "Problem_Statement.md",
-      "tags": [],
+      "tags": [
+        "problem-definition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1412,7 +1468,9 @@ const PDT_DATA = {
       "einsatz": "Wird zu Projektbeginn eingesetzt, um alle relevanten Akteure zu erfassen und deren Einfluss sowie Interesse am Projekt zu bewerten. Besonders wertvoll bei komplexen Projekten mit vielen beteiligten Parteien oder wenn politische und organisatorische Dynamiken eine Rolle spielen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/stakeholder_mapping",
       "file": "Stakeholder_Mapping.md",
-      "tags": [],
+      "tags": [
+        "research-discovery"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1432,7 +1490,9 @@ const PDT_DATA = {
       "einsatz": "Surveys werden eingesetzt, um quantitative Daten zu sammeln, Hypothesen zu validieren und Trends in grösseren Nutzergruppen zu identifizieren. Sie eignen sich besonders für die Marktforschung, Kundenzufriedenheitsmessung und die Bewertung von Produktkonzepten vor der Entwicklung.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/surveys_questionnaires",
       "file": "Surveys_Questionnaires.md",
-      "tags": [],
+      "tags": [
+        "research-discovery"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1452,7 +1512,9 @@ const PDT_DATA = {
       "einsatz": "User Interviews werden in der Discover- und Define-Phase eingesetzt, um Nutzerprobleme zu identifizieren und zu verstehen. Sie eignen sich besonders für die Entwicklung von Personas, User Journeys und zur Validierung von Annahmen über die Zielgruppe.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/user_interviews",
       "file": "User_Interviews.md",
-      "tags": [],
+      "tags": [
+        "research-discovery"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1472,7 +1534,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, um bestehende Nutzererfahrungen zu analysieren, Verbesserungspotentiale zu identifizieren und ein gemeinsames Verständnis für die Customer Experience im Team zu schaffen. Besonders wertvoll in der Analyse- und Konzeptionsphase von Produktentwicklungsprojekten.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/user_journey_mapping",
       "file": "User_Journey_Mapping.md",
-      "tags": [],
+      "tags": [
+        "synthesis-analysis"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1492,9 +1556,11 @@ const PDT_DATA = {
       "einsatz": "Einsatz am Ende der Problem Discovery, nach Empathy Map und Nutzerinterviews. Das Customer Profile wird ausgefüllt, bevor die Lösungsseite (Value Map) bearbeitet wird. Jobs, Pains und Gains werden bewusst ohne Lösungsbezug beschrieben, um Lösungs-Bias zu vermeiden.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/value_proposition_canvas_customer_profile",
       "file": "Value_Proposition_Canvas_Customer_Profile.md",
-      "tags": [],
+      "tags": [
+        "value-discovery"
+      ],
       "lizenz": {
-        "spdx": "LicenseRef-restricted",
+        "spdx": null,
         "rechteinhaber": "Strategyzer AG",
         "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
       },
@@ -1512,9 +1578,11 @@ const PDT_DATA = {
       "einsatz": "Einsetzen in der frühen Produktentwicklung zur Kundenanalyse, bei der Überarbeitung bestehender Angebote oder zur Entwicklung neuer Geschäftsmodelle. Besonders wertvoll, wenn man über die offensichtlichen Funktionen hinaus verstehen möchte, welche emotionalen und sozialen Jobs Kunden erledigen wollen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/value_proposition_jobs_to_be_done",
       "file": "Value_Proposition_Jobs_to_be_done.md",
-      "tags": [],
+      "tags": [
+        "value-discovery"
+      ],
       "lizenz": {
-        "spdx": "LicenseRef-restricted",
+        "spdx": null,
         "rechteinhaber": "Strategyzer AG",
         "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
       },
@@ -1532,9 +1600,11 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, um tiefere Einblicke in die Kundenbedürfnisse zu gewinnen und die Grundlage für eine überzeugende Value Proposition zu schaffen. Besonders wertvoll in der frühen Produktentwicklung, bei der Marktvalidierung oder wenn bestehende Angebote optimiert werden sollen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/problem-space/value_proposition_pains_and_gains",
       "file": "Value_Proposition_Pains_and_Gains.md",
-      "tags": [],
+      "tags": [
+        "value-discovery"
+      ],
       "lizenz": {
-        "spdx": "LicenseRef-restricted",
+        "spdx": null,
         "rechteinhaber": "Strategyzer AG",
         "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
       },
@@ -1552,7 +1622,9 @@ const PDT_DATA = {
       "einsatz": "Nutze A/B Testing, wenn du konkrete Hypothesen über Produktverbesserungen testen möchtest, beispielsweise bei der Optimierung von Buttons, Layouts, Texten oder User Flows. Die Methode eignet sich besonders für digitale Produkte mit ausreichend Traffic und messbaren Zielmetriken.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/a_b_testing",
       "file": "A_B_Testing.md",
-      "tags": [],
+      "tags": [
+        "validation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1572,7 +1644,9 @@ const PDT_DATA = {
       "einsatz": "Verwende Crazy 8s, wenn du schnell viele unterschiedliche Lösungsansätze für ein definiertes Problem generieren möchtest. Besonders effektiv nach der Problemdefinition oder vor detaillierteren Konzeptphasen, um kreative Blockaden zu überwinden.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/crazy_8s",
       "file": "Crazy_8s.md",
-      "tags": [],
+      "tags": [
+        "ideation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1592,7 +1666,9 @@ const PDT_DATA = {
       "einsatz": "Verwende How Might We Questions nach der Problem- oder Nutzererforschung, um konkrete Ansatzpunkte für die Ideenentwicklung zu schaffen. Besonders wertvoll vor Brainstorming-Sessions oder wenn Teams in der Problemanalyse \"feststecken\" und den Schritt zur Lösungsfindung nicht finden.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/how_might_we_questions",
       "file": "How_Might_We_Questions.md",
-      "tags": [],
+      "tags": [
+        "ideation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1612,7 +1688,9 @@ const PDT_DATA = {
       "einsatz": "KPIs werden eingesetzt, um den Fortschritt gegenüber strategischen Zielen zu messen, Verbesserungspotentiale zu identifizieren und die Performance verschiedener Bereiche zu vergleichen. Sie sind besonders wichtig in der Produktentwicklung, im Marketing und bei der Geschäftsführung.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/key_performance_indicators_-_kpi",
       "file": "Key_Performance_Indicators_-_KPI.md",
-      "tags": [],
+      "tags": [
+        "definition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1632,7 +1710,9 @@ const PDT_DATA = {
       "einsatz": "Das MVP wird in der frühen Entwicklungsphase eingesetzt, um Produktideen kostengünstig zu testen, bevor grössere Investitionen getätigt werden. Es eignet sich besonders gut für neue Produkte, Startups oder wenn Unsicherheit über Marktbedürfnisse besteht.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/mvp_-_minimal_viable_product",
       "file": "MVP_-_Minimal_Viable_Product.md",
-      "tags": [],
+      "tags": [
+        "prototyping"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1652,7 +1732,9 @@ const PDT_DATA = {
       "einsatz": "Mockups werden eingesetzt, wenn das grundlegende Konzept und die Informationsarchitektur definiert sind und nun das visuelle Design entwickelt werden soll. Sie eignen sich besonders für die Kommunikation mit Stakeholdern, Entwicklern und zur Vorbereitung von Usability-Tests.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/mockups",
       "file": "Mockups.md",
-      "tags": [],
+      "tags": [
+        "prototyping"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1672,7 +1754,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird kurz vor der Markteinführung eingesetzt, wenn das Produkt bereits funktionsfähig ist und nur noch finale Optimierungen benötigt. Sie hilft dabei, kritische Fehler zu entdecken, die Nutzerakzeptanz zu messen und wertvolles Feedback für den erfolgreichen Launch zu sammeln.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/pilot_beta",
       "file": "Pilot_Beta.md",
-      "tags": [],
+      "tags": [
+        "validation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1692,7 +1776,9 @@ const PDT_DATA = {
       "einsatz": "Verwende dieses Raster, wenn entschieden werden muss, ob skaliert oder nachgebessert wird. Es beantwortet die Frage, ob die Belege aus Validierung und Pilotbetrieb tatsächlich für einen Fit sprechen oder ob Einzelerfolge als Trend gelesen werden. Es ist weniger eine eigene Methode als die Verdichtung dessen, was MVP, Pilot und Nutzertests bereits geliefert haben. Besonders relevant vor Investition",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/product_market_fit",
       "file": "Product_Market_Fit.md",
-      "tags": [],
+      "tags": [
+        "validation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1712,7 +1798,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird zu Beginn der Produktentwicklung eingesetzt, um Klarheit über die strategische Ausrichtung zu schaffen. Sie hilft bei der Fokussierung des Teams, der Kommunikation mit Stakeholdern und als Entscheidungshilfe während des gesamten Entwicklungsprozesses.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/product_vision_statement",
       "file": "Product_Vision_Statement.md",
-      "tags": [],
+      "tags": [
+        "definition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1732,7 +1820,9 @@ const PDT_DATA = {
       "einsatz": "Prototyping wird eingesetzt, um Ideen greifbar zu machen, Nutzerreaktionen zu testen und technische Machbarkeit zu prüfen. Die Methode ist besonders wertvoll in frühen Entwicklungsphasen, wenn noch viele Unbekannte existieren und schnelles Lernen wichtiger ist als Perfektion.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/prototype",
       "file": "Prototype.md",
-      "tags": [],
+      "tags": [
+        "prototyping"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1752,7 +1842,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz im Solution Space bei der Entwicklung oder Optimierung von Services, bei denen mehrere Abteilungen koordiniert werden müssen. Service Blueprints sind besonders wertvoll für hybride Services (digital + physisch) und wenn Pain Points systematisch entlang der gesamten Wertschöpfungskette identifiziert werden sollen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/service_blueprints",
       "file": "Service_Blueprints.md",
-      "tags": [],
+      "tags": [
+        "definition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1772,7 +1864,9 @@ const PDT_DATA = {
       "einsatz": "Storyboards werden eingesetzt, um User Journeys zu visualisieren, Designkonzepte zu kommunizieren und emotionale Reaktionen von Nutzern darzustellen. Sie eignen sich besonders gut zur Präsentation von Ideen vor Stakeholdern und zur Identifikation von Schwachstellen in der Nutzererfahrung.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/storyboards",
       "file": "Storyboards.md",
-      "tags": [],
+      "tags": [
+        "ideation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1792,7 +1886,9 @@ const PDT_DATA = {
       "einsatz": "Du setzt Usability Testing ein, wenn du die Benutzerfreundlichkeit deines Produkts validieren möchtest. Die Methode eignet sich besonders vor wichtigen Produktentscheidungen oder vor dem Launch, um kostspielige Nachbesserungen zu vermeiden.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/usability_testing",
       "file": "Usability_Testing.md",
-      "tags": [],
+      "tags": [
+        "validation"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1812,9 +1908,11 @@ const PDT_DATA = {
       "einsatz": "Einsatz im Solution Space, nachdem das Customer Profile vollständig ausgefüllt wurde. Die Value Map zwingt zur expliziten Verbindung zwischen Kundenbedürfnissen und Angebotselementen: jeder Pain Reliever adressiert einen konkreten Pain, jeder Gain Creator erzeugt einen konkreten Gain.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/solution-space/value_proposition_canvas_value_map",
       "file": "Value_Proposition_Canvas_Value_Map.md",
-      "tags": [],
+      "tags": [
+        "definition"
+      ],
       "lizenz": {
-        "spdx": "LicenseRef-restricted",
+        "spdx": null,
         "rechteinhaber": "Strategyzer AG",
         "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools"
       },
@@ -1832,7 +1930,9 @@ const PDT_DATA = {
       "einsatz": "Feature Maps werden in der Konzeptionsphase eingesetzt, um den Funktionsumfang eines Produkts zu planen und zu priorisieren. Sie eignen sich besonders für komplexe digitale Produkte, bei denen verschiedene Features miteinander interagieren und eine klare Roadmap benötigt wird.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/feature_maps",
       "file": "Feature_Maps.md",
-      "tags": [],
+      "tags": [
+        "requirements-features"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1852,7 +1952,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode eignet sich ideal in der frühen Konzeptionsphase, um Geschäftsideen zu strukturieren und kritische Erfolgsfaktoren zu identifizieren. Besonders wertvoll für Startups, neue Produktentwicklung und beim Testen von Geschäftshypothesen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/lean_canvas",
       "file": "Lean_Canvas.md",
-      "tags": [],
+      "tags": [
+        "vision-strategy"
+      ],
       "lizenz": {
         "spdx": "CC-BY-SA-3.0",
         "rechteinhaber": "Ash Maurya",
@@ -1872,7 +1974,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz beim Festlegen des Scopes für einen Release, Sprint oder MVP, wenn das Team klären muss, was zwingend enthalten sein muss und was verschoben werden kann. Besonders wertvoll bei Ressourcendruck, kurzen Deadlines oder wenn unterschiedliche Stakeholder verschiedene Prioritäten vertreten. MoSCoW ergänzt datenbasierte Methoden wie RICE Scoring mit einer schnell kommunizierbaren Kategorisierung.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/moscow_method",
       "file": "MoSCoW_Method.md",
-      "tags": [],
+      "tags": [
+        "planning-prioritization"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1892,7 +1996,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird in frühen Design-Phasen eingesetzt, um Ideen visuell zu kommunizieren, Stakeholder-Feedback einzuholen und Design-Entscheidungen zu treffen. Besonders wertvoll für die Präsentation von User Interfaces, Produktverpackungen oder physischen Produkten vor der aufwändigen Entwicklung.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/mockup_method",
       "file": "Mockup_Method.md",
-      "tags": [],
+      "tags": [
+        "architecture-technology"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1912,7 +2018,9 @@ const PDT_DATA = {
       "einsatz": "NFRs werden in der Anforderungsanalyse und Systemarchitektur eingesetzt, um messbare Qualitätskriterien zu definieren. Sie sind besonders wichtig bei komplexen Systemen, kritischen Anwendungen und wenn spezifische Performance- oder Sicherheitsstandards erfüllt werden müssen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/non_functional_requirements_-_nfrs",
       "file": "Non_Functional_Requirements_-_NFRs.md",
-      "tags": [],
+      "tags": [
+        "requirements-features"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1932,7 +2040,9 @@ const PDT_DATA = {
       "einsatz": "Das PRD wird zu Beginn der Produktentwicklung erstellt, wenn die grundlegende Produktidee definiert ist, aber vor der technischen Umsetzung. Es eignet sich besonders für komplexere Produkte oder Features, bei denen mehrere Teams zusammenarbeiten und eine klare Dokumentation der Anforderungen erforderlich ist.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/prd_document",
       "file": "PRD_Document.md",
-      "tags": [],
+      "tags": [
+        "requirements-features"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1952,7 +2062,9 @@ const PDT_DATA = {
       "einsatz": "Das Board eignet sich ideal für die frühe Produktentwicklung, bei Produktneulancierungen oder wenn bestehende Produkte neu ausgerichtet werden sollen. Es wird in Workshops mit Stakeholdern verwendet, um Klarheit über Ziele, Zielgruppen und den einzigartigen Wert des Produkts zu schaffen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/product_vision_board",
       "file": "Product_Vision_Board.md",
-      "tags": [],
+      "tags": [
+        "vision-strategy"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1972,7 +2084,9 @@ const PDT_DATA = {
       "einsatz": "Einsatz im Product Space, nachdem das klassische Product Vision Board eine grobe Produktvision etabliert hat. Die Extended-Variante wird gewählt, wenn das Geschäftsmodell rund um das Produkt gleichzeitig entwickelt werden muss, aber ein vollständiges Business Model Canvas noch zu detailliert wäre. Pichler empfiehlt die Extended-Version für Produkte mit neuartigem Geschäftsmodell.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/product_vision_board_extended",
       "file": "Product_Vision_Board_Extended.md",
-      "tags": [],
+      "tags": [
+        "vision-strategy"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -1992,7 +2106,9 @@ const PDT_DATA = {
       "einsatz": "RICE Scoring wird eingesetzt, wenn du mehrere Features, Projekte oder Initiativen objektiv bewerten und priorisieren möchtest. Besonders nützlich bei der Roadmap-Planung, Feature-Priorisierung und Ressourcenallokation in Produktteams.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/rice_scoring",
       "file": "RICE_Scoring.md",
-      "tags": [],
+      "tags": [
+        "planning-prioritization"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2012,7 +2128,9 @@ const PDT_DATA = {
       "einsatz": "Die Roadmap wird in der strategischen Produktplanung eingesetzt, um langfristige Ziele mit konkreten Entwicklungsschritten zu verknüpfen. Sie hilft bei der Priorisierung von Features, der Ressourcenplanung und der Kommunikation mit Stakeholdern über die Produktentwicklung.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/roadmap",
       "file": "Roadmap.md",
-      "tags": [],
+      "tags": [
+        "planning-prioritization"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2032,7 +2150,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, wenn die Sicherheitsarchitektur eines digitalen Products oder Systems geplant, dokumentiert oder überprüft werden soll. Besonders wertvoll ist sie in frühen Entwicklungsphasen, bei Sicherheitsaudits oder wenn verschiedene Stakeholder ein gemeinsames Verständnis der Sicherheitsanforderungen entwickeln müssen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/security_architecture_canvas",
       "file": "Security_Architecture_Canvas.md",
-      "tags": [],
+      "tags": [
+        "architecture-technology"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2052,7 +2172,9 @@ const PDT_DATA = {
       "einsatz": "Sprint Planning wird zu Beginn jedes Sprints eingesetzt, um das Backlog zu priorisieren und realistische Ziele für die nächsten 1-4 Wochen zu definieren. Die Methode eignet sich besonders für agile Produktentwicklung, wenn Teams iterativ und inkrementell arbeiten möchten.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/sprint_planning",
       "file": "Sprint_Planning.md",
-      "tags": [],
+      "tags": [
+        "planning-prioritization"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2072,7 +2194,9 @@ const PDT_DATA = {
       "einsatz": "Das System Architecture Diagram wird in der Entwicklungsphase eingesetzt, um die technische Architektur zu planen, zu kommunizieren und zu dokumentieren. Es eignet sich besonders bei komplexen digitalen Produkten mit mehreren integrierten Services, APIs oder Datenbanken.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/system_architecture_diagram",
       "file": "System_Architecture_Diagram.md",
-      "tags": [],
+      "tags": [
+        "architecture-technology"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2092,7 +2216,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode eignet sich besonders in der frühen Projektphase, wenn grundlegende Technologie-Entscheidungen getroffen werden müssen. Sie ist ideal für interdisziplinäre Teams, die gemeinsam eine fundierte Tech-Stack-Auswahl treffen wollen, ohne sich von subjektiven Präferenzen leiten zu lassen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/tech_stack_selection_matrix",
       "file": "Tech_Stack_Selection_Matrix.md",
-      "tags": [],
+      "tags": [
+        "architecture-technology"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2112,7 +2238,9 @@ const PDT_DATA = {
       "einsatz": "User Story Mapping wird eingesetzt, um komplexe Produktanforderungen zu strukturieren, ein Backlog zu erstellen und Release-Pläne zu entwickeln. Die Methode eignet sich besonders gut für agile Teams, die eine nutzerzentrierte Sicht auf ihr Produkt entwickeln möchten.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/product-space/user_story_mapping",
       "file": "User_Story_Mapping.md",
-      "tags": [],
+      "tags": [
+        "requirements-features"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2132,7 +2260,9 @@ const PDT_DATA = {
       "einsatz": "Das Framework eignet sich besonders für digitale Produkte und Services zur systematischen Optimierung der User Journey. Es wird in der Growth-Phase eingesetzt, um Conversion-Trichter zu analysieren und gezielte Massnahmen zur Nutzergewinnung und -bindung zu entwickeln.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/aarrr_framework",
       "file": "AARRR_Framework.md",
-      "tags": [],
+      "tags": [
+        "growth-acquisition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2152,7 +2282,9 @@ const PDT_DATA = {
       "einsatz": "Verwende A/B Testing Marketing, um die Wirksamkeit verschiedener Marketingelemente zu vergleichen und zu optimieren. Die Methode eignet sich besonders für E-Mail-Kampagnen, Landing Pages, Anzeigen, Website-Elemente oder Call-to-Action-Buttons, wenn du messbare Verbesserungen erzielen möchtest.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/a_b_testing_marketing",
       "file": "A_B_Testing_Marketing.md",
-      "tags": [],
+      "tags": [
+        "measurement-optimization"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2172,7 +2304,9 @@ const PDT_DATA = {
       "einsatz": "Verwende einen Brand Voice Guide, wenn du eine einheitliche Markenkommunikation aufbauen oder bestehende Kommunikation standardisieren möchtest. Besonders wertvoll für Teams, die an verschiedenen Kanälen arbeiten oder externe Dienstleister beauftragen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/brand_voice_guide",
       "file": "Brand_Voice_Guide.md",
-      "tags": [],
+      "tags": [
+        "brand-content"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2192,7 +2326,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, um die Effektivität von Verkaufsprozessen zu analysieren und die Kundenreise zu optimieren. Besonders wertvoll für die Entwicklung von CRM-Strategien, die Identifikation von Schwachstellen im Verkaufstrichter und die Verbesserung der Conversion-Raten zwischen den einzelnen Funnel-Stufen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/crm_funnel_mapping",
       "file": "CRM_Funnel_Mapping.md",
-      "tags": [],
+      "tags": [
+        "growth-acquisition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2212,7 +2348,9 @@ const PDT_DATA = {
       "einsatz": "Die Methode eignet sich besonders für die Planung von partizipativen Designprozessen, Innovationsprojekten oder Community-basierten Initiativen. Sie wird eingesetzt, wenn verschiedene Akteure zusammengebracht werden sollen, um gemeinsam Lösungen zu entwickeln oder Werte zu schaffen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/co-creation_canvas",
       "file": "Co-Creation_Canvas.md",
-      "tags": [],
+      "tags": [
+        "segmentation-targeting"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2232,7 +2370,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, wenn du eine koordinierte Kommunikationsstrategie für Produktlaunches, Projektmeilensteine oder Change-Prozesse benötigst. Sie hilft dabei, alle Stakeholder rechtzeitig und zielgerichtet zu informieren und Missverständnisse zu vermeiden.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/communication_plan",
       "file": "Communication_Plan.md",
-      "tags": [],
+      "tags": [
+        "go-to-market"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2252,7 +2392,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode eignet sich für die strategische Planung von Content-Marketing, Social Media Aktivitäten und Kommunikationskampagnen. Du setzt sie ein, wenn du regelmässig Inhalte publizierst und diese strukturiert planen möchtest.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/content_calendar",
       "file": "Content_Calendar.md",
-      "tags": [],
+      "tags": [
+        "brand-content"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2272,7 +2414,9 @@ const PDT_DATA = {
       "einsatz": "Setze die Segmentation Matrix ein, wenn du deinen Markt besser verstehen und strukturieren möchtest. Besonders wertvoll ist sie in der frühen Produktentwicklung, bei der Marktanalyse oder wenn du neue Zielgruppen identifizieren willst.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/customer_segmentation_matrix",
       "file": "Customer_Segmentation_Matrix.md",
-      "tags": [],
+      "tags": [
+        "segmentation-targeting"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2292,7 +2436,9 @@ const PDT_DATA = {
       "einsatz": "Das Flywheel Model eignet sich besonders für die Strategieentwicklung, Geschäftsmodell-Innovation und die Analyse von Kundenerlebnissen. Es wird eingesetzt, wenn Teams verstehen möchten, wie verschiedene Geschäftselemente zusammenwirken und sich gegenseitig verstärken können.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/flywheel_model",
       "file": "Flywheel_Model.md",
-      "tags": [],
+      "tags": [
+        "growth-acquisition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2312,7 +2458,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode eignet sich für digitale Produkte und Services, die über ein Freemium-Geschäftsmodell monetarisiert werden sollen. Besonders wertvoll in der Produktstrategie-Phase, wenn du die Grenzen zwischen kostenloser und kostenpflichtiger Version definieren musst.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/freemium_funnel",
       "file": "Freemium_Funnel.md",
-      "tags": [],
+      "tags": [
+        "growth-acquisition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2332,7 +2480,9 @@ const PDT_DATA = {
       "einsatz": "Die Methode wird vor Produktlaunches, bei der Erschliessung neuer Märkte oder bei der Einführung neuer Features eingesetzt. Sie hilft dabei, Marktrisiken zu minimieren und den Produkterfolg durch strukturierte Planung zu maximieren.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/go_to_market_strategy",
       "file": "Go_To_Market_Strategy.md",
-      "tags": [],
+      "tags": [
+        "go-to-market"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2352,7 +2502,9 @@ const PDT_DATA = {
       "einsatz": "Das Hooked Model eignet sich für Teams, die digitale Produkte mit hohem Wiederkehrpotenzial entwickeln: Apps, Plattformen, Social Networks, Content-Services oder SaaS-Produkte. Es hilft dabei, Nutzungsgewohnheiten bewusst und ethisch zu gestalten, Retention-Probleme zu diagnostizieren und Produkterlebnisse so zu strukturieren, dass Nutzer intrinsisch motiviert zurückkehren.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/hooked_model",
       "file": "Hooked_Model.md",
-      "tags": [],
+      "tags": [
+        "growth-acquisition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2372,7 +2524,9 @@ const PDT_DATA = {
       "einsatz": "Setze die Influencer Map ein, wenn du B2B-Produkte entwickelst, komplexe Kaufentscheidungen analysierst oder Stakeholder-Beziehungen in Organisationen verstehen möchtest. Besonders wertvoll bei mehrstufigen Entscheidungsprozessen mit verschiedenen Beteiligten.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/influencer_map",
       "file": "Influencer_Map.md",
-      "tags": [],
+      "tags": [
+        "brand-content"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2392,7 +2546,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, wenn bestehende Kundenbeziehungen gestärkt oder neue Bindungsstrategien entwickelt werden sollen. Sie eignet sich besonders für die strategische Planung von Kundenbindungsprogrammen und die Analyse bestehender Loyalitätsmassnahmen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/loyalty_builder",
       "file": "Loyalty_Builder.md",
-      "tags": [],
+      "tags": [
+        "measurement-optimization"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2412,7 +2568,9 @@ const PDT_DATA = {
       "einsatz": "Setze das Marketing Attribution Model ein, wenn du verstehen willst, welche Marketing-Aktivitäten tatsächlich zu Conversions führen. Besonders wertvoll bei Multi-Channel-Kampagnen und komplexen Customer Journeys mit mehreren Berührungspunkten vor dem Kauf.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/marketing_attribution_model",
       "file": "Marketing_Attribution_Model.md",
-      "tags": [],
+      "tags": [
+        "measurement-optimization"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2432,7 +2590,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode eignet sich perfekt zur kontinuierlichen Überwachung deiner Marketingperformance und für regelmässige Reportings an Stakeholder. Setze sie ein, wenn du den ROI deiner Marketinginvestitionen transparent machen und Optimierungspotenziale schnell identifizieren möchtest.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/marketing_kpi_dashboard",
       "file": "Marketing_KPI_Dashboard.md",
-      "tags": [],
+      "tags": [
+        "measurement-optimization"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2452,7 +2612,9 @@ const PDT_DATA = {
       "einsatz": "Der Marketing Strategy Canvas wird eingesetzt, um bestehende Marketingaktivitäten systematisch auf ihren Digitalisierungsgrad zu analysieren und eine integrierte digitale Marketingstrategie zu erarbeiten. Er eignet sich besonders für KMU im Kontext der digitalen Transformation, wenn Handlungsfelder priorisiert und konkrete Massnahmen definiert werden sollen. Das Framework kann sowohl als Analysein",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/marketing_strategy_canvas",
       "file": "Marketing_Strategy_Canvas.md",
-      "tags": [],
+      "tags": [
+        "go-to-market"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2472,7 +2634,9 @@ const PDT_DATA = {
       "einsatz": "Das Template wird in der frühen Strategiephase eingesetzt, um die Positionierung eines Produkts klar zu definieren und im Team zu verankern. Es eignet sich besonders gut für Produktlaunches, Repositionierungen oder wenn verschiedene Stakeholder ein gemeinsames Verständnis der Produktpositionierung entwickeln müssen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/positioning_template",
       "file": "Positioning_Template.md",
-      "tags": [],
+      "tags": [
+        "go-to-market"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2492,7 +2656,9 @@ const PDT_DATA = {
       "einsatz": "Diese Methode wird eingesetzt, um Verkaufsteams zu schulen, neue Mitarbeitende schneller einzuarbeiten und erfolgreiche Verkaufsansätze zu skalieren. Besonders wertvoll für Startups und Unternehmen, die ihren Verkaufsprozess systematisieren und reproduzierbare Ergebnisse erzielen möchten.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/sales_playbook",
       "file": "Sales_Playbook.md",
-      "tags": [],
+      "tags": [
+        "go-to-market"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2512,7 +2678,9 @@ const PDT_DATA = {
       "einsatz": "Verwende den UAC Tracker in der Analyse- und Opportunity-Phase, um Marktlücken zu identifizieren und Produktentscheidungen zu priorisieren. Besonders wertvoll für die strategische Produktplanung und die Bewertung von Marktchancen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/uac_tracker",
       "file": "UAC_Tracker.md",
-      "tags": [],
+      "tags": [
+        "growth-acquisition"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",
@@ -2532,7 +2700,9 @@ const PDT_DATA = {
       "einsatz": "Verwende den UGC Tracker in der Content- und Growth-Phase, wenn du organisch gewachsene Nutzerbeiträge (Reviews, Social Posts, Videos, Fotos) strategisch in deine Kommunikation integrieren möchtest. Besonders wertvoll für Community-getriebene Produkte, D2C-Marken und alle Teams, die Social Proof als Wachstumshebel nutzen wollen.",
       "gitbook": "https://productdesigntoolkit.gitbook.io/productdesigntoolkit-docs/market-space/ugc_tracker",
       "file": "UGC_Tracker.md",
-      "tags": [],
+      "tags": [
+        "brand-content"
+      ],
       "lizenz": {
         "spdx": "CC-BY-NC-SA-4.0",
         "rechteinhaber": "Ralph Hutter",

@@ -1,0 +1,52 @@
+{
+  "_hinweis": "Von Hand gepflegt. Nur Methoden mit ausdrücklichen Nutzungsbedingungen der Rechteinhaber. Alles andere ergibt sich aus dem Quellenblock der Methode. Eintraege mit Feld status sind aus der Veroeffentlichung entfernt. Das Feld entscheid haelt fest, warum eine Methode trotz Sonderbedingung oeffentlich bleibt; es erscheint nicht in der NOTICE.",
+  "_stand": "2026-08-27",
+  "business-model-canvas": {
+    "rechteinhaber": "Strategyzer AG",
+    "bedingung": "Canvas unter Creative Commons Attribution-ShareAlike 3.0. Quellennennung mit Verweis auf Strategyzer.com erforderlich. Für die Aufnahme in Software-Lösungen empfiehlt Strategyzer eine vorherige Anfrage.",
+    "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools",
+    "geprueft": "2026-08-27",
+    "titel": "Business Model Canvas",
+    "status": "Nicht im veröffentlichten Plugin enthalten. Anfrage an den Rechteinhaber ausstehend, Stand 2026-08-27."
+  },
+  "value-proposition-canvas-customer-profile": {
+    "rechteinhaber": "Strategyzer AG",
+    "bedingung": "Eingeschränkt. Strategyzer AG behält die Rechte für Adaptionen und für die Aufnahme des Canvas in Software-Anwendungen vor. Dafür ist eine Genehmigung erforderlich.",
+    "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools",
+    "geprueft": "2026-08-27",
+    "status": "Nicht im veröffentlichten Plugin enthalten. Die Rechtelage wird geklärt, Stand 2026-08-27.",
+    "titel": "Value Proposition Canvas — Customer Profile"
+  },
+  "value-proposition-canvas-value-map": {
+    "rechteinhaber": "Strategyzer AG",
+    "bedingung": "Eingeschränkt. Strategyzer AG behält die Rechte für Adaptionen und für die Aufnahme des Canvas in Software-Anwendungen vor. Dafür ist eine Genehmigung erforderlich.",
+    "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools",
+    "geprueft": "2026-08-27",
+    "status": "Nicht im veröffentlichten Plugin enthalten. Die Rechtelage wird geklärt, Stand 2026-08-27.",
+    "titel": "Value Proposition Canvas — Value Map"
+  },
+  "value-proposition-jobs-to-be-done": {
+    "rechteinhaber": "Strategyzer AG",
+    "bedingung": "Eingeschränkt. Leitet sich vom Value Proposition Canvas ab, für das Strategyzer AG die Rechte für Adaptionen und Software-Anwendungen vorbehält.",
+    "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools",
+    "geprueft": "2026-08-27",
+    "status": "Nicht im veröffentlichten Plugin enthalten. Die Rechtelage wird geklärt, Stand 2026-08-27.",
+    "titel": "Value Proposition Jobs to be done"
+  },
+  "value-proposition-pains-and-gains": {
+    "rechteinhaber": "Strategyzer AG",
+    "bedingung": "Eingeschränkt. Leitet sich vom Value Proposition Canvas ab, für das Strategyzer AG die Rechte für Adaptionen und Software-Anwendungen vorbehält.",
+    "quelle": "https://www.strategyzer.com/legal/usage-of-our-tools",
+    "geprueft": "2026-08-27",
+    "status": "Nicht im veröffentlichten Plugin enthalten. Die Rechtelage wird geklärt, Stand 2026-08-27.",
+    "titel": "Value Proposition Pains and Gains"
+  },
+  "lean-canvas": {
+    "rechteinhaber": "Ash Maurya",
+    "bedingung": "Adaptiert vom Business Model Canvas unter Creative Commons Attribution-ShareAlike 3.0. Nennung von Ash Maurya und Strategyzer erforderlich.",
+    "quelle": "https://leanstack.com/lean-canvas",
+    "geprueft": "2026-08-27",
+    "titel": "Lean Canvas",
+    "entscheid": "Bleibt öffentlich. Entschieden von Ralph Hutter am 2026-08-27. Das Lean Canvas ist eine Adaption des Business Model Canvas unter CC BY-SA 3.0. Die Bedingung ist Namensnennung von Ash Maurya und Strategyzer, nicht eine Genehmigung für Software. Diese Nennung leistet die NOTICE. Nicht ohne neuen Entscheid zurückziehen."
+  }
+}

@@ -12,11 +12,12 @@ presence of a file. Validation errors end the build with exit code 1.
 Usage:
   build.py            write data.js
   build.py --check    validate and report; exit 1 on errors or if data.js is stale
-  --rights PATH       rights-exceptions.json (default: ../gitbook-methods/rights-exceptions.json,
+  --rights PATH       rights-exceptions.json (default: the mirror _sources/rights-exceptions.json
+                      written by sync-rights.py, else ../gitbook-methods/rights-exceptions.json;
                       or the environment variable PDT_RIGHTS_FILE)
 """
 
-import os, re, sys, json, argparse
+import os, re, sys, json, argparse, unicodedata
 
 import pdtlib
 
@@ -45,8 +46,8 @@ DEFAULT_LICENSE = {"spdx": "CC-BY-NC-SA-4.0", "rechteinhaber": "Ralph Hutter", "
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 # An rights entry whose condition names this text is CC BY-SA 3.0 (stated in the entry itself).
 CC_BY_SA_3 = "Creative Commons Attribution-ShareAlike 3.0"
-# No SPDX id exists for "rights reserved by the owner"; this is the SPDX form for non-listed licences.
-SPDX_RESTRICTED = "LicenseRef-restricted"
+# Restricted methods carry no licence id (decision 2026-11-29): spdx stays empty (null),
+# only rights holder and source are set.
 
 
 def get_frontmatter(content):
@@ -70,6 +71,22 @@ def get_section(content, heading):
     # Remove list markers for single-line descriptions
     para = re.sub(r"^\d+\.\s+|^[-*]\s+", "", para, flags=re.MULTILINE)
     return para[:400]
+
+
+def tag_slug(text):
+    """ASCII lowercase slug with hyphens: "Synthesis & Analysis" -> "synthesis-analysis"."""
+    text = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def derive_tags(group, extra):
+    """Tags of a skill: slug of the frontmatter field `group` first, then explicit tags."""
+    tags = []
+    for t in [group] + list(extra):
+        t = tag_slug(t)
+        if t and t not in tags:
+            tags.append(t)
+    return tags
 
 
 def get_title(content):
@@ -112,9 +129,20 @@ def rights_for(skill_id, rights):
     e = rights.get(skill_id)
     if e is None:
         return dict(DEFAULT_LICENSE), "ja"
-    spdx = "CC-BY-SA-3.0" if CC_BY_SA_3 in e.get("bedingung", "") else SPDX_RESTRICTED
+    spdx = "CC-BY-SA-3.0" if CC_BY_SA_3 in e.get("bedingung", "") else None
     lizenz = {"spdx": spdx, "rechteinhaber": e.get("rechteinhaber"), "quelle": e.get("quelle")}
     return lizenz, ("nein" if "status" in e else "ja")
+
+
+def default_rights():
+    """Environment, else the mirror inside this repo (used by the GitHub Action), else the source repo."""
+    env = os.environ.get("PDT_RIGHTS_FILE")
+    if env:
+        return env
+    mirror = os.path.join(ROOT, "_sources", "rights-exceptions.json")
+    if os.path.isfile(mirror):
+        return mirror
+    return os.path.join(os.path.dirname(ROOT), "gitbook-methods", "rights-exceptions.json")
 
 
 def collect(rights_path):
@@ -193,7 +221,7 @@ def collect(rights_path):
                 "einsatz":        use,
                 "gitbook":        gitbook_url(space_key, filename),
                 "file":           filename,
-                "tags":           tags if isinstance(tags, list) else [tags],
+                "tags":           derive_tags(fm.get("group", ""), tags if isinstance(tags, list) else [tags]),
                 "lizenz":         lizenz,
                 "download":       download,
                 "zugang":         "explorer",
@@ -246,7 +274,6 @@ def build(rights_path, check=False):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true", help="validate and compare, write nothing")
-    ap.add_argument("--rights", default=os.environ.get(
-        "PDT_RIGHTS_FILE", os.path.join(os.path.dirname(ROOT), "gitbook-methods", "rights-exceptions.json")))
+    ap.add_argument("--rights", default=default_rights())
     args = ap.parse_args()
     sys.exit(build(args.rights, check=args.check))

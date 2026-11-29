@@ -1,7 +1,22 @@
 #!/usr/bin/env python3
-"""Generate data.js from PDT method .md files."""
+"""Generate data.js from PDT method .md files.
 
-import os, re, json
+data.js keeps the legacy keys `spaces` and `methods` unchanged (index.html,
+sync-counts.py and check-methods.py read them). New keys are only added:
+`bereiche` (the five areas) and `skills` (one flat entry per method with
+id, bereich, licence and download rights).
+
+Rights come only from gitbook-methods/rights-exceptions.json, never from the
+presence of a file. Validation errors end the build with exit code 1.
+
+Usage:
+  build.py            write data.js
+  build.py --check    validate and report; exit 1 on errors or if data.js is stale
+  --rights PATH       rights-exceptions.json (default: ../gitbook-methods/rights-exceptions.json,
+                      or the environment variable PDT_RIGHTS_FILE)
+"""
+
+import os, re, sys, json, argparse
 
 import pdtlib
 
@@ -15,6 +30,23 @@ SPACES = {
     "product-space":  {"name": "Product Space",  "label": "HOW",  "color": "#00BBFA"},
     "market-space":   {"name": "Market Space",   "label": "WHEN", "color": "#F15BB5"},
 }
+
+# Area id = space key without the "-space" suffix. Order is sorting only, not a process.
+# `beschreibung` is the sub heading of each space README.
+BEREICHE = [
+    ("strategy-space", "Strategische Grundlagen und Positionierung"),
+    ("problem-space",  "Probleme und Nutzer verstehen"),
+    ("solution-space", "Lösungskonzeption und Validierung"),
+    ("product-space",  "Produktentwicklung und -management"),
+    ("market-space",   "Markteinführung und Wachstum"),
+]
+
+DEFAULT_LICENSE = {"spdx": "CC-BY-NC-SA-4.0", "rechteinhaber": "Ralph Hutter", "quelle": None}
+ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+# An rights entry whose condition names this text is CC BY-SA 3.0 (stated in the entry itself).
+CC_BY_SA_3 = "Creative Commons Attribution-ShareAlike 3.0"
+# No SPDX id exists for "rights reserved by the owner"; this is the SPDX form for non-listed licences.
+SPDX_RESTRICTED = "LicenseRef-restricted"
 
 
 def get_frontmatter(content):
@@ -50,28 +82,76 @@ def gitbook_url(space_key, filename):
     return f"{GITBOOK_BASE}/{space_key}/{slug}"
 
 
-def build():
+
+
+def slug(filename):
+    """Method file name -> kebab-case id candidate (Value_Proposition_Jobs_to_be_done.md)."""
+    return re.sub(r"[^a-z0-9]+", "-", filename[:-3].lower()).strip("-")
+
+
+def load_rights(path, errors):
+    """rights-exceptions.json without its metadata keys (those start with an underscore)."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            raw = json.load(f)
+    except (OSError, ValueError) as e:
+        errors.append(f"rights file not readable ({path}): {e}")
+        return {}
+    rights = {k: v for k, v in raw.items() if not k.startswith("_")}
+    for rid, e in rights.items():
+        for field in ("rechteinhaber", "quelle"):
+            if not str(e.get(field, "")).strip():
+                errors.append(f"rights entry {rid}: empty field {field}")
+        if "status" in e and not str(e["status"]).strip():
+            errors.append(f"rights entry {rid}: status is empty")
+    return rights
+
+
+def rights_for(skill_id, rights):
+    """(lizenz, download) for a method. Only rights-exceptions.json decides, never a file."""
+    e = rights.get(skill_id)
+    if e is None:
+        return dict(DEFAULT_LICENSE), "ja"
+    spdx = "CC-BY-SA-3.0" if CC_BY_SA_3 in e.get("bedingung", "") else SPDX_RESTRICTED
+    lizenz = {"spdx": spdx, "rechteinhaber": e.get("rechteinhaber"), "quelle": e.get("quelle")}
+    return lizenz, ("nein" if "status" in e else "ja")
+
+
+def collect(rights_path):
+    """Read all method files. Returns (data dict, list of validation errors)."""
+    errors = []
+    rights = load_rights(rights_path, errors)
+    bereich_ids = [key[:-len("-space")] for key, _ in BEREICHE]
+
     methods = {}
+    skills = []
+    seen_ids = {}
+    used_rights = set()
+
     for space_key in SPACES:
         space_dir = os.path.join(ROOT, space_key)
         if not os.path.isdir(space_dir):
+            errors.append(f"{space_key}: directory missing")
             continue
+        bereich = space_key[:-len("-space")]
         methods[space_key] = []
         for filename in sorted(os.listdir(space_dir)):
             if not filename.endswith(".md") or filename == "README.md":
                 continue
+            where = f"{space_key}/{filename}"
             filepath = os.path.join(space_dir, filename)
             with open(filepath, encoding="utf-8") as f:
                 raw = f.read()
             fm, content = get_frontmatter(raw)
             title = fm.get("title") or get_title(content)
             if not title:
-                print(f"  skip (no title): {filename}")
+                errors.append(f"{where}: empty title")
                 continue
             desc = fm.get("description") or get_section(content, "Kurzbeschreibung")
             use  = get_section(content, "Einsatzzweck")
             skill = fm.get("skill")
             skill_file = os.path.join(ROOT, "skills", f"{skill}.md") if skill else None
+            has_skill_file = bool(skill_file and os.path.isfile(skill_file))
             methods[space_key].append({
                 "title":    title,
                 "space":    space_key,
@@ -79,16 +159,94 @@ def build():
                 "desc":     desc,
                 "use":      use,
                 "gitbook":  gitbook_url(space_key, filename),
-                "skill":    skill if (skill_file and os.path.isfile(skill_file)) else None,
+                "skill":    skill if has_skill_file else None,
+            })
+
+            # canonical id: frontmatter `skill`, otherwise the key of rights-exceptions.json
+            skill_id = skill or slug(filename)
+            if not skill and skill_id not in rights:
+                errors.append(f"{where}: no skill field and no entry {skill_id!r} in rights-exceptions.json")
+            if not ID_RE.match(skill_id):
+                errors.append(f"{where}: id {skill_id!r} is not kebab-case")
+            if skill_id in seen_ids:
+                errors.append(f"{where}: duplicate id {skill_id!r} (also {seen_ids[skill_id]})")
+            seen_ids[skill_id] = where
+            if skill_id in rights:
+                used_rights.add(skill_id)
+
+            space_fm = fm.get("space")
+            if space_fm not in (space_key, None, "") or bereich not in bereich_ids:
+                errors.append(f"{where}: bereich/space {space_fm!r} does not match folder or the five areas")
+            for field, value in (("description", desc), ("oneliner", fm.get("oneliner"))):
+                if not str(value or "").strip():
+                    errors.append(f"{where}: empty field {field}")
+
+            lizenz, download = rights_for(skill_id, rights)
+            tags = fm.get("tags", [])
+            skills.append({
+                "id":             skill_id,
+                "title":          title,
+                "bereich":        bereich,
+                "group":          fm.get("group", ""),
+                "oneliner":       fm.get("oneliner", ""),
+                "description":    desc,
+                "einsatz":        use,
+                "gitbook":        gitbook_url(space_key, filename),
+                "file":           filename,
+                "tags":           tags if isinstance(tags, list) else [tags],
+                "lizenz":         lizenz,
+                "download":       download,
+                "zugang":         "explorer",
+                "hat_skill_datei": has_skill_file,
             })
         print(f"{SPACES[space_key]['name']}: {len(methods[space_key])} methods")
 
-    out = f"// Auto-generated by build.py – do not edit manually\nconst PDT_DATA = {json.dumps({'spaces': SPACES, 'methods': methods}, ensure_ascii=False, indent=2)};\n"
-    with open(os.path.join(ROOT, "data.js"), "w", encoding="utf-8") as f:
+    for rid in sorted(set(rights) - used_rights):
+        errors.append(f"rights-exceptions.json: id {rid!r} matches no method")
+
+    bereiche = [
+        {"id": key[:-len("-space")], "name": SPACES[key]["name"], "frage": SPACES[key]["label"],
+         "reihenfolge": n, "beschreibung": text}
+        for n, (key, text) in enumerate(BEREICHE, 1)
+    ]
+    data = {"spaces": SPACES, "methods": methods, "bereiche": bereiche, "skills": skills}
+    return data, errors
+
+
+def render(data):
+    return ("// Auto-generated by build.py \u2013 do not edit manually\n"
+            f"const PDT_DATA = {json.dumps(data, ensure_ascii=False, indent=2)};\n")
+
+
+def build(rights_path, check=False):
+    data, errors = collect(rights_path)
+    if errors:
+        print(f"\n{len(errors)} validation error(s):", file=sys.stderr)
+        for e in errors:
+            print(f"  - {e}", file=sys.stderr)
+        return 1
+    total = len(data["skills"])
+    nein = sum(1 for s in data["skills"] if s["download"] == "nein")
+    out = render(data)
+    target = os.path.join(ROOT, "data.js")
+    if check:
+        current = open(target, encoding="utf-8").read() if os.path.isfile(target) else ""
+        print(f"\n{total} methods, {nein} with download nein, {len({s['id'] for s in data['skills']})} unique ids")
+        if current != out:
+            print("data.js is stale, run build.py", file=sys.stderr)
+            return 1
+        print("data.js is current")
+        return 0
+    with open(target, "w", encoding="utf-8") as f:
         f.write(out)
-    total = sum(len(v) for v in methods.values())
-    print(f"\n✓ data.js written — {total} methods total")
+    print(f"\n\u2713 data.js written \u2014 {total} methods total, {nein} with download nein")
+    return 0
 
 
 if __name__ == "__main__":
-    build()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--check", action="store_true", help="validate and compare, write nothing")
+    ap.add_argument("--rights", default=os.environ.get(
+        "PDT_RIGHTS_FILE", os.path.join(os.path.dirname(ROOT), "gitbook-methods", "rights-exceptions.json")))
+    args = ap.parse_args()
+    sys.exit(build(args.rights, check=args.check))
